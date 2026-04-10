@@ -1,0 +1,40 @@
+{
+  "initial_event": {
+    "poster_agent_id": 11,
+    "post_content": "Breaking: After a weekend of rallies and leaked memos, I'm tracking at least three undecided council offices that have received direct constituent calls in the triple digits since Friday. The Harbor Bay AI ordinance debate is moving faster than anyone expected — full story developing. #HarborBay #AlgorithmicAccountability",
+    "context_note": "The Tribune's beat reporter framing this as a fast-moving pressure story signals to other actors that the window for shaping coverage is narrow, accelerating responses from all sides."
+  },
+  "time": {
+    "total_rounds": 8,
+    "hours_per_round": 42,
+    "start_hour": 8,
+    "peak_hours": [8, 9, 12, 17, 18, 20, 21]
+  },
+  "scheduled_events": [
+    {
+      "round": 2,
+      "headline": "St. Mary's holds a press conference doubling down on job-loss projections, but a nurse goes off-script",
+      "injection": "BREAKING — At a St. Mary's Regional Health Network press briefing meant to highlight compliance costs, a night-shift charge nurse named Darnell Watkins interrupted to state on camera: 'I never approved the schedule changes. None of us did. We found out on the app.' Hospital PR ended the briefing early. Video is circulating on local social media.",
+      "intended_effect": "Shifts the dominant frame from abstract compliance costs toward lived worker harm, giving the 'secret scheduler' narrative a named, sympathetic face and putting St. Mary's comms on defense."
+    },
+    {
+      "round": 4,
+      "headline": "Harbor Bay Chamber releases an economic impact memo projecting 1,200 jobs at risk citywide",
+      "injection": "STATEMENT — The Harbor Bay Chamber of Commerce has distributed a four-page economic memo to all nine council offices estimating that the ordinance in its current form would place approximately 1,200 jobs at risk across 340 member businesses within 18 months of enactment. The memo calls for a healthcare carve-out, a small-business exemption for firms under 50 employees, and a 12-month delayed implementation. A copy has been leaked to the Harbor Bay Tribune.",
+      "intended_effect": "Re-anchors the jobs-and-cost frame with concrete numbers, forces undecided councilmembers to respond publicly to the specific carve-out proposals, and tests whether the amendment route becomes the path of least resistance."
+    },
+    {
+      "round": 6,
+      "headline": "Anonymous insider account drops what appears to be internal Coastal First credit denial data",
+      "injection": "LEAK — The account @hbcouncil_staffer7 has posted what it claims are summary statistics from Coastal First Credit Union's algorithmic underwriting system showing denial rates for applicants in ZIP codes 94610 and 94612 running 2.3x higher than the city average, with no documented human review override in 94% of cases over an 18-month period. Coastal First has not responded. The data has been screenshot and is spreading across neighborhood Facebook groups and NextDoor.",
+      "intended_effect": "Introduces a concrete local discrimination narrative that is harder to dismiss than hospital scheduling, pressures the mayor to break silence, and tests whether the credit union carve-out proposal collapses under public scrutiny."
+    }
+  ],
+  "narrative_hypotheses": [
+    "The 'secret scheduler' frame overtakes the jobs-loss frame by mid-simulation as the Darnell Watkins video circulates, and undecided councilmembers signal openness to a narrowed but still-binding ordinance that explicitly covers employer-facing algorithmic systems.",
+    "The Chamber's carve-out memo succeeds in splintering the pro-ordinance coalition: small-business exemptions and a healthcare delay get folded into a substitute amendment that passes with broader support but weaker enforcement teeth, which the Tenants Union publicly denounces as a gutting.",
+    "The mayor's silence becomes the central political story by round 5, with both sides framing her non-commitment as cowardice, ultimately forcing a late public statement that aligns with whichever frame has consolidated more visible constituent pressure.",
+    "A counter-intuitive consolidation scenario: the Coastal First data leak so dramatically shifts the credit and housing harm narrative that Rex Boudreau and the other conflicted councilmembers move toward a yes vote on a version closer to the original draft than expected, calculating that visible opposition to bias in lending is safer electorally than defending algorithmic discretion.",
+    "The ordinance fails to pass but does not die: the council votes to table it pending a 90-day stakeholder task force, which both sides immediately claim as a partial victory, freezing the political situation and deferring the mayor's risk past her re-election window."
+  ]
+}

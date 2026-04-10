@@ -11,6 +11,7 @@
   "current_round": 0,
   "stages_complete": [
     "ontology",
-    "personas"
+    "personas",
+    "sim_config"
   ]
 }
