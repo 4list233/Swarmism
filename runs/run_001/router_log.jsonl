@@ -651,3 +651,4 @@
 {"ts": "2026-04-10T21:21:05", "stage": "report_section_s4", "decision": {"task": "report_section_routine", "final_model": "sonnet"}}
 {"ts": "2026-04-10T21:22:40", "stage": "report_section_s5", "decision": {"task": "report_section_synthesis", "final_model": "opus", "reason": "outline suggested_model_tier=opus"}}
 {"ts": "2026-04-10T21:24:33", "stage": "report_section_s6", "decision": {"task": "report_section_synthesis", "final_model": "opus"}}
+{"ts": "2026-04-10T21:26:25", "stage": "report_section_s7", "decision": {"task": "report_section_synthesis", "final_model": "opus", "reason": "final section always opus"}}
