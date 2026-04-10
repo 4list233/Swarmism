@@ -649,3 +649,4 @@
 {"ts": "2026-04-10T21:17:00", "stage": "report_section_s2", "decision": {"task": "report_section_s2_opus_override", "signals": {}, "base_model": "opus", "final_model": "opus", "adjustments": ["outline suggested opus"], "reason": "outline suggested_model_tier=opus for undecideds section"}}
 {"ts": "2026-04-10T21:19:24", "stage": "report_section_s3", "decision": {"task": "report_section_routine", "final_model": "sonnet", "reason": "outline suggested_model_tier=sonnet"}}
 {"ts": "2026-04-10T21:21:05", "stage": "report_section_s4", "decision": {"task": "report_section_routine", "final_model": "sonnet"}}
+{"ts": "2026-04-10T21:22:40", "stage": "report_section_s5", "decision": {"task": "report_section_synthesis", "final_model": "opus", "reason": "outline suggested_model_tier=opus"}}
