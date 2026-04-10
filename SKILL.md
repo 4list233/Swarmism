@@ -106,8 +106,12 @@ swarmsim/
 3. Spawn **all batches in parallel** via a single message with multiple Agent tool calls. Each call:
    - Uses the filled `prompts/persona.md` template with `{{BATCH_SIZE}}`, `{{ID_OFFSET}}`, `{{WORLD_SUMMARY}}`, `{{KEY_TENSIONS}}`, `{{ENTITY_TYPES_JSON}}`, `{{REQUIREMENT}}`.
    - Asks for a JSON array.
-4. Parse each batch's JSON array, merge into one `agents` list, validate that every `agent_id` is unique and sequential.
-5. Save to `runs/<run_id>/agents.json` as `{"agents": [...]}`.
+4. **Write each batch's raw JSON array to disk the moment it returns**, before doing anything else with it. This is defensive: if the orchestrator times out during assembly, the work is not lost. Save as `runs/<run_id>/persona_batch_1.json`, `..._2.json`, etc.
+5. Call the assembler script — it parses, validates, dedupes, renumbers if needed, and writes the canonical `agents.json`:
+   ```
+   python scripts/assemble_personas.py <run_id> --from-dir runs/<run_id>
+   ```
+   It prints a distribution summary (entity_type / stance / influence) to stderr. Do NOT assemble batches inline in the orchestrator context — the script exists specifically so this step cannot time out.
 6. Wire the follow graph:
    ```
    python scripts/compute_follows.py <run_id>

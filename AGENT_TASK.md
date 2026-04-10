@@ -68,10 +68,16 @@ Commit: `sim/run-001: stage 0 - initialize run`
 - 4 batches of 10 agents each. For each batch, consult router: `router.py persona_generation '{}'`.
 - **Spawn all 4 batches in a single message with 4 parallel Agent tool calls.** Model: whatever the router said (default sonnet).
 - Each call uses `prompts/persona.md` filled with the right `BATCH_SIZE=10`, `ID_OFFSET=<1|11|21|31>`, world summary, key tensions, entity types JSON, and the requirement.
-- Merge batches into a single `{"agents": [...]}` array. Validate `agent_id` is unique and sequential 1..40.
-- Save `runs/run_001/agents.json`.
+- **Critical:** the moment each batch call returns, write its raw JSON array to disk **before anything else** — do not try to assemble in-context. Use these paths exactly: `runs/run_001/persona_batch_1.json`, `persona_batch_2.json`, `persona_batch_3.json`, `persona_batch_4.json`. This is the single most likely step to hit a context/timeout failure, so persist first, assemble second.
+- Call the assembler script. It validates, dedupes, renumbers if necessary, and writes `agents.json`:
+  ```bash
+  python scripts/assemble_personas.py run_001 --from-dir runs/run_001
+  ```
+  It prints type/stance/influence distribution to stderr. Read that summary — if influence is skewed (e.g. all `high` or no `low`), something is wrong upstream.
 - Run `python scripts/compute_follows.py run_001` to wire the follow graph.
 - Commit: `sim/run-001: stage 2 - personas (40 agents wired)`
+  - Force-add the batch files too: `git add -f runs/run_001/persona_batch_*.json runs/run_001/agents.json`
+  - Keeping the raw batches in history gives a recovery point if agents.json is later corrupted.
 
 ### Stage 3 — sim config
 - Consult router: `router.py sim_config_generation '{}'`.
