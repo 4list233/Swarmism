@@ -1,0 +1,98 @@
+{
+  "title": "Harbor Bay AI Ordinance: Branches of a Two-Week Discourse War",
+  "executive_summary_hints": "- Frame war flipped twice: jobs-loss led early, 'secret scheduler' (Watkins) hijacked mid-sim, 'algorithmic redlining' (Coastal First leak) became dominant by R6 and never lost ground. - Undecideds resolved sequentially via pressure cascade: Boudreau softened first under leak momentum, Hobart's R8 commit became pivotal 5th vote. - Amendment package that crystallized: small-biz-under-50 exemption + 12-month phase-in + preserved §4.2 + healthcare precision-rulemaking (not full carve-out) — narrower than Chamber wanted, broader than Tenants Union feared. - Mayor's silence-then-independent-review pattern matched H3 partially; H4 (leak shifts conflicted councilmembers toward original) got the strongest confirmation.",
+  "sections": [
+    {
+      "section_id": 1,
+      "title": "The Frame War: Jobs, Schedulers, and Redlining",
+      "goal": "Traces which framings dominated coverage in each round and identifies the inflection points where one frame eclipsed another. Answers: what language won, and when?",
+      "evidence_needs": [
+        "WORLD_EVENT texts for r0, r2, r4, r6",
+        "posts and replies containing jobs/cost/economic language in rounds 1-4",
+        "posts and replies invoking 'scheduler', 'algorithm', 'Watkins' in rounds 2-5",
+        "posts and replies invoking 'redlining', 'ZIP', 'denial rate', 'Coastal First' in rounds 6-8",
+        "repost and like counts per frame bucket across rounds"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 2,
+      "title": "Undecided Councilmembers: Pressure Cascade and Resolution",
+      "goal": "Maps how each undecided elected official moved through the two weeks and identifies which external pressures correlated with which shifts. Answers: who moved, when, and under what stimulus?",
+      "evidence_needs": [
+        "all events authored by or mentioning @councilpriyan, Boudreau, Hobart across rounds 1-8",
+        "the round 3 liked post about §4.2 precision",
+        "Boudreau's round 5 naming of exemption terms",
+        "Hobart's round 8 commit post",
+        "mayor's round 7 independent-review announcement",
+        "reply chains directed at each undecided from high-engagement agents"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 3,
+      "title": "Influence Flow and Agenda-Setters",
+      "goal": "Identifies which agents functioned as actual discourse movers versus loud-but-ignored, using repost chains, reply-trees, and cross-stance amplification. Answers: who actually moved the room?",
+      "evidence_needs": [
+        "top reposted events",
+        "most-replied-to events across all rounds",
+        "agents whose posts were amplified by agents in the opposing stance bucket",
+        "insider @hbcouncil_staffer7 event chain rounds 3 and 5",
+        "journalist Renata Solis confirmation post in round 3",
+        "follower graph"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 4,
+      "title": "Dissent, Outliers, and What the Feed Suppressed",
+      "goal": "Surfaces minority voices, counter-narratives, and legitimate concerns that got drowned out by the dominant frame cascade. Answers: what truths did the discourse fail to metabolize?",
+      "evidence_needs": [
+        "stance=strong_anti and stance=anti posts that received low engagement",
+        "replies critiquing the Chamber memo methodology that were themselves dismissive",
+        "Tenants Union posts reacting to carve-out proposals",
+        "any pro-ordinance voices objecting to the small-biz exemption",
+        "idle agents in round 4 (10 DO_NOTHING actions)",
+        "healthcare-worker voices beyond Watkins"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 5,
+      "title": "Hypothesis Audit: What the Sim Confirmed, Complicated, or Broke",
+      "goal": "Evaluates each of the five pre-registered narrative hypotheses against observed events and scores confirmation, partial, or disconfirmation with specific evidence. Answers: were the pre-sim intuitions right?",
+      "evidence_needs": [
+        "frame-dominance timing from section 1 plus undecided openness signals",
+        "whether Chamber carve-out actually splintered pros; Tenants Union denunciation events",
+        "mayor silence duration and round 7 statement alignment",
+        "Boudreau and conflicted-bucket movement after round 6 leak",
+        "final ordinance status — passage versus tabling versus task force"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 6,
+      "title": "Branching Forecasts to the Council Vote",
+      "goal": "Directly answers the user's question by enumerating 3-5 distinct branches for how discourse and the vote resolve, with trigger conditions and which amendments are politically inevitable in each. Answers: what are the live futures, not a single point estimate?",
+      "evidence_needs": [
+        "current amendment package visible by round 8 (small-biz exemption, 12-month phase-in, §4.2 intact, healthcare precision-rulemaking track)",
+        "Coastal First audit commitment round 8",
+        "Hobart commit as 5th vote",
+        "remaining unresolved actors (Coastal First silence periods, any round 8 dissent)",
+        "which coalitions would fracture under which counter-events"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 7,
+      "title": "Executive Summary and Headline Prediction",
+      "goal": "Top-of-report synthesis: the dominant branch, the live alternatives, the inevitable amendments, and where the undecideds actually landed. Answers: if the reader reads only this, what do they need to know?",
+      "evidence_needs": [
+        "outputs of sections 1, 2, 5, and 6",
+        "the executive_summary_hints",
+        "final stance distribution delta from round 0 to round 8 if inferable"
+      ],
+      "suggested_model_tier": "opus"
+    }
+  ]
+}
