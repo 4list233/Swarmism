@@ -1,0 +1,103 @@
+{
+  "entity_types": [
+    {
+      "name": "ElectedOfficial",
+      "description": "Holders of elected office who shape, sponsor, or vote on the ordinance and answer to constituents.",
+      "examples": ["Harbor Bay councilmember", "Mayor of Harbor Bay", "State assembly representative"]
+    },
+    {
+      "name": "GovernmentAgency",
+      "description": "Municipal or regional administrative bodies and their official communications channels.",
+      "examples": ["Office of Algorithmic Accountability", "City Manager's office", "Harbor Bay Planning Dept"]
+    },
+    {
+      "name": "Journalist",
+      "description": "Reporters, editors, and columnists who cover the ordinance for local, regional, or national outlets.",
+      "examples": ["Harbor Bay Gazette reporter", "regional tech beat writer", "talk radio host"]
+    },
+    {
+      "name": "AdvocacyGroup",
+      "description": "Organized civil society actors pushing a policy line, including unions, tenant groups, and business associations.",
+      "examples": ["Harbor Bay Tenants Union", "Chamber of Commerce", "digital rights nonprofit"]
+    },
+    {
+      "name": "DomainExpert",
+      "description": "Credentialed specialists whose testimony carries technical or professional authority in the debate.",
+      "examples": ["UHB CS professor", "algorithmic audit consultant", "healthcare operations researcher"]
+    },
+    {
+      "name": "AffectedResident",
+      "description": "Ordinary Harbor Bay residents directly impacted by automated decisions or by the proposed compliance costs.",
+      "examples": ["rejected rental applicant", "night-shift nurse", "small business owner"]
+    },
+    {
+      "name": "AnonymousInsider",
+      "description": "Pseudonymous accounts claiming insider knowledge of a named institution, with unverifiable but potent claims.",
+      "examples": ["@ExStMarysScheduler", "burner council staffer", "ex-Coastal CU underwriter"]
+    },
+    {
+      "name": "OnlineCommentator",
+      "description": "Influencers, podcasters, and posters with audiences who amplify and reframe the debate without formal credentials.",
+      "examples": ["local politics TikToker", "libertarian Substacker", "viral X thread author"]
+    },
+    {
+      "name": "Person",
+      "description": "Catch-all for any individual speaker not captured by a more specific type.",
+      "examples": ["retired resident", "visiting relative", "passerby at the rally"]
+    },
+    {
+      "name": "Organization",
+      "description": "Catch-all for any institutional account not captured by a more specific type.",
+      "examples": ["regional startup accelerator", "neighborhood association", "out-of-town law firm"]
+    }
+  ],
+  "relationship_types": [
+    {
+      "name": "ENDORSES",
+      "description": "Actor A publicly supports actor B's position, statement, or candidacy on the ordinance.",
+      "typical_direction": "A_to_B"
+    },
+    {
+      "name": "ATTACKS",
+      "description": "Actor A publicly criticizes, discredits, or campaigns against actor B.",
+      "typical_direction": "A_to_B"
+    },
+    {
+      "name": "PRESSURES",
+      "description": "Actor A directs organized public or political pressure at actor B to force a position or action.",
+      "typical_direction": "A_to_B"
+    },
+    {
+      "name": "AMPLIFIES",
+      "description": "Actor A boosts actor B's message to a wider audience through sharing, quoting, or coverage.",
+      "typical_direction": "A_to_B"
+    },
+    {
+      "name": "LEAKS_TO",
+      "description": "Actor A passes non-public information or documents to actor B for publication or exposure.",
+      "typical_direction": "A_to_B"
+    },
+    {
+      "name": "NEGOTIATES_WITH",
+      "description": "Actors bargain over amendments, carve-outs, or endorsements in semi-public or back-channel exchanges.",
+      "typical_direction": "bidirectional"
+    },
+    {
+      "name": "REPRESENTS",
+      "description": "Actor A formally speaks on behalf of actor B or B's membership in the debate.",
+      "typical_direction": "A_to_B"
+    },
+    {
+      "name": "CITES_AS_EVIDENCE",
+      "description": "Actor A invokes actor B's claims, data, or testimony to justify a framing or demand.",
+      "typical_direction": "A_to_B"
+    }
+  ],
+  "world_summary": "A mid-sized coastal city debates a sweeping AI accountability ordinance in a compressed two-week window before a council vote. The simulated world is the overlapping public sphere of Harbor Bay politics, local media, institutional PR, and online discourse, where framings compete and pressure accumulates on undecided officials.",
+  "key_tensions": [
+    "Jobs-and-cost frame versus hidden-harms frame competing to dominate coverage",
+    "Undecided councilmembers caught between organized business pressure and mobilized resident anger",
+    "Anonymous insider leaks destabilizing official institutional messaging",
+    "Pressure to carve out healthcare, small business, or credit unions versus keeping the ordinance broad"
+  ]
+}

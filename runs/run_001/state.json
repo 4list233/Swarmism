@@ -9,5 +9,7 @@
     "feed_size_per_agent": 15
   },
   "current_round": 0,
-  "stages_complete": []
+  "stages_complete": [
+    "ontology"
+  ]
 }
