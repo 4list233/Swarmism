@@ -1,0 +1,183 @@
+# Cloud agent task: swarmsim first real run (40 agents × 8 rounds)
+
+**You are a fresh Claude Code instance.** You have just cloned this repository. You have no prior context beyond what is in the repo. Read this file top to bottom before acting.
+
+## Your goal
+
+Execute the `swarmsim` pipeline on the Harbor Bay seed and produce a prediction report. This is the **first real simulation run** — no prior sim data exists in the repo. Your output should land on a new branch. You must not touch `main`.
+
+## The repo
+
+This is `swarmsim`, a multi-agent social simulation skill inspired by MiroFish/OASIS but adapted for Claude Code's `Agent` tool as the per-agent runtime. It has dynamic Opus/Sonnet/Haiku routing baked in via `scripts/router.py`.
+
+- **`SKILL.md`** is the orchestration source of truth. Read it completely before anything else. It contains the pipeline, the stage-by-stage playbook, and the model routing rubric.
+- **`prompts/`** holds prompt templates with `{{PLACEHOLDER}}` tokens. Fill them in at call time.
+- **`scripts/`** holds stdlib-only Python helpers. The scaffold is already smoke-tested; you should not need to modify any script.
+- **`seeds/example.md`** is the Harbor Bay AI zoning ordinance seed you'll use.
+- **`runs/.gitkeep`** is the only tracked file under `runs/` in the base `.gitignore`. You will need to force-add your run's artifacts so they land on your branch (see "committing your work" below).
+
+If you find yourself wanting to modify anything under `SKILL.md`, `prompts/`, `scripts/`, or `seeds/`, stop. That's out of scope for this task.
+
+## Run parameters (bind these exactly)
+
+| Parameter | Value |
+|---|---|
+| Run id | `run_001` |
+| Seed | `seeds/example.md` |
+| Agents | **40** |
+| Rounds | **8** |
+| Branch to create and work on | `sim/run-001` |
+| Requirement | *see below* |
+
+**Requirement string** (copy verbatim when you call `init_run.py`):
+
+> How will public discourse evolve on the Harbor Bay AI zoning ordinance between now and the council vote? What frames dominate, where do the undecided councilmembers land, and what amendments become politically inevitable? Surface the branches, not a single forecast.
+
+## Branch setup (do this first, before any pipeline work)
+
+```bash
+git checkout -b sim/run-001
+```
+
+You will make multiple commits on this branch as the pipeline progresses. Do not merge to `main`. Do not open a PR automatically. When you're done, just push the branch.
+
+## Pipeline execution
+
+Follow `SKILL.md` stage-by-stage. The short version:
+
+### Stage 0 — init
+```bash
+python scripts/init_run.py \
+  --seed seeds/example.md \
+  --requirement "<the requirement string above, verbatim>" \
+  --agents 40 --rounds 8 --run-id run_001
+```
+Commit: `sim/run-001: stage 0 - initialize run`
+
+### Stage 1 — ontology
+- Consult router: `python scripts/router.py ontology_generation '{}' --explain`. Log the decision.
+- Fill `prompts/ontology.md` (substitute `{{SEED_CONTENT}}` from `runs/run_001/seed.md` and `{{REQUIREMENT}}` from `runs/run_001/state.json`).
+- Spawn **one** Agent tool call:
+  - `subagent_type: general-purpose`
+  - `model: <router's choice, typically "opus">`
+  - `prompt`: the filled template + "Return only the JSON object. No prose, no fences."
+- Parse JSON. On parse failure, re-run once with `task=json_repair`. Save to `runs/run_001/ontology.json`.
+- Commit: `sim/run-001: stage 1 - ontology (<entity-type-count> types)`
+
+### Stage 2 — personas
+- 4 batches of 10 agents each. For each batch, consult router: `router.py persona_generation '{}'`.
+- **Spawn all 4 batches in a single message with 4 parallel Agent tool calls.** Model: whatever the router said (default sonnet).
+- Each call uses `prompts/persona.md` filled with the right `BATCH_SIZE=10`, `ID_OFFSET=<1|11|21|31>`, world summary, key tensions, entity types JSON, and the requirement.
+- Merge batches into a single `{"agents": [...]}` array. Validate `agent_id` is unique and sequential 1..40.
+- Save `runs/run_001/agents.json`.
+- Run `python scripts/compute_follows.py run_001` to wire the follow graph.
+- Commit: `sim/run-001: stage 2 - personas (40 agents wired)`
+
+### Stage 3 — sim config
+- Consult router: `router.py sim_config_generation '{}'`.
+- Summarize agent population (counts by stance and influence — do this directly from agents.json).
+- Fill `prompts/sim_config.md`. Spawn one Agent call at the router's model.
+- Parse JSON, save to `runs/run_001/sim_config.json`.
+- Inject the initial event as round 0 using `inject_world_event.py`:
+  ```bash
+  python scripts/inject_world_event.py run_001 --round 0 \
+    --headline "Initial post by @<poster_handle>" \
+    --injection "<initial_event.post_content>"
+  ```
+- Commit: `sim/run-001: stage 3 - sim config + initial event`
+
+### Stage 4 — simulation loop (rounds 1 through 8)
+
+For each round 1..8:
+
+1. **Scheduled events.** If `sim_config.scheduled_events` has an entry with matching round, inject it via `inject_world_event.py` first.
+2. **Compute visible feeds.** `python scripts/visible_feed.py run_001`. Capture the JSON.
+3. **Build per-agent prompts.** For each of the 40 agents, fill `prompts/agent_turn.md` using that agent's record from `agents.json` plus its feed slice from the visible_feed output.
+4. **Route per agent.** For each agent call, consult:
+   ```
+   python scripts/router.py agent_turn '{"influence":"<level>","round":<N>,"total_rounds":8}'
+   ```
+   Append the full decision (`--explain`) to `runs/run_001/router_log.jsonl`.
+5. **Spawn all 40 agent turns IN PARALLEL in a single message.** Do not serialize. One message, 40 tool calls, each with `subagent_type: general-purpose` and the model the router chose. The prompt for each is the filled template plus the explicit instruction "Return exactly one JSON object matching the action schema. No other text."
+6. **Collect actions.** For each subagent response, extract the first `{...}` block. On JSON parse failure, substitute `{"agent_id": <id>, "action": "DO_NOTHING", "reason": "action malformed"}` and log it.
+7. **Apply.** Pipe the payload into `apply_actions.py`:
+   ```bash
+   echo '<payload JSON>' | python scripts/apply_actions.py
+   ```
+   The payload shape is `{"run_id":"run_001","round":<N>,"timestamp":"<sim_time>","actions":[...]}`.
+8. **Print a status line:** `round N/8 complete: <action counts>, top new post: <event_id> (<engagement>)`.
+9. **Commit:** `sim/run-001: round N/8 complete (<action counts>)`
+
+Do not skip the per-round commits. If anything goes sideways, the commit history is the audit trail.
+
+### Stage 5 — report
+
+1. Run `python scripts/sim_summary.py run_001` to get the stats bundle.
+2. Consult router: `router.py report_planning '{}'` — should be Opus. Fill `prompts/report_planner.md` with the sim_summary fields. Spawn one Opus Agent call. Parse JSON, save to `runs/run_001/report/outline.json`.
+3. For each section in the outline (**loop, NOT parallel** — sections should share tone):
+   - Run `python scripts/section_evidence.py run_001 --section '<section JSON>'` to get the filtered evidence bundle.
+   - Consult router with the section's `suggested_model_tier` (or `report_section_routine` if missing). Override to `report_section_synthesis` (Opus) for the **final** section regardless of what the outline says.
+   - Fill `prompts/report_section.md` with the evidence bundle and section metadata. Spawn one Agent call.
+   - Capture the returned markdown. Save to `runs/run_001/report/section_<NN>.md` (zero-padded).
+   - Commit: `sim/run-001: report section <NN>/<total>`
+4. Run `python scripts/render_report.py run_001` to assemble the final `report.md`.
+5. Commit: `sim/run-001: final report`
+
+## Committing your work
+
+The base `.gitignore` excludes everything under `runs/` except `runs/.gitkeep`. **You must force-add your run directory** so it lands on your branch:
+
+```bash
+git add -f runs/run_001/
+git add runs/run_001/.gitkeep  # if you created one
+git commit -m "sim/run-001: <stage>"
+```
+
+Do not modify `.gitignore` — force-add instead. This keeps `main` clean while letting the branch carry the full artifact set.
+
+## When you are done
+
+Push the branch and stop:
+
+```bash
+git push -u origin sim/run-001
+```
+
+Print a final summary to stdout:
+- Branch pushed: `sim/run-001`
+- Commit count: N
+- Final report path: `runs/run_001/report/report.md`
+- Opening paragraph of the final (synthesis) report section, verbatim
+- Total LLM calls (from `router_log.jsonl` line count)
+- Approximate model distribution: X haiku, Y sonnet, Z opus
+
+Do **not** open a pull request. Do **not** merge to `main`. The human will review the branch manually and decide next steps.
+
+## Cost and behavior expectations
+
+- Expect roughly 360-400 LLM calls. Breakdown:
+  - 1 ontology (opus)
+  - 4 persona batches (sonnet each)
+  - 1 sim config (sonnet)
+  - 320 agent turns across 8 rounds × 40 agents (mostly haiku, ~15% sonnet for influencers, ~2-5% opus for influencers on pivot rounds 1 and 8)
+  - 1 report planner (opus)
+  - 5-8 report sections (mix, final one is opus)
+- Parallelism is non-negotiable. 40 simultaneous Agent tool calls per round is the expected shape. If your orchestrator tries to serialize these, the run will take hours instead of minutes.
+- Warn but do not abort if a single call fails. Substitute `DO_NOTHING` with reason `"action malformed"` or `"call failed"` and move on. The router log is the audit trail.
+
+## Out of scope for this run (do NOT do these)
+
+- Do not modify `SKILL.md`, `prompts/`, `scripts/`, or `seeds/`.
+- Do not change the Haiku/Sonnet/Opus rubric in `router.py`.
+- Do not add new dependencies. The scripts are stdlib-only by design.
+- Do not tune agent counts or rounds. 40 and 8, exactly.
+- Do not delete `runs/smoke_test/` if it's on disk locally; it's already gitignored and irrelevant to your branch.
+- Do not merge or rebase against `main` mid-run.
+- Do not open a pull request.
+
+## If you get stuck
+
+- JSON parse failures: retry once with task `json_repair` (haiku).
+- A script errors out: read the error, check `state.json` for the last stage completed, re-run from that stage's beginning. The commit history tells you where you were.
+- A round's actions don't validate: the `apply_actions.py` error report on stderr tells you which action[i] failed. Fix it (or substitute DO_NOTHING) and re-run just that round's apply step.
+- You genuinely cannot proceed: commit whatever state you have, push the branch with the last commit message starting `sim/run-001: BLOCKED -`, and exit. A human will pick it up from the branch.
