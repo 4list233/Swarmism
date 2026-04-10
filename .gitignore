@@ -1,0 +1,26 @@
+# Simulation run artifacts (feed, router logs, reports, etc.)
+# Actual runs are never committed — they're per-machine scratch.
+runs/*
+!runs/.gitkeep
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.venv/
+venv/
+env/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*.swp
+*.swo
+.idea/
+.vscode/
+
+# Secrets — swarmsim itself doesn't use them, but if a future extension does
+.env
+.env.local
