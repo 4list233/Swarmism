@@ -10,6 +10,7 @@
   },
   "current_round": 0,
   "stages_complete": [
-    "ontology"
+    "ontology",
+    "personas"
   ]
 }
