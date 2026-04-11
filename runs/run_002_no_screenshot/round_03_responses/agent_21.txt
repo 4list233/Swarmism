@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "Priya, you're right that St. Mary's isn't a small business — and the threshold question deserves real scrutiny, not just a line employers can duck through. But 'who does the most harm' still needs to be defined carefully in the ordinance text, not assumed. That's what I'm pressing staff on."}

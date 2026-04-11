@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a26_reply_26", "content": "procurement docs. YES. that's exactly what i've been trying to say — this isn't just Coastal First. the zip code weighting logic is EVERYWHERE and nobody is naming the vendors. which vendor? i need to know if it's the same system."}

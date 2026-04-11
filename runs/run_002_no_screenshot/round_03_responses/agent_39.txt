@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a19_reply_19", "content": "@tomas_reinholt okay but 'discretion wearing accountability's clothes' is genuinely one of the best framings I've heard for this problem and I am absolutely citing this in chapter 3 — you're describing exactly the enforcement legitimacy gap that makes or breaks municipal AI governance attempts"}

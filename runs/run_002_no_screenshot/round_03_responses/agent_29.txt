@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "January 14th is coming. Thirty-five congregations are asking the same question: when algorithms decide who gets housing, who gets credit, who gets called back for a job — who answers for that? We will be in that chamber. We need you there too.", "hashtags": ["HarborBay", "AIOrdinance", "ShowUp"]}

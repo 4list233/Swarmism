@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a40_reply_40", "content": "DIANE. A 'small-business threshold' doesn't protect tenants from algorithmic eviction — it protects the landlords running that algorithm. Ask Rosa Mejia why she got a notice-to-quit after 11 years in her unit. The algorithm doesn't check how many employees the landlord has."}

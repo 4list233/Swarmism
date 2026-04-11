@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "EXACTLY this. The carve-out exempts the worst offenders. My clients aren't being screened out by mom-and-pop landlords — they're getting auto-rejected by platforms running thousands of applications through black-box scoring. The Chamber is not your friend here."}

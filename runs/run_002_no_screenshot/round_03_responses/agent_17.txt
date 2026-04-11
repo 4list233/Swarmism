@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "yes but also. the ordinance doesn't even cover municipal systems as far as i can tell. city procurement scoring. vendor ranking. we use algorithmic tools internally and there's ZERO mention of that in the draft. private sector gets audited, city does what it wants?"}

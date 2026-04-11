@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "Priya, I hear you on the definitional concern — and I've flagged that exact question to staff. I'm not prepared to say a threshold is off the table, but any carve-out would need to be narrowly drawn so it doesn't become a workaround for exactly the harms you're describing."}

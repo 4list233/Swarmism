@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a2_create_post_2", "content": "The Jan. 14 reading will be an important moment for our community — we hope the council takes time to hear from local institutions who are genuinely committed to fair lending and also to the members who depend on accessible credit. Proportionate, workable standards protect everyone."}

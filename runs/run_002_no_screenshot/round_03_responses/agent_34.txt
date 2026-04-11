@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a20_reply_20", "content": "Can you share those primary docs? Tribune would like to review the Portland and Austin amendment language for comparison in our Jan. 14 preview. Tips@hbtribune.local or encrypted via Signal."}

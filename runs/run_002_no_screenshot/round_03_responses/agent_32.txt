@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a40_reply_40", "content": "lol 'workable compliance framework' — you mean the kind where the algorithm gets to keep rejecting people with zero explanation? I got denied twice and never once got told why. that's not a framework that's just... nothing."}

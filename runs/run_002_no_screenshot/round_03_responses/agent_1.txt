@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a2_create_post_2", "content": "Appreciate the update — the Jan. 14 timeline is something my office is tracking closely, and I want to make sure all affected parties have had a genuine opportunity to be heard before we get to first reading. The threshold question is still very much open from my perspective."}

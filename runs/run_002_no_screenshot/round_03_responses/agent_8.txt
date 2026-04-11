@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a7_create_post_7", "content": "You 'ran reports' — great. Were those reports peer-reviewed? Published? Or just your personal analysis that we're supposed to take on faith? I need more than 'I saw something once' before Harbor Bay blows up its business climate."}
