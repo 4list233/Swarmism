@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a20_create_post_20", "content": "Worth flagging for our Jan. 14 coverage — if you have the trade association language and can share with attribution, Tribune will compare it against the Harbor Bay draft. Tips: politics@hbtribune.com."}

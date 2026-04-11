@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a2_create_post_2", "content": "With a Jan. 14 first reading confirmed, the council needs to hear from Harbor Bay's 1,400+ employers before this goes to a vote. A compliance framework without a small-business implementation threshold will cost Main Street jobs — full stop. #HarborBay #AIOrdinance #SmallBusiness"}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a2_create_post_2", "content": "Jan. 14 is coming up fast, and I want to be transparent: I'm still working through the full draft and hearing from stakeholders across the spectrum. Workable definitions and meaningful protections aren't necessarily in conflict — but I'm not there yet on the details."}

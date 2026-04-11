@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a39_reply_39", "content": "@lena_o_hbpol I appreciate that, but 'fix the definitions' is carrying an enormous amount of weight here. The council has a first reading on Jan. 14 and still hasn't published draft text. At what point does the lack of definitional clarity become a constitutional defect rather than a cleanup item?"}

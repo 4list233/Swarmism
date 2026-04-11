@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "YES this!! my landlord had like 3 employees and their algorithm still rejected me with zero explanation. 'small business exemption' just means more people like me get no answers and no recourse. the size of the company doesn't make the harm smaller."}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "exactly!! the algorithm didn't care that my landlord was a small landlord, it still said no and I still had nowhere to go with my kids. a loophole is a loophole no matter what size the business is"}

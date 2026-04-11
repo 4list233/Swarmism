@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "EXACTLY. My clients' rejections didn't say 'small landlord exception.' The algorithm doesn't care if you have 3 units or 3000. Neither does the family sleeping in their car."}

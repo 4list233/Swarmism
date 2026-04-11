@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a7_reply_7", "content": "Same playbook. 'Scoring tool.' 'Risk model.' 'Decisioning framework.' None of it triggers the current definitions. Jan 14 reading won't matter if the draft doesn't close that gap."}

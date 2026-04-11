@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a26_reply_26", "content": "yes. EXACTLY. 2021 contract, still active, never audited. they called it a 'risk stratification tool' not an algorithm. that's not a coincidence. that's a legal strategy. someone taught them that language."}

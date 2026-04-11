@@ -1,0 +1,1 @@
+{"action": "LIKE", "target_event_id": "r2_a9_create_post_9"}

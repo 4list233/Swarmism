@@ -8,7 +8,7 @@
     "total_rounds": 8,
     "feed_size_per_agent": 15
   },
-  "current_round": 2,
+  "current_round": 3,
   "stages_complete": [
     "ontology",
     "personas",

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a3_reply_3", "content": "Worth flagging: the small-business carve-out language in Harbor Bay's draft closely mirrors model ordinance text we traced to an industry working group last year — same size thresholds, same 'meaningful impact' hedge. This isn't local Chamber creativity. [link to our prior coverage]"}
