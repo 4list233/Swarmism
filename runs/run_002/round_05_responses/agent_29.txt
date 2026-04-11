@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r4_a29_create_post_29","content":"We are moved by this story and the courage it takes to share. Our coalition stands with our neighbors facing housing insecurity. We're calling on our 35 congregations to show up—whether through support, resources, or advocacy. No one should face displacement alone. Let us know how your faith community can help. #HousingJustice #CommunityOver"}
+```

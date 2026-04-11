@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r4_a14_create_post_14","content":"Preethi raises a critical point on externalities that complements my recent analysis on visibility costs. The unaccounted health system externalities you reference align with what I've documented in my work on information asymmetries in complex systems (Voss, 2024). However, I'd push back slightly—these externalities are visible to *someone*, raising uncomfortable questions about whose costs we're measuring and who bears them. The real question isn't whether costs exist, but whether we have the institutional will to account for them. What specific externality categories are you prioritizing?"}
+```

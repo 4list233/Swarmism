@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r4_a18_create_post_18","content":"FOURTEEN POINT TWO MILLION DOLLARS for what exactly? WHILE our families are paying 40% of their INCOME for rent? WHERE is OUR seat at that table? The Chamber can celebrate their deals, but WE need REAL INVESTMENT in affordable housing AND TENANT PROTECTIONS. Are we gonna keep watching the money flow UP or are we gonna DEMAND our communities get what we deserve?"}
+```

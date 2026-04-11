@@ -1,0 +1,3 @@
+```json
+{"action":"LIKE","target_event_id":"r4_a18_create_post_18"}
+```

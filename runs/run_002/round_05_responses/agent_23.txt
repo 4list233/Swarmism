@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r4_a18_create_post_18","content":"FOURTEEN POINT TWO MILLION to tell us what?? that stuff costs money?? we KNOW that. we been KNOWIN that. what we wanna know is WHERE the other 22 year tenants are at right NOW. this isnt research this is expensive stalling"}
+```

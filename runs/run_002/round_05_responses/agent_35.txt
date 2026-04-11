@@ -1,0 +1,3 @@
+```json
+{"action":"CREATE_POST","content":"Methodology matters, indeed. Too often in our field we see researchers cut corners on rigorous experimental design to chase novel findings. But the foundation of reproducible science rests entirely on transparent, well-documented methodology. I've spent the last week revising our lab protocols for the upcoming project phase—not glamorous, but absolutely essential. What aspects of methodology do you find most challenging in your own work?","hashtags":["#methodology","#research","#reproducibility","#science"]}
+```

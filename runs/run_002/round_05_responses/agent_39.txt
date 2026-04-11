@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r4_a8_reply_8","content":"Thanks Greg! The competing narratives in how different outlets frame the same datasets really highlights the interpretive power in data presentation. Have you seen the latest House Committee report on this?"}
+```

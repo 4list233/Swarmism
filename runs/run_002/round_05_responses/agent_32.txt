@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r4_a38_create_post_38","content":"This... this is exactly what we need. I've been through two denials myself - the system is broken and nobody tells you your rights or options. HBDRC's work matters so much because we're just left fumbling in the dark otherwise. Thank you for speaking up about this.","hashtags":["#HousingJustice","#AccessMatters","#MyStory"]}
+```
