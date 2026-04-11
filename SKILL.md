@@ -56,6 +56,7 @@ swarmsim/
 │   ├── compute_follows.py        ← wire follow graph after personas exist
 │   ├── visible_feed.py           ← compute per-agent feeds for a round
 │   ├── round_manifest.py         ← per-round spawn topology (write/validate/summary)
+│   ├── parse_round_actions.py    ← parse raw response files → apply_actions payload
 │   ├── log_llm_call.py           ← append-only LLM call logger (cost truth)
 │   ├── apply_actions.py          ← stdin: batch of actions → feed.jsonl + agents.json
 │   ├── inject_world_event.py     ← scheduled or user-injected world events
@@ -76,6 +77,8 @@ swarmsim/
         ├── router_log.jsonl        ← every model-routing decision (FREE; pure Python)
         ├── llm_calls.jsonl         ← every actual Agent tool spawn (COST; truth source)
         ├── round_NN_manifest.json  ← declared spawn topology + post-hoc validation
+        ├── round_NN_responses/     ← raw agent response files (recovery point)
+        │   └── agent_*.txt
         └── report/
             ├── outline.json
             ├── section_01.md ... section_NN.md
@@ -185,31 +188,37 @@ Group agents by chosen model and spawn them in **one orchestrator message** with
 
 Each sub-prompt should end with: *"Return exactly one JSON object matching the action schema. No other text."*
 
-**After every spawn, log the actual LLM call.** Append one row per spawn to `runs/<run_id>/llm_calls.jsonl`:
+#### 4d. Persist each response to disk immediately
+
+**The moment each agent call returns, write its raw text to disk.** Do not parse in-context. Do not build the payload in-context. Do not hold 40 responses in the orchestrator's working memory — at scale, that causes the orchestrator to run out of context budget and stall between spawn and apply (this is exactly what happened to run_002 round 1).
+
+For each agent `i` in 1..N, save the raw response text to:
 ```
-python scripts/log_llm_call.py <run_id> --stage agent_turn --model <chosen> --agent-id <id> --round <N>
-```
-This is the cost-truth file. `router_log.jsonl` is decisions (free); `llm_calls.jsonl` is spawns (expensive). Future cost reports must read from `llm_calls.jsonl`, not `router_log.jsonl`.
-
-#### 4d. Collect actions, validate, apply
-
-Collect each subagent's response. For each, extract the JSON object (tolerate leading/trailing whitespace; if the subagent wrapped it in prose, grab the first `{...}` block).
-
-Build the payload:
-```json
-{
-  "run_id": "<id>",
-  "round": <N>,
-  "timestamp": "<sim_time from visible_feed>",
-  "actions": [<each parsed action, with agent_id added from the loop>]
-}
+runs/<run_id>/round_<NN>_responses/agent_<i>.txt
 ```
 
-Pipe it into:
+Use the Write tool. Do not transform the text. Do not extract the JSON yet. Just save the string as it came back from the Agent call. If 40 Write calls in a row hits rate limits, batch them in groups of 10 in parallel messages — but always save before proceeding.
+
+#### 4e. Parse and apply from disk
+
+Now shell out to the parser:
 ```
-python scripts/apply_actions.py
+python scripts/parse_round_actions.py <run_id> --round <N> --log-llm-calls \
+    | python scripts/apply_actions.py
 ```
-(i.e. shell the payload in via stdin). This appends new events, updates counters, wires new follows, and bumps `state.current_round`.
+
+`parse_round_actions.py` handles the in-context-heavy work in its own subprocess budget:
+- Reads every `runs/<run_id>/round_<NN>_responses/agent_*.txt`
+- Extracts the first JSON object from each (tolerates raw JSON, markdown-fenced JSON, and prose-wrapped JSON)
+- Validates each action against the schema
+- Falls back to `DO_NOTHING` with a specific reason string for any response that fails to parse or validate (so the round applies cleanly even if 2 of 40 were malformed)
+- Cross-references `round_<NN>_manifest.json` to get per-agent model assignments
+- With `--log-llm-calls`, appends 40 rows to `llm_calls.jsonl` (one per agent, using the manifest's model)
+- Emits the apply_actions payload on stdout
+
+The orchestrator's only job between spawn and apply is: save the 40 files, then run one shell pipeline. Everything else is delegated to the subprocess.
+
+`apply_actions.py` then appends new events, updates counters, wires new follows, and bumps `state.current_round`.
 
 **Validate the round manifest** after the apply step lands:
 ```
