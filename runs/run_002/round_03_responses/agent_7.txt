@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "THIS. This is exactly what I'm talking about. Two hospitals. Same pattern. The AUTO-REASSIGN logic isn't a bug—it's *implemented*. Decision trees buried in vendor code, pulling from risk scoring models that were trained on... what? Historical data that was already biased? I've seen the feature flags. I've seen which zip codes trigger different pathways. St. Mary's silence + Hospital #2 silence = institutional knowledge of the system. They know. They just aren't saying it publicly. The pattern is REAL."
+}
+```

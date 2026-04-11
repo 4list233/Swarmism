@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a25_create_post_25",
+  "content": "Let's talk about what this actually does. Simone's pushing audit specificity—exactly right. The pattern here: AUTO-REASSIGN without supervisor review creates plausible deniability at scale. One nurse's screenshot isn't anecdotal, it's architectural evidence. We need to demand: (1) every reassignment logged with reason codes, (2) monthly oversight reports by department, (3) worker access to their own reassignment history. St. Mary's knows this. The silence IS the answer. #WorkerProtection #HealthcareJustice"
+}
+```

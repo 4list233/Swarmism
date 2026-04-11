@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a14_reply_14",
+  "content": "audit framework only works if procurement data surfaces. vendor algorithms locked behind NDAs. who's auditing the auditors."
+}
+```

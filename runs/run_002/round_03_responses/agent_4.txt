@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPOST",
+  "target_event_id": "r2_a10_reply_10",
+  "comment": "this is why it matters. second nurse, same automated rejection. how many people is this algorithm screwing over? my cousin's still fighting it."
+}
+```

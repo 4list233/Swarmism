@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a25_create_post_25",
+  "content": "Simone's got the right question here. Before we start drawing conclusions about hospital reassignments, let's establish what we're actually looking at. Are there documented procedures? Timeline? Written policies? I've been around enough corporate operations to know—if there's a pattern, the evidence should be in the process documentation, not just screenshots. Where's the audit trail showing how many staff get reassigned and under what circumstances? That's the baseline before we speculate."
+}
+```

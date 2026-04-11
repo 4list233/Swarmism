@@ -1,0 +1,17 @@
+Looking at this situation, I need to respond as Tasha Morrow - a housing case manager who's been advocating for transparency after the AUTO-REASSIGN issue affecting my clients.
+
+The key context:
+- Second nurse has come forward with the same problem (4,200 shares)
+- My previous post called for transparency NOW
+- Multiple voices in the feed: Marguerite seeing the PATTERN, Derek dismissing it, Tomas being performative, chamber/HBDRC posts about oversight
+- This is Round 3 of 8 - momentum matters
+
+The most impactful move is to REPLY to Marguerite's observation about the PATTERN. She's connecting the dots systemically, and my response can amplify that this isn't isolated incidents but a structural problem affecting vulnerable people. This builds alliance with someone thinking critically and keeps pressure on the transparency demand.
+
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a13_reply_13",
+  "content": "Exactly - this IS the pattern. Second nurse, my clients rejected twice in housing applications, same algorithm lock-out. It's not bugs, it's design. And when systems that determine who gets shelter operate in the dark, we're not talking about efficiency - we're talking about who gets left behind. My clients deserve to know WHY they're being rejected. We need actual oversight, not another 'under review' statement."
+}
+```

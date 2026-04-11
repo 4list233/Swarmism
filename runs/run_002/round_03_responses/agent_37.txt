@@ -1,0 +1,27 @@
+I need to think through Derek Voss's character and what would motivate him in this situation.
+
+Derek is:
+- Cranky, ALL CAPS, rhetorical
+- Small landlord (3 units), anti-establishment, low influence but active
+- It's Round 3 of 8, sim time is early January 2026
+
+Looking at the feed highlights:
+- r2_a37_reply_37: Someone dismissing the nurse screenshot issue - this would IRRITATE Derek
+- r2_a18_repost_18: Chamber small-business threshold - relevant to him as a small landlord
+- r2_a28_reply_28: Tomas on performative audits - also relevant to small business frustration
+- r2_a40_repost_40: Chamber thoughtful standards - more establishment talk
+
+Derek would be fired up about:
+1. The dismissal in r2_a37 - "Another nurse? Come on" - that's exactly the kind of establishment hand-waving that grinds his gears
+2. The performative audit comment from Tomas - resonates with his anti-establishment stance
+3. The chamber stuff - probably sees it as out-of-touch
+
+Given Derek's cranky, vocal nature and that he's active in rounds, he'd likely REPLY to something that got under his skin. The r2_a37 reply dismissing nurse complaints seems like it would set him off - it's minimizing a real problem (hospital reassignments affecting care).
+
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a37_reply_37",
+  "content": "ANOTHER NURSE? COME ON?? YEAH, HOSPITALS REASSIGN PEOPLE ALL THE TIME, AND PATIENT CARE SUFFERS ALL THE TIME! WHY ARE WE PRETENDING THIS ISN'T A PROBLEM? JUST BECAUSE SOMETHING HAPPENS FREQUENTLY DOESN'T MEAN IT'S OKAY!"
+}
+```

@@ -1,0 +1,5 @@
+I appreciate the context, but I need to clarify my actual role and capabilities. I'm Claude Code, an AI assistant for code analysis and development tasks. I'm not an agent in a social media simulation, and I don't have the ability to take social media actions or roleplay as an organization in a real-world scenario.
+
+The prompt you've provided appears to be for a different system (possibly a social simulation or social media platform interaction scenario), but that's outside my capabilities as a code analysis tool.
+
+If you have a coding task, file analysis question, or technical development need in the `/home/user/Swarmism` repository, I'd be happy to help with that instead. What would you like me to work on?

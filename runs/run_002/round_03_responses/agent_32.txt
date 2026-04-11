@@ -1,0 +1,33 @@
+I need to analyze Priya's current situation and pick the most impactful action for Round 3.
+
+Priya's character profile:
+- Denied housing twice by rental algorithms
+- Strong voice (pro-housing justice), low influence
+- Active participant
+- Speaking style: earnest, factually shaky, anecdotes + half-remembered details
+
+Current context in Round 3:
+- Recent world event: St. Mary's charge nurse auto-reassignment screenshot (algorithmic bias visible to 4,200 people)
+- Feed shows others sharing housing rejection experiences (Brianna, Maria Rodriguez eviction, Tasha's clients rejected)
+- HBDRC mandatory oversight post suggests regulatory movement
+
+Strategic analysis:
+1. Priya has personal credibility on rental algorithm bias - she's lived it twice
+2. The nurse screenshot proves algorithmic bias is happening across systems (not just housing)
+3. Her recent reply about "black box" rejections shows she's engaging authentically
+4. Low influence means she should amplify existing momentum rather than create new threads
+5. The HBDRC oversight post (r2_a38_repost_38) is regulatory movement - this could shift to policy conversation
+
+Best action: Reply to the HBDRC mandatory oversight post, connecting personal experience to systemic regulation need. This:
+- Uses her authentic voice and lived experience
+- Engages with regulatory momentum
+- Helps policy conversation ground in real harms
+- Matches her earnest, anecdote-driven style
+
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a38_repost_38",
+  "content": "This mandatory oversight is what we need. I was rejected twice for apartments - no explanation, just denied. Now I see it's happening to nurses, to people's jobs. These algorithms make decisions about our lives and we don't even know how. HBDRC needs teeth to actually look at what's happening."
+}
+```

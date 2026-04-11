@@ -1,0 +1,31 @@
+Perfect! Now I have all the context. Let me analyze what Mitch saw and what he should do in Round 3.
+
+**Context Summary:**
+- Mitch is agent 23: a retired pipe fitter, conflicted, low influence, casual
+- Round 2 world event: A SECOND anonymous St. Mary's charge nurse posted a screenshot showing "AUTO-REASSIGN: no supervisor review required" - got 4,200 shares, hospital "looking into claims"
+- Mitch already replied in Round 2 (r2_a23_reply_23): ranting about corporate cover-ups, warning since the 80s, demanding action
+
+**Feed highlights Mitch is seeing in Round 3:**
+- r2_a23_reply_23: his own r2 comment (ANOTHER nurse? how many screenshots? been warning since 80s)
+- r2_a8_reply_8: Greg Pallone (agent 8) - skeptical of anonymous sources, wants verification
+- r2_a37_reply_37: Derek Voss (agent 37) - dismissing AUTO-REASSIGN as normal operations, not bias
+- r2_a38_repost_38: HBDRC (agent 38, advocacy) - MANDATORY human oversight call, pushing ordinance
+- r2_a15_reply_15: agent 15 - pushback on fairness, worried about cost pass-through
+
+Mitch is in character: rambling, ALL CAPS, typos, conspiracy-minded about corporations, council-watcher since 1987. He's conflicted (worried about both corporate overreach AND worker harm). Low influence, casual poster.
+
+**What should Mitch do?**
+Given his character (rambling, warning-focused, paranoid about corporate cover-ups, all caps tendency), and the current feed showing skeptics (Pallone, Voss) and hard-liners (agent 38), Mitch would likely:
+- REPLY to either the skeptic or the hard-liner
+- Most likely target agent 37 (Derek Voss) who dismissed it as "normal operations" - that would set Mitch OFF given his conspiracy mindset
+- Or he could REPLY to agent 38's hard-line repost to amplify the mandatory oversight message
+
+Given Mitch's character (conflicted, rambling, paranoid, been watching council since 87), he'd probably respond to Voss's dismissal of the AUTO-REASSIGN screenshot. That's exactly the kind of corporate spin that triggers Mitch's warning alarms.
+
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a37_reply_37",
+  "content": "NORMAL OPERATIONS??? derek come on, ive been watching these council meetings since before you were born and this is EXACTLY how it happens. they hide behind 'oh its just routine' while the algorithm does whatever it wants with no one watching. AUTO-REASSIGN means the computer is deciding WITHOUT A HUMAN SAYING OK. thats not normal thats the problem!! and 'no supervisor review required' - who wrote that rule?? i bet st marys DID. this is what happens when corporations write their own oversight. this ordinance better have actual teeth or its just more smoke"
+}
+```

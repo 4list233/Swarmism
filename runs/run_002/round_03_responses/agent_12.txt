@@ -1,0 +1,3 @@
+```json
+{"action":"CREATE_POST","content":"DEVELOPING: A second St. Mary's night-shift charge nurse has shared what appears to be a screenshot of the disputed AUTO-REASSIGN system — corroborating an earlier account, officials said. The hospital has declined comment. Tribune reporter @sasha_venn is actively reviewing documentation. If you have records, internal communications, or direct knowledge of this system's deployment, contact our secure tip line. This story is moving. #AutoReassign #StMarys #HarborBay","hashtags":["AutoReassign","StMarys","HarborBay"]}
+```

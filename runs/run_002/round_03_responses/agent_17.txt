@@ -1,0 +1,7 @@
+```json
+{
+  "action": "LIKE",
+  "target_event_id": "r2_world_1775884150",
+  "reason": "Nurse posting same type of internal screenshot evidence. Signal agreement without drawing attention. Can't stay completely silent when others are risking exposure."
+}
+```

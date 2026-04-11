@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a14_reply_14",
+  "content": "Preethi, you've identified the precise gap. My prior work on audit framework specificity (Voss et al., 2024) showed that generic compliance audits miss domain-specific failure modes in scheduling systems. The AUTO-REASSIGN logic requires three distinct audit vectors: (1) algorithmic bias detection across patient demographics, (2) human factors validation of override patterns, (3) temporal analysis of reassignment clustering. A 40-day audit without these vectors will produce false negatives. The hospital's silence suggests awareness of this limitation. We need to push for technical audit criteria, not just timeline compliance."
+}
+```

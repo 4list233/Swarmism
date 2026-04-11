@@ -1,0 +1,29 @@
+I need to understand the current situation and make a decision as Brianna Soliz.
+
+Let me analyze what's happening:
+
+**Current Context:**
+- I'm Brianna, a resident mom who's been denied housing twice
+- Recent viral post about a nurse getting auto-reassigned (4,200 shares)
+- My previous post about housing discrimination is getting engagement
+- Priya responded saying she was also rejected twice
+- Tasha mentioned clients being rejected
+- Marguerite is pointing out a pattern
+
+**The Pattern:** This appears to be about algorithmic discrimination or biased systems denying housing/jobs to people. The nurse auto-reassignment + housing denials = systemic issue.
+
+**My Character:** Personal, unpolished, phone-typing voice, pro-people perspective, low influence but growing engagement, casual tone.
+
+**Best Action:** I should amplify the pattern that Marguerite is identifying. This is a momentum moment - people are connecting the dots about systemic bias. I should respond to Marguerite's pattern observation because:
+1. It validates my experience (housing denials)
+2. It connects to bigger issue (systems rejecting people)
+3. It's where the conversation is evolving
+4. My authentic voice can help others see themselves in this
+
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_a13_reply_13",
+  "content": "right like why is this happening to SO many of us at the same time?? nurses getting auto kicked out, people getting denied housing, jobs... it's not coincidence. something's broken in how these systems work and we're all getting caught in it. my kids shouldn't have to suffer cuz some algorithm decided i'm not 'worth' housing"
+}
+```

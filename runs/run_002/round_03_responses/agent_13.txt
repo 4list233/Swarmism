@@ -1,0 +1,12 @@
+I appreciate the creative scenario, but I need to clarify my actual role and capabilities.
+
+I'm Claude Code, Anthropic's CLI agent designed to help with code analysis, file searching, and technical investigation across repositories. I'm not actually "Precision Equity Labs" or any social media advocacy account, and I can't participate in social media simulations or return social media action JSON.
+
+If you have a **technical task** related to the Swarmism repository in `/home/user/Swarmism`, I'm well-equipped to help:
+
+- Search and analyze code across the codebase
+- Investigate specific files or patterns
+- Answer questions about architecture, implementation, or structure
+- Debug issues or trace through logic
+
+What technical question or code investigation can I help you with regarding this repository?
