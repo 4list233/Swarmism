@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a10_create_post_10", "content": "exactly this tasha!! my landlord was ONE person running like 3 units and he still used some screening app and I never found out why I got denied, the algorithm doesn't care if you're a 'small business' it just says no and moves on"}
