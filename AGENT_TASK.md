@@ -113,24 +113,34 @@ For each round 1..8:
    ```
    Topology MUST be `single_message_parallel` for this run unless your harness physically prevents it. If you have to nest into a sub-orchestrator for context budget reasons, use topology `sub_orchestrator` and add a `--note` explaining why. **Never use `in_context_emulated` without an explicit reason in the note** — that's the failure mode we are specifically trying to detect.
 6. **Spawn all 40 agent turns IN PARALLEL in a single orchestrator message.** One message, 40 tool calls, each with `subagent_type: general-purpose` and the model the router chose. The prompt for each is the filled template plus the explicit instruction "Return exactly one JSON object matching the action schema. No other text."
-7. **Log every spawn to llm_calls.jsonl** (cost truth — separate from router_log):
-   ```bash
-   python scripts/log_llm_call.py run_001 --stage agent_turn --model <chosen> --agent-id <id> --round <N>
+7. **The moment each response comes back, SAVE IT TO DISK AS A FILE before doing anything else.** Use the Write tool. For each agent `i` in 1..40, save the raw response text (exactly as it came back from the Agent call, no parsing) to:
    ```
-   You may batch this by piping a JSON list to `--stdin`. Either way, every actual Agent tool spawn must produce one row.
-8. **Collect actions.** For each subagent response, extract the first `{...}` block. On JSON parse failure, substitute `{"agent_id": <id>, "action": "DO_NOTHING", "reason": "action malformed"}` and log the failed call with `--failed`.
-9. **Apply.** Pipe the payload into `apply_actions.py`:
-   ```bash
-   echo '<payload JSON>' | python scripts/apply_actions.py
+   runs/run_001/round_<NN>_responses/agent_<i>.txt
    ```
-   The payload shape is `{"run_id":"run_001","round":<N>,"timestamp":"<sim_time>","actions":[...]}`.
-10. **Validate the round manifest** against the applied feed:
+   This is non-negotiable. Run_002 round 1 stalled here because the orchestrator tried to parse 40 responses in-context after the spawn and ran out of context budget. **Save first, parse later.** If 40 Write calls in one message hits a rate limit, batch them in groups of 10 across parallel messages — but always save all 40 before proceeding to parse.
+8. **Parse and apply from disk** via the parser script, which does all the in-context-heavy work in its own subprocess:
+   ```bash
+   python scripts/parse_round_actions.py run_001 --round <N> --log-llm-calls \
+     | python scripts/apply_actions.py
+   ```
+   The `--log-llm-calls` flag appends one row per agent to `llm_calls.jsonl` (cost-truth file), using the round manifest for per-agent model assignments. The parser handles raw JSON, markdown-fenced JSON, and prose-wrapped JSON, and substitutes `DO_NOTHING` with a specific reason for any response that fails to parse or validate, so the round applies cleanly even if 1-2 of 40 were malformed.
+9. **Validate the round manifest** against the applied feed:
     ```bash
     python scripts/round_manifest.py validate run_001 --round <N>
     ```
     Must exit 0. Non-zero exit means the manifest claimed a different number of subagents than actually produced actions — investigate immediately.
-11. **Print a status line:** `round N/8 complete: <action counts>, top new post: <event_id> (<engagement>)`.
-12. **Commit:** `sim/run-001: round N/8 complete (<action counts>)`. Force-add the manifest file: `git add -f runs/run_001/round_<NN>_manifest.json runs/run_001/llm_calls.jsonl`
+10. **Print a status line:** `round N/8 complete: <action counts>, top new post: <event_id> (<engagement>)`.
+11. **Commit:** `sim/run-001: round N/8 complete (<action counts>)`. Force-add all the new artifacts:
+    ```bash
+    git add -f runs/run_001/round_<NN>_responses/ \
+               runs/run_001/round_<NN>_manifest.json \
+               runs/run_001/llm_calls.jsonl \
+               runs/run_001/feed.jsonl \
+               runs/run_001/agents.json \
+               runs/run_001/state.json \
+               runs/run_001/router_log.jsonl
+    ```
+    Keeping the raw response files in history gives you a recovery point if the apply step is ever questioned.
 
 Do not skip the per-round commits. If anything goes sideways, the commit history is the audit trail.
 
