@@ -37,14 +37,45 @@ from typing import Any
 
 
 # ---------------------------------------------------------------------------
+# Disabled models.
+# ---------------------------------------------------------------------------
+# Any model in this set is never returned from decide(). If a task's rubric
+# says "use haiku" but haiku is disabled, the router bumps up one tier and
+# records the adjustment in the audit trail.
+#
+# HAIKU DISABLED AFTER RUN_002
+# ----------------------------
+# Run_002 had 103 failed agent_turn calls out of 360 total (28.6% refusal
+# rate). Every single failed call was Haiku; zero Sonnet failures, zero
+# Opus failures. Haiku refused to roleplay personas with strong stances,
+# pseudonymous accounts (Whistleblower entity type), and late-round content
+# where the feed accumulated topically-charged posts. The refusal pattern
+# got worse as the run progressed (R1: 0% failed, R8: 67.5% failed) and
+# invalidated most of round 8's agent actions. Cheap-model savings weren't
+# worth the data quality collapse.
+#
+# To re-enable Haiku later (if a future model iteration improves its
+# roleplay willingness), remove it from DISABLED_MODELS. The rubric in
+# TASK_BASE below is left unchanged, so the base decisions still document
+# "what would haiku handle if allowed" — and the adjustment log shows the
+# disable firing. See LEARNING.md part 5 for the full context.
+# ---------------------------------------------------------------------------
+DISABLED_MODELS: set[str] = {"haiku"}
+
+
+# ---------------------------------------------------------------------------
 # Rubric: base model per task.
 # ---------------------------------------------------------------------------
 # Keep this table short. Tasks not listed default to sonnet.
 #
 # Model meanings:
-#   - haiku:  high-volume, structured, repetitive, bounded output. ~$
+#   - haiku:  (DISABLED, see above) high-volume, structured, bounded. ~$
 #   - sonnet: creative-but-structured, synthesis, most report sections. ~$$
 #   - opus:   deep reasoning, holistic judgment, cross-section synthesis. ~$$$$
+#
+# With haiku disabled, any rubric entry saying "haiku" is bumped to sonnet
+# at decision time. The rubric itself reflects the cost-ideal routing and
+# is intentionally left unchanged so the original intent stays documented.
 # ---------------------------------------------------------------------------
 TASK_BASE = {
     # Stage 1: ontology. Shapes everything downstream. Worth the Opus tax.
@@ -133,6 +164,27 @@ def _bump(model: str, delta: int) -> str:
     return BY_RANK[new_rank]
 
 
+def _apply_disabled(model: str) -> tuple[str, bool]:
+    """
+    If `model` is in DISABLED_MODELS, bump it up one tier at a time until
+    it lands on an enabled model. Returns (new_model, was_bumped).
+
+    Only bumps upward (toward opus) — we never silently downgrade, because
+    the whole point of disabling a model is to avoid its failure mode.
+    """
+    bumped = False
+    while model in DISABLED_MODELS:
+        bumped = True
+        new_rank = RANK[model] + 1
+        if new_rank > 2:
+            # Can't bump higher than opus. Return opus even if opus is
+            # disabled — the caller sees a non-disabled model eventually
+            # or we hit this ceiling and the caller has to notice.
+            return "opus", bumped
+        model = BY_RANK[new_rank]
+    return model, bumped
+
+
 def decide(task: str, signals: dict[str, Any] | None = None) -> Decision:
     """
     Core routing function. Returns a Decision with the final model and the
@@ -197,25 +249,35 @@ def decide(task: str, signals: dict[str, Any] | None = None) -> Decision:
 
     # --- Downgrade signals -------------------------------------------------
 
-    # Explicit low-stakes signal → downgrade one tier (but never below haiku).
+    # Explicit low-stakes signal → downgrade one tier.
     if signals.get("stakes") == "low":
         before = model
         model = _bump(model, -1)
         if model != before:
             adjustments.append(f"stakes=low: {before}→{model}")
 
-    # Dry-run / smoke-test signal → clamp to haiku.
+    # Dry-run / smoke-test signal → clamp to the cheapest available model.
     if signals.get("dry_run") is True:
         before = model
         model = "haiku"
         if before != "haiku":
             adjustments.append(f"dry_run=True: {before}→haiku")
 
+    # --- Disabled-model enforcement ---------------------------------------
+    # After all signal adjustments, if the landing model is disabled,
+    # bump it up to the next enabled tier. This has to be last so it
+    # overrides even the dry_run clamp.
+    final_model, was_disabled_bump = _apply_disabled(model)
+    if was_disabled_bump:
+        adjustments.append(
+            f"disabled={sorted(DISABLED_MODELS)}: {model}→{final_model}"
+        )
+
     return Decision(
         task=task,
         signals=signals,
         base_model=base_model,
-        final_model=model,
+        final_model=final_model,
         adjustments=adjustments,
         reason=reason,
     )

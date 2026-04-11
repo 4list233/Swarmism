@@ -39,7 +39,13 @@ def main(argv: list[str]) -> int:
     state = load_json(p.state)
     agents_doc = load_json(p.agents)
     sim_config = load_json(p.sim_config)
-    events = list(iter_jsonl(p.feed))
+    raw_events = list(iter_jsonl(p.feed))
+
+    # Split events by whether they're real agent choices or parser fallbacks.
+    # Real report stats come from the real pool; the fallback count gets
+    # reported separately as a data-quality signal.
+    fallback_events = [e for e in raw_events if e.get("fallback", False)]
+    events = [e for e in raw_events if not e.get("fallback", False)]
 
     agents_by_id = {a["agent_id"]: a for a in agents_doc["agents"]}
 
@@ -49,6 +55,11 @@ def main(argv: list[str]) -> int:
     for e in events:
         r = int(e.get("round", 0))
         action_counts_per_round.setdefault(r, Counter())[e.get("action", "?")] += 1
+
+    fallback_counts_per_round: dict[int, int] = {}
+    for e in fallback_events:
+        r = int(e.get("round", 0))
+        fallback_counts_per_round[r] = fallback_counts_per_round.get(r, 0) + 1
 
     def top_by(key: str) -> list[dict]:
         sortable = [e for e in content_events if int(e.get(key, 0)) > 0]
@@ -84,12 +95,27 @@ def main(argv: list[str]) -> int:
         for sched in scheduled
     ]
 
+    # Data-quality signal: how many per-round actions were parser fallbacks
+    # rather than real agent responses. High values here mean the late
+    # rounds are contaminated and the report synthesis should weigh
+    # early-round evidence more heavily.
+    total_agent_turn_rows = sum(
+        1 for e in raw_events if e.get("agent_id") is not None and e.get("round", 0) > 0
+    )
+    total_fallbacks = len(fallback_events)
+    refusal_rate = (
+        total_fallbacks / total_agent_turn_rows if total_agent_turn_rows > 0 else 0.0
+    )
+
     summary = {
         "run_id": args.run_id,
         "agent_count": len(agents_doc["agents"]),
         "rounds_completed": state.get("current_round", 0),
-        "total_events": len(events),
+        "total_events": len(events),                    # real events only
         "content_events": len(content_events),
+        "fallback_events": total_fallbacks,
+        "refusal_rate_overall": round(refusal_rate, 3),
+        "fallbacks_per_round": {str(r): n for r, n in sorted(fallback_counts_per_round.items())},
         "events_per_round": {str(r): dict(c) for r, c in sorted(action_counts_per_round.items())},
         "start_stances": dict(start_stance_counter),
         "influence_distribution": dict(influence_counter),

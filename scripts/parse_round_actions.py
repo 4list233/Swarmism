@@ -128,7 +128,15 @@ def _extract_first_json_object(text: str) -> str | None:
 
 
 def _do_nothing(agent_id: int, reason: str) -> dict[str, Any]:
-    return {"agent_id": agent_id, "action": "DO_NOTHING", "reason": reason}
+    # fallback=True marks this as a parser-substituted DO_NOTHING (not a real
+    # agent choice). Downstream consumers (section_evidence.py, sim_summary.py)
+    # use this to filter out parser noise from real discourse data.
+    return {
+        "agent_id": agent_id,
+        "action": "DO_NOTHING",
+        "reason": reason,
+        "fallback": True,
+    }
 
 
 def _validate_action(action: dict[str, Any]) -> tuple[bool, str]:
@@ -179,6 +187,9 @@ def _parse_file(path: Path, agent_id: int) -> tuple[dict[str, Any], str]:
     # Inject the agent_id from the filename, overriding any value the model
     # may have returned (models sometimes echo an agent_id field that's wrong).
     action["agent_id"] = agent_id
+    # Real agent choices are explicitly not fallbacks. Set this so downstream
+    # filters can trust the field is always present.
+    action["fallback"] = False
     return action, "ok"
 
 

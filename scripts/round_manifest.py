@@ -123,9 +123,12 @@ def cmd_validate(args: argparse.Namespace) -> int:
 
     manifest = load_json(target)
 
-    # Count agent actions in this round (excluding WORLD_EVENT).
+    # Count agent actions in this round (excluding WORLD_EVENT), separating
+    # real agent choices from parser-substituted fallbacks. The fallback
+    # count is critical data-quality signal that run_002 taught us to track.
     actions_in_round = 0
-    distinct_agent_ids = set()
+    distinct_agent_ids: set[int] = set()
+    fallback_count = 0
     for e in iter_jsonl(p.feed):
         if e.get("round") != args.round:
             continue
@@ -134,6 +137,8 @@ def cmd_validate(args: argparse.Namespace) -> int:
         actions_in_round += 1
         if e.get("agent_id") is not None:
             distinct_agent_ids.add(e["agent_id"])
+        if e.get("fallback", False):
+            fallback_count += 1
 
     declared = manifest.get("subagent_count", 0)
     declared_ids = {sa.get("agent_id") for sa in manifest.get("subagents", [])}
@@ -151,13 +156,31 @@ def cmd_validate(args: argparse.Namespace) -> int:
     if extra:
         issues.append(f"action recorded but not declared: {sorted(extra)}")
 
+    # Refusal-rate warning (non-fatal, surfaces in the result).
+    warnings: list[str] = []
+    refusal_rate = fallback_count / actions_in_round if actions_in_round > 0 else 0.0
+    if refusal_rate >= 0.15:
+        warnings.append(
+            f"high refusal rate: {fallback_count}/{actions_in_round} "
+            f"({refusal_rate:.0%}) of round {args.round} actions were parser fallbacks. "
+            f"Late-round data quality is degraded. See build_agent_prompt.py rationale."
+        )
+    elif refusal_rate >= 0.05:
+        warnings.append(
+            f"moderate refusal rate: {fallback_count}/{actions_in_round} "
+            f"({refusal_rate:.0%}) of round {args.round} actions were parser fallbacks."
+        )
+
     result = {
         "round": args.round,
         "topology": manifest.get("topology"),
         "declared_subagents": declared,
         "actions_observed": actions_in_round,
         "distinct_agents_acted": len(distinct_agent_ids),
+        "fallback_count": fallback_count,
+        "refusal_rate": round(refusal_rate, 3),
         "issues": issues,
+        "warnings": warnings,
         "ok": len(issues) == 0,
         "validated_at": dt.datetime.now().isoformat(timespec="seconds"),
     }
@@ -183,17 +206,44 @@ def cmd_summary(args: argparse.Namespace) -> int:
                 "topology": m.get("topology"),
                 "declared": m.get("subagent_count"),
                 "validated": "ok" if v.get("ok") else ("FAIL" if v else "not_validated"),
+                "fallback_count": v.get("fallback_count", 0),
+                "refusal_rate": v.get("refusal_rate", 0.0),
                 "issues": v.get("issues", []),
+                "warnings": v.get("warnings", []),
             }
         )
 
-    print(json.dumps({"run_id": args.run_id, "rounds": rows}, ensure_ascii=False, indent=2))
+    # Aggregate refusal picture across the whole run.
+    total_fallbacks = sum(r.get("fallback_count", 0) or 0 for r in rows)
+    total_declared = sum(r.get("declared", 0) or 0 for r in rows)
+    agg_refusal = total_fallbacks / total_declared if total_declared else 0.0
 
-    # Non-zero exit if any round used a degenerate topology or has unresolved issues.
+    print(
+        json.dumps(
+            {
+                "run_id": args.run_id,
+                "rounds": rows,
+                "aggregate": {
+                    "total_rounds": len(rows),
+                    "total_declared": total_declared,
+                    "total_fallbacks": total_fallbacks,
+                    "aggregate_refusal_rate": round(agg_refusal, 3),
+                },
+            },
+            ensure_ascii=False,
+            indent=2,
+        )
+    )
+
+    # Non-zero exit if any round used a degenerate topology, has
+    # unresolved issues, or hit a high refusal rate (>=15%). Warnings
+    # alone don't fail — only structural issues or severe degradation.
     bad = [
         r
         for r in rows
-        if r["topology"] in ("in_context_emulated", "serial") or r["validated"] != "ok"
+        if r["topology"] in ("in_context_emulated", "serial")
+        or r["validated"] != "ok"
+        or (r.get("refusal_rate", 0) or 0) >= 0.15
     ]
     return 0 if not bad else 5
 

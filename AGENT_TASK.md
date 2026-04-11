@@ -98,13 +98,17 @@ Commit: `sim/run-001: stage 0 - initialize run`
 For each round 1..8:
 
 1. **Scheduled events.** If `sim_config.scheduled_events` has an entry with matching round, inject it via `inject_world_event.py` first.
-2. **Compute visible feeds.** `python scripts/visible_feed.py run_001`. Capture the JSON.
-3. **Build per-agent prompts.** For each of the 40 agents, fill `prompts/agent_turn.md` using that agent's record from `agents.json` plus its feed slice from the visible_feed output.
+2. **Build per-agent prompts via the canonical script** (which internally runs visible_feed):
+   ```bash
+   python scripts/build_agent_prompt.py run_001
+   ```
+   Writes 40 prompt files to `runs/run_001/round_<NN>_prompts/agent_<i>.txt`. **Do NOT hand-write compact prompts** — run_002 surfaced that compact prompts dropping the "simulated social media world" framing spiked the refusal rate from 2% at round 2 to 67% at round 8. The canonical builder guarantees the full template with all placeholders filled.
+3. **Read each prompt file via the Read tool** right before spawning. Do not re-synthesize the prompt text in the orchestrator — the file is the source of truth.
 4. **Route per agent.** For each agent call, consult:
    ```
    python scripts/router.py agent_turn '{"influence":"<level>","round":<N>,"total_rounds":8}'
    ```
-   Append the full decision (`--explain`) to `runs/run_001/router_log.jsonl`.
+   Append the full decision (`--explain`) to `runs/run_001/router_log.jsonl`. Note: **haiku is disabled**, so the router will never return it — low/medium influence agents get Sonnet, high-influence pivot rounds get Opus.
 5. **Declare the spawn topology BEFORE spawning** — write the round manifest:
    ```bash
    python scripts/round_manifest.py write run_001 --round <N> \
@@ -132,7 +136,8 @@ For each round 1..8:
 10. **Print a status line:** `round N/8 complete: <action counts>, top new post: <event_id> (<engagement>)`.
 11. **Commit:** `sim/run-001: round N/8 complete (<action counts>)`. Force-add all the new artifacts:
     ```bash
-    git add -f runs/run_001/round_<NN>_responses/ \
+    git add -f runs/run_001/round_<NN>_prompts/ \
+               runs/run_001/round_<NN>_responses/ \
                runs/run_001/round_<NN>_manifest.json \
                runs/run_001/llm_calls.jsonl \
                runs/run_001/feed.jsonl \
@@ -140,7 +145,7 @@ For each round 1..8:
                runs/run_001/state.json \
                runs/run_001/router_log.jsonl
     ```
-    Keeping the raw response files in history gives you a recovery point if the apply step is ever questioned.
+    Keeping the raw prompt AND response files in history gives you a recovery point if the apply step is ever questioned, and lets you re-run variants via `replay_with_variant.py` later.
 
 Do not skip the per-round commits. If anything goes sideways, the commit history is the audit trail.
 

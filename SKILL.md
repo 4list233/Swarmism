@@ -50,18 +50,20 @@ swarmsim/
 │   └── report_section.md
 ├── scripts/
 │   ├── state.py                  ← shared helpers (import-only)
-│   ├── router.py                 ← model router (CLI + library)
+│   ├── router.py                 ← model router (CLI + library); haiku DISABLED
 │   ├── init_run.py               ← create new run directory
 │   ├── assemble_personas.py      ← merge persona batches into agents.json
 │   ├── compute_follows.py        ← wire follow graph after personas exist
 │   ├── visible_feed.py           ← compute per-agent feeds for a round
+│   ├── build_agent_prompt.py     ← CANONICAL prompt builder for agent turns
 │   ├── round_manifest.py         ← per-round spawn topology (write/validate/summary)
 │   ├── parse_round_actions.py    ← parse raw response files → apply_actions payload
 │   ├── log_llm_call.py           ← append-only LLM call logger (cost truth)
 │   ├── apply_actions.py          ← stdin: batch of actions → feed.jsonl + agents.json
 │   ├── inject_world_event.py     ← scheduled or user-injected world events
-│   ├── sim_summary.py            ← stats for report planner
-│   ├── section_evidence.py       ← filter feed → one section's evidence bundle
+│   ├── replay_with_variant.py    ← clone + counterfactual variant + truncate
+│   ├── sim_summary.py            ← stats for report planner (excludes fallbacks)
+│   ├── section_evidence.py       ← filter feed → section evidence (excludes fallbacks)
 │   └── render_report.py          ← assemble final report.md
 ├── seeds/
 │   └── example.md            ← demo seed (Harbor Bay AI ordinance)
@@ -77,8 +79,11 @@ swarmsim/
         ├── router_log.jsonl        ← every model-routing decision (FREE; pure Python)
         ├── llm_calls.jsonl         ← every actual Agent tool spawn (COST; truth source)
         ├── round_NN_manifest.json  ← declared spawn topology + post-hoc validation
+        ├── round_NN_prompts/       ← canonical prompts from build_agent_prompt.py
+        │   └── agent_*.txt
         ├── round_NN_responses/     ← raw agent response files (recovery point)
         │   └── agent_*.txt
+        ├── variant.json            ← (variant runs only) replay_with_variant marker
         └── report/
             ├── outline.json
             ├── section_01.md ... section_NN.md
@@ -167,13 +172,17 @@ This prints JSON with per-agent feed slices and self-recent-actions. Capture it.
 
 #### 4c. Spawn all agent turns in parallel
 
-For each agent (in `agents.json`), build the `prompts/agent_turn.md` filled template. Substitute every `{{...}}` placeholder from the agent's record + the visible_feed output + the round + sim_time + the most recent WORLD_EVENT (if any fired this round).
+**Build all N agent prompts via the canonical script.** Do NOT hand-write compact prompts inline — run_002 surfaced that compact prompts dropping the "simulated social media world" framing spiked the refusal rate from 2% (round 2) to 67% (round 8). The fix is one canonical prompt filler:
+```
+python scripts/build_agent_prompt.py <run_id>
+```
+This writes `runs/<run_id>/round_<NN>_prompts/agent_<i>.txt` for every agent, using the full `prompts/agent_turn.md` template with every `{{PLACEHOLDER}}` substituted from that agent's record, its visible feed slice, the round / sim_time, and the most recent world event. The script fails loudly if any placeholder is left unfilled. **Read each prompt file via the Read tool before spawning** — never generate the prompt text inline in the orchestrator.
 
 **Model selection per agent.** For each agent call, ask the router:
 ```
 python scripts/router.py agent_turn '{"influence":"<a.influence>","round":<N>,"total_rounds":<R>}'
 ```
-- Low/medium influence → haiku (fast, cheap)
+- Low/medium influence → sonnet (haiku is disabled — see router.py DISABLED_MODELS for context)
 - High influence → sonnet (or opus on the first and last round)
 
 **Declare the spawn topology BEFORE spawning.** Write the round manifest first:
@@ -310,12 +319,35 @@ Or just do the append inline from within your orchestration loop — whichever i
 | Ontology | `ontology_generation` | opus | — (opus is the top) |
 | Personas (per batch) | `persona_generation` | sonnet | `input_size>60k` → opus |
 | Sim config | `sim_config_generation` | sonnet | `stakes=high` → opus |
-| Agent turn (normal) | `agent_turn` | haiku | `influence=high` → sonnet; high-influence + pivot round → opus |
+| Agent turn (normal) | `agent_turn` | ~~haiku~~ → **sonnet** | `influence=high` → sonnet; high-influence + pivot round → opus |
 | Agent turn (influencer) | `agent_turn_influencer` | sonnet | pivot round → opus |
 | Report planning | `report_planning` | opus | — |
 | Report section (routine) | `report_section_routine` | sonnet | — |
 | Report section (synthesis/exec) | `report_section_synthesis` | opus | — |
-| Report section (descriptive) | `report_section_descriptive` | haiku | — |
-| JSON repair | `json_repair` | haiku | — |
+| Report section (descriptive) | `report_section_descriptive` | ~~haiku~~ → **sonnet** | — |
+| JSON repair | `json_repair` | ~~haiku~~ → **sonnet** | — |
+
+**Haiku is disabled** (`DISABLED_MODELS = {"haiku"}` in router.py). Every task that would have routed to Haiku now bumps up to Sonnet, with the disable recorded in the adjustment log. The rubric rows above still show the cost-ideal defaults so we remember what we would have used if Haiku weren't refusing roleplay. Re-enable by removing "haiku" from `DISABLED_MODELS` after verifying a future Haiku version handles the persona prompts reliably.
 
 When in doubt, call `router.py <task> '{}' --explain` and log the decision. The router is the single source of truth.
+
+## Counterfactual replay (scripts/replay_with_variant.py)
+
+After a run finishes, you can clone it with one variable changed and re-simulate only the affected rounds. This turns the synthesis's falsifiable claims into actual experiments.
+
+Example — run_002's section 8 claim "*remove the screenshot and Branch A collapses into Branch C*":
+```
+python scripts/replay_with_variant.py \
+  --source run_002 \
+  --target run_002_no_screenshot \
+  --delete-scheduled-event --round 2 \
+  --note "test section 8 claim: is amended-YES load-bearing on r2 screenshot?"
+```
+This copies `runs/run_002/` to `runs/run_002_no_screenshot/`, removes the r2 scheduled event from `sim_config.json`, truncates the feed and llm_calls.jsonl from round 2 onward, deletes round 2-8 manifests/responses/prompts/report, rolls `state.current_round` back to 1, and writes `variant.json` documenting the change. An orchestrator then resumes from round 2 on the new run_id, using the same pipeline playbook — only the variant differs.
+
+Supported variants (MVP):
+- `--delete-scheduled-event --round N`: remove a WORLD_EVENT that was scheduled to fire in round N
+- `--delete-event <event_id>`: remove one specific event from the feed
+- `--mute-agent <agent_id>`: set one agent's activity_level to "lurker" for the rest of the run
+
+Two variant runs with identical seeds differing by one variable are the only honest way to test whether the prediction is structurally robust or noise.
