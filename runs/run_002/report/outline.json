@@ -1,0 +1,62 @@
+{
+  "title": "Harbor Bay AI Ordinance: Branches, Frames, and the Vote That Held",
+  "executive_summary_hints": "- Hypothesis 1 substantially validated but with healthcare scheduling (not lending) as the anchoring hidden-harm; carve-out emerged on schedule in r6.\n- Undecided bloc resolved toward YES-on-amended rather than deferral (H2 failed); Diane Okafor's 12-month review framing was the pivot device.\n- Pro coalition visibly splintered in r6-r8 (H3 partially confirmed) but the amendment still passed because the sponsor came from within the undecided-labor wing, not the Chamber side.\n- Mayor never materialized as an agent (H4 void); the vote broke on council-internal dynamics with Daria Okonkwo self-outing as sponsor being the defining move.",
+  "sections": [
+    {
+      "section_id": 1,
+      "title": "Frame War Trajectory: Hidden Harm vs Jobs-and-Cost",
+      "goal": "Track how the two dominant frames evolved round-by-round and identify the inflection points where one frame absorbed, displaced, or neutralized the other.",
+      "evidence_needs": ["Posts from Priya-algowatch, HBDRC, Chamber across r1-r8","St. Mary's AUTO-REASSIGN reply cascade in r2","Chamber $14.2M talking points repetition","Tenants Union testimony in r4","Dr. Preethi Anand's reframing in r7"],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 2,
+      "title": "The Undecided Bloc: How Diane and Daria Landed",
+      "goal": "Reconstruct the decision paths of the pivotal undecided councilmembers and explain why the resolution was compromise-YES rather than indefinite deferral.",
+      "evidence_needs": ["Diane Okafor's full arc r2-r8","Daria Okonkwo's progression to amendment sponsor","Greg Pallone's methodology demand","Joint briefing request","Was deferral ever floated?"],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 3,
+      "title": "Amendment Inevitability and the Coalition Fracture",
+      "goal": "Explain why the <25 employee carve-out plus human-override-protocol amendment became politically inevitable and map the fracture lines it opened inside the pro-ordinance coalition.",
+      "evidence_needs": ["r6 amendment text and sponsors","Priya-algowatch 'whole game being lost'","HBDRC 'gutting'","Priya Nandakumar betrayal","Chamber praise","Daria's self-justification"],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 4,
+      "title": "Influence Flow and Narrative Anchoring",
+      "goal": "Identify which agents functioned as narrative anchors, amplifiers, or trailing reactors, and trace framing across whistleblowers, advocates, press, and council staff.",
+      "evidence_needs": ["Whistleblower nodes (hb_systemswatch, anon_hb_insider, anon_hb_it_staffer, hb_city_it_anon)","Who picked up AUTO-REASSIGN","Priya-algowatch to HBDRC chain","Chamber silence pattern r2","Cross-agent quoting in r4"],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 5,
+      "title": "Outliers, Dissent, and the Voices That Refused to Follow",
+      "goal": "Surface agents whose trajectories cut against their expected coalition and identify dissent that never got absorbed into the final compromise narrative.",
+      "evidence_needs": ["Strong_pro agents who diverged","Priya Nandakumar betrayal","Dr. Preethi Anand technical dissent","Agents silent in r8","Any St. Mary's institutional post (H5 check)"],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 6,
+      "title": "Hypothesis Ledger: What the Simulation Confirmed, Challenged, and Voided",
+      "goal": "Grade each of the five pre-registered narrative hypotheses against observed events.",
+      "evidence_needs": ["H1 healthcare carve-out as price","H2 deferral coalition check","H3 amendment splinters to failure","H4 mayor absence","H5 St. Mary's institutional response","Frame swap: Coastal First lending (run_001) vs St. Mary's healthcare (run_002)"],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 7,
+      "title": "Branches and Forecast: The Prediction Answered",
+      "goal": "Directly answer the branching-forecast question — how public discourse evolves, which frames dominate, where undecideds land, and which amendments become inevitable — expressed as branches with conditions, not a single point estimate.",
+      "evidence_needs": ["Frame dominance metrics by round","Undecided landing positions with triggers","Amendments that emerged","Branch points for deferral/failure/clean passage","Call out this run's amended-YES via council-internal sponsor path"],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 8,
+      "title": "Executive Summary",
+      "goal": "Compress the full report into a decision-grade brief covering frame outcome, undecided resolution, amendment fracture, hypothesis scorecard, and the branch structure of the forecast.",
+      "evidence_needs": ["Synthesized findings","Sharpest quotes","One-line hypothesis verdicts","Named branches with triggers"],
+      "suggested_model_tier": "opus"
+    }
+  ]
+}
