@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "this is exactly what im talking about!! how is a computer supposed to decide who gets housing?? im not some algorithm, im a mom trying to find a place to live. my friend applied same time as me, got approved, but they wont tell me why i got rejected. twice. if this is whats happening at st marys then its probably everywhere"
+}
+```

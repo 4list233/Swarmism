@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "Another nurse with a screenshot? Come on. St. Mary's AUTO-REASSIGN system isn't some smoking gun. Hospitals reassign people all the time—staffing, shift needs. But no, we're supposed to see BIAS everywhere. This is exactly what happens when you let Sacramento dreamers write vague ordinances. Where's the actual evidence this was discriminatory and not just... normal operations?"
+}
+```

@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "Another nurse, same story. St. Mary's hiding behind 'no comment' while their AUTO-REASSIGN algorithm locks people out. My clients are getting rejected by this system. This isn't about hospital operations—it's about the algorithm doing the denying. We need transparency NOW, not PR silence."
+}
+```

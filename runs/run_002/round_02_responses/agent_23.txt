@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "ANOTHER nurse account? AUTO-REASSIGN? look im not some tech wizard but ive been to enough council meetings to know when somethings being covered up. first one wasnt enough? how many people gotta post screenshots before city actually DOES something about st marys instead of just talking about bias audits. this is exactly the kind of thing i been warning about since the 80s when they started letting corporations run the show"
+}
+```

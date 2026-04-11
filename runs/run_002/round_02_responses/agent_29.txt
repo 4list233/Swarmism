@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "This screenshot tells us something urgent: when algorithms make decisions about people's lives—who gets reassigned, who bears the weight—there is no neutral. A nurse's testimony about AUTO-REASSIGN shows us the real stakes. We stand with healthcare workers and all who are affected. This is exactly why our council must pass algorithmic accountability. We're mobilizing our 35 congregations to show up and be counted."
+}
+```

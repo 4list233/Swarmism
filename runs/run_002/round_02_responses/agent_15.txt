@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r1_a4_repost_4",
+  "content": "Marcus you're missing the point here buddy. Yeah great for you if you care about 'fairness' or whatever but the rest of us gotta pay the bills. St. Mary's literally just laid off 40 people, 40! And you think forcing hospitals to audit their systems is gonna make things cheaper? Its just gonna be passed to patients and workers. Harbor Bay isnt supposed to be some tech sandbox for city planners"
+}
+```

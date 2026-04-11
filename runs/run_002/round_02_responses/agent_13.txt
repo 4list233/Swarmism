@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "St. Mary's nurse being AUTO-REASSIGNED without consent? THIS is the real cost of algorithmic management. Maria Rodriguez's eviction in 2024 wasn't an outlier—it's the PATTERN. Workers and tenants both trapped in systems with no appeals, no transparency. The ordinance is a FLOOR, not a ceiling. We need REAL accountability NOW, not watered-down amendments. Who else has been reassigned or flagged by these systems? Your story matters. #AlgorithmicEviction #WorkerRights"
+}
+```

@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "The St. Mary's screenshots raise a procedural concern that predates the ordinance debate. If internal reassignment protocols operate without supervisory review as a matter of practice, then any bias audit framework will founder on the same institutional architecture. The ordinance addresses symptoms rather than governance structure. Before we mandate audits, we need statutory clarity on what constitutes adequate procedural safeguard in hospital administration—what documentation is required, what chain of command must approve exceptions. Otherwise we're legislating theater."
+}
+```

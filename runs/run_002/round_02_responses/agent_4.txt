@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "this is exactly what i'm talking about. no human checking the work, just automated decisions affecting people's lives. my cousin had the same thing happen with his apartment application - rejected with zero explanation. st. mary's needs to actually look into this, not just say they are."
+}
+```

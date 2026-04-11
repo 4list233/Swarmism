@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "Second nurse account + AUTO-REASSIGN screenshot = corroborating evidence. This is algorithmic harm in real time—documentation we've been calling for. Municipal systems making personnel decisions without oversight, no transparency layer, no recourse. Three years of audits said this was coming. Accountability isn't job cuts; it's basic governance."
+}
+```

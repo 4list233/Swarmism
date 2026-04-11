@@ -1,0 +1,6 @@
+```json
+{
+  "action": "DO_NOTHING",
+  "reason": "Still in early monitoring phase. St. Mary's healthcare worker account gaining traction (4,200 shares) creates sensitive optics—any coordinated business response now risks appearing callous about healthcare worker concerns. Better positioning to engage once hospital or regulatory response clarifies the issue's trajectory and coalition messaging strategy aligns. Maintain background awareness."
+}
+```

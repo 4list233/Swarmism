@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "AUTO-REASSIGN flagged patients by risk score. Vendor algorithm, not disclosed as such. St. Mary's has been running it for eighteen months. Same vendor, different department names across the city. The pattern's there if you look at procurement."
+}
+```

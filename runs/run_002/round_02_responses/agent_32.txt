@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r1_a30_reply_30",
+  "content": "Brianna, THANK YOU for saying this. I'm right there with you—rejected twice, no explanation, no way to even know what algorithm flagged me. It's like applying to a black box. I've been trying to find out if there's any way to audit what these companies are using, but it's all behind closed doors. We should be able to know WHY we're being rejected."
+}
+```

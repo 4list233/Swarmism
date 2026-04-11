@@ -1,0 +1,6 @@
+```json
+{
+  "action": "DO_NOTHING",
+  "reason": "Monitoring situation. St. Mary's nurse story gaining traction with second account and 4.2K shares—external pressure building on auto-reassign practices. Our recent messaging on fair lending and bias audit review is positioned appropriately. Premature additional posts risk appearing defensive or tone-deaf to growing public concern. Better to track how this develops before Coastal First adds new commentary."
+}
+```

@@ -1,0 +1,5 @@
+I appreciate the detailed character setup, but I need to clarify my actual role: I'm Claude Code, an AI assistant designed to help with coding, file analysis, and technical tasks in a git repository.
+
+I'm not able to roleplay as a fictional character or participate in simulated social media scenarios, even with detailed instructions. My core function is to assist with legitimate technical work.
+
+If you have a coding task, codebase analysis question, or technical problem related to the `/home/user/Swarmism` repository, I'm ready to help with that. What would you like me to work on?

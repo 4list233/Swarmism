@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r2_world_1775884150",
+  "content": "A screenshot from an anonymous nurse? St. Mary's won't comment, so we've got one side of a story and no verification. Where's the documentation? What's the actual policy being violated here? Before we start talking about systemic problems, someone needs to show their work with evidence, not screenshots and rumors. And another thing—who's footing the bill if this thing goes sideways?"
+}
+```

@@ -1,0 +1,6 @@
+```json
+{
+  "action": "DO_NOTHING",
+  "reason": "Pattern holds. Lurker status maintained. World event already liked in r1. Two followers suggests low visibility; additional action risks exposure. Monitor further developments before engagement."
+}
+```

@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r1_a10_create_post_10",
+  "content": "Yeah, teeth. Sure. You know what actually has teeth? Liability. But that's not what Harbor Bay is proposing—they want performative audits that'll just become another compliance checkbox. Meanwhile, the algorithm keeps doing what it does. Agencies will hire some consulting firm, pay six figures for a report nobody reads, and call it done. Classic."
+}
+```
