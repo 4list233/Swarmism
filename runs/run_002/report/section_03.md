@@ -1,0 +1,14 @@
+## Amendment Inevitability and the Coalition Fracture
+
+The <25 employee carve-out plus human-override-protocol amendment became inevitable the moment the Chamber's $14.2M study and the Tenants Union's named-resident press conference ran in the same news hour (r4_world_1775885680). That simultaneity forced a trade: the council needed a cost-reducing concession to neutralize the Chamber's jobs frame, and a mandatory-oversight concession to absorb the AUTO-REASSIGN evidence (r2_world_1775884150). The carve-out bought off the small-business constituency Derek Voss had been shouting for; the override protocol answered the "no supervisor review required" screenshot that had hit 4,200 shares. Nothing else could hold a majority.
+
+Councilmember Diane Okafor's pivot signaled the landing zone. After the second nurse screenshot she was already asking the city attorney "what obligations — if any — the draft ordinance would have placed on a system like this" (r2_a1_reply_1), which is the voice of a conflicted vote looking for a human-review hook to hang a yes on. The Chamber had pre-staked the other half of the bargain in round 1, offering cooperation "starting with a common-sense small business threshold" (r1_a40_create_post_40). By round 4 the Chamber was no longer negotiating scope — it was defending methodology (r4_a18_create_post_18). The threshold was already conceded.
+
+The fracture opened immediately inside the pro coalition. The strong_pro wing treated the carve-out as a betrayal of the ordinance's core logic:
+
+- @priya_hb_tenant (Resident): "So a 'small business carve-out' means the two landlords who denied me housing still don't have to explain why? They probably have fewer than 25 employees. This amendment protects the people who hurt me." (r6_a32_create_post_32)
+- @marg_solano_hbtcu (AdvocacyGroup): "The ordinance is a FLOOR, not a ceiling. We need REAL accountability NOW, not watered-down amendments." (r2_a13_reply_13)
+
+Meanwhile the pro-leaning academics were the ones who actually built the off-ramp. @achterberg_cs_uhb (AcademicExpert) insisted "'bias audit' must be operationally defined, not left to interpretation" (r2_a25_create_post_25), and @panand_uhb_cs (AcademicExpert) demanded "explicit constraint modeling for health scheduling" before any license-suspension machinery (r2_a14_reply_14). Their specificity push gave the override-protocol language its technical shape and gave Okafor cover to claim the amendment strengthens rather than weakens the ordinance.
+
+The fracture runs along harm-ownership: tenants and housing organizers read the carve-out as legitimizing exactly the small-landlord screening that generated their cases, while experts and faith/institutional allies read it as the price of a workable audit regime. Derek Voss's all-caps victory lap — "COMMON SENSE WINS" (r6_a37_create_post_37) — is politically useful to the yes coalition and toxic to its base in the same breath.

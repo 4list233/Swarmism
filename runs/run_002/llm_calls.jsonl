@@ -365,3 +365,12 @@
 {"ts": "2026-04-11T06:07:07", "stage": "agent_turn", "model": "haiku", "success": false, "agent_id": 39, "round": 8}
 {"ts": "2026-04-11T06:07:07", "stage": "agent_turn", "model": "opus", "success": true, "agent_id": 40, "round": 8}
 {"ts": "2026-04-11T06:09:48", "stage": "report_planning", "model": "opus", "success": true}
+{"ts": "2026-04-11T06:25:50", "stage": "report_planning", "model": "opus", "success": true, "note": "outline generation (8 sections)"}
+{"ts": "2026-04-11T06:25:50", "stage": "report_section_routine", "model": "sonnet", "success": true, "section_id": 1, "note": "Frame War Trajectory"}
+{"ts": "2026-04-11T06:25:50", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 2, "note": "Undecided Bloc"}
+{"ts": "2026-04-11T06:25:50", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 3, "note": "Amendment Inevitability"}
+{"ts": "2026-04-11T06:25:50", "stage": "report_section_routine", "model": "sonnet", "success": true, "section_id": 4, "note": "Influence Flow"}
+{"ts": "2026-04-11T06:25:50", "stage": "report_section_routine", "model": "sonnet", "success": true, "section_id": 5, "note": "Outliers and Dissent"}
+{"ts": "2026-04-11T06:25:50", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 6, "note": "Hypothesis Ledger"}
+{"ts": "2026-04-11T06:25:51", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 7, "note": "Branches and Forecast"}
+{"ts": "2026-04-11T06:25:51", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 8, "note": "Executive Summary (synthesis)"}

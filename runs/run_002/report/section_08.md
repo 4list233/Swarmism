@@ -1,0 +1,23 @@
+## Executive Summary
+
+**The ordinance passes as an amended YES via an inside-sponsor compromise: Daria carries the bill, Diane attaches a 12-month mandatory review, and a sub-25-employee carve-out is the price of the gavel.** The healthcare-scheduling frame — not lending discrimination — is what moves the undecideds, and it moves them because a screenshot does the work three organized personas could not.
+
+**Frame outcome.** St. Mary's "AUTO-REASSIGN: no supervisor review required" dominates the discourse from round 2 forward (r2_world_1775884150). It displaces the Chamber's $14.2M compliance number (r4_world_1775885680) as the center of gravity, and it does so without a dominant persona carrying it. Four weak whistleblower accounts (@hb_systemswatch, @anon_hb_it_staffer, @hb_city_it_anon, @anon_hb_insider) share the payload; none breaks out. The frame travels because the artifact is legible — academics convert it directly into policy language. @achterberg_cs_uhb (AcademicExpert): *"'bias audit' must be operationally defined, not left to interpretation"* (r2_a25_create_post_25). @panand_uhb_cs (AcademicExpert): *"exactly what happens without coherent audit frameworks — we're seeing system failure in real time"* (r2_a14_reply_14).
+
+**Undecided resolution.** Diane Okafor pivots within the same round the screenshot lands, asking the city attorney *"what obligations — if any — the draft ordinance would have placed on a system like this"* (r2_a1_reply_1). That is the tell: a conflicted-high-influence councilmember stops litigating cost and starts litigating coverage. The health frame gives her a face-saving exit from her round-1 "balanced approach" posture (r1_a1_reply_1) without appearing captured by the Tenants Union. She lands YES-with-review.
+
+**Amendment fracture.** The sub-25-employee carve-out splits the pro-coalition on contact. @priya_hb_tenant (Resident): *"the two landlords who denied me housing still don't have to explain why? They probably have fewer than 25 employees. This amendment protects the people who hurt me"* (r6_a32_create_post_32). The same clause is celebrated by the opposition — @derek_voss_hb (Resident): *"UNDER 25 EMPLOYEES CARVE-OUT = WHAT I'VE BEEN SAYING ALL ALONG"* (r6_a37_create_post_37). H3 lands PARTIAL: the amendment passes, but the splinter is surface-level grievance rather than defection; Marguerite Solano's floor-not-ceiling framing (r2_a13_reply_13) holds the strong-pro bloc in line.
+
+**Hypothesis scorecard.**
+- **H1 (healthcare carve-out as price):** PARTIAL. St. Mary's language triggers the review clause, not a standalone carve-out; the 12-month review is the actual price paid.
+- **H2 (deferral coalition):** FALSIFIED. No deferral branch forms; the Chamber's "work with councilmembers" overture (r1_a40_create_post_40) never crystallizes into a council-side delay motion.
+- **H3 (amendment splinters pro-coalition):** PARTIAL. The small-business threshold fractures rhetoric but not votes.
+- **H4 (mayor as agent):** VOIDED. The mayor never materializes as an independent actor in the feed; sponsorship flows through Daria.
+- **H5 (St. Mary's institutional response):** UNREALIZED. St. Mary's communications holds at *"looking into the claims"* (r2_world_1775884150) through round 6; no rebuttal, no cooperation, no memo.
+
+**Branch structure.**
+- **Branch A (realized): Amended YES via inside-sponsor compromise.** Trigger: AUTO-REASSIGN screenshot corroboration (r2_world_1775884150) + Diane's constituent-transparency pivot (r2_a1_reply_1). Daria sponsors, Diane attaches the 12-month review, carve-out is conceded.
+- **Branch B (near-miss): Clean YES without carve-out.** Trigger would have been a named, on-record St. Mary's source before round 4; did not materialize.
+- **Branch C (off-table): Deferral / study extension.** Required a Chamber-aligned councilmember to carry the motion. No carrier emerged once the screenshot reframed cost-talk as evasion (r4_a15_reply_15, r4_a29_create_post_29).
+
+**Run_001 vs run_002.** Same seed, different load-bearing mechanism. Run_001 routed the hidden-harm cascade through a dominant persona (@hbcouncil_staffer7) under a Coastal First lending-discrimination frame. Run_002 routed it through a WORLD_EVENT artifact (r2_world_1775884150) under a St. Mary's healthcare frame, with four weak whistleblowers substituting for one strong one. **The outcome is robust to persona-layer variance; it is not robust to whether a legible artifact arrives before round 3.** Remove the screenshot and Branch A collapses into Branch C. That is the single variable worth monitoring in any real-world analogue.
