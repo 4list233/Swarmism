@@ -1,0 +1,40 @@
+{
+  "initial_event": {
+    "poster_agent_id": 34,
+    "post_content": "BREAKING: Harbor Bay council draft would require bias audits for any algorithm affecting housing, credit, employment, or health scheduling — penalties up to license suspension. St. Mary's internal memo leaked Friday warns of 40 job cuts to cover compliance. Tenants Union rallied this morning saying the algorithm already hurt real people. Full story: [link] #HarborBay #AIOrdinance",
+    "context_note": "The city hall reporter's straightforward news hook simultaneously elevates both competing frames — job losses and hidden harm — forcing every stakeholder to respond on record within hours of the weekend news cycle."
+  },
+  "time": {
+    "total_rounds": 8,
+    "hours_per_round": 42,
+    "start_hour": 9,
+    "peak_hours": [8, 12, 17, 20, 22]
+  },
+  "scheduled_events": [
+    {
+      "round": 2,
+      "headline": "Anonymous 'former St. Mary's scheduler' thread goes viral, corroborated by a second account",
+      "injection": "A second anonymous account, claiming to be a current St. Mary's night-shift charge nurse, posts a screenshot appearing to show an internal scheduling system log with the label 'AUTO-REASSIGN: no supervisor review required.' The original whistleblower thread is now at 4,200 shares locally. St. Mary's communications office says it is 'looking into the claims' but declines further comment.",
+      "intended_effect": "Shifts credibility weight toward the hidden-harm frame and forces St. Mary's — and by extension the business-cost coalition — onto the defensive, pressuring undecided councilmembers who have healthcare worker constituents."
+    },
+    {
+      "round": 4,
+      "headline": "Chamber of Commerce releases economic impact study projecting $14M in compliance costs citywide; Tenants Union simultaneously releases three named residents harmed by algorithmic screening",
+      "injection": "The Harbor Bay Chamber of Commerce releases a commissioned study estimating the ordinance would impose $14.2 million in first-year compliance costs on local businesses, with disproportionate burden on firms under 50 employees. Within the hour, the Harbor Bay Tenants Union holds a press conference with three named residents — including a 22-year tenant denied renewal and a home health aide whose shifts were cut without notice — who agree to go on record. Both stories are running simultaneously on the Tribune website.",
+      "intended_effect": "Creates a direct frame collision at peak discourse intensity, forcing media, councilmembers, and the mayor's office to choose which story to lead with and exposing whether the economic-cost argument holds when paired against named human harm."
+    },
+    {
+      "round": 6,
+      "headline": "Council majority proposes amendment carving out small businesses under 25 employees and requiring 'human review override' option rather than full audit for healthcare scheduling",
+      "injection": "Three councilmembers — including at least one previously identified as undecided — have circulated a proposed amendment that would exempt businesses with fewer than 25 employees from the registration requirement and replace the mandatory pre-deployment bias audit for healthcare scheduling systems with a 'documented human override protocol.' The sponsors say the amendment preserves the ordinance's core while addressing 'legitimate operational concerns.' Ordinance co-sponsors have not yet responded publicly.",
+      "intended_effect": "Tests whether the pro-ordinance coalition accepts a narrowed scope as a workable compromise or fractures over perceived capitulation, while revealing which undecided members are gravitating toward a yes vote conditioned on carve-outs rather than a clean no."
+    }
+  ],
+  "narrative_hypotheses": [
+    "The whistleblower corroboration in round 2 permanently centers the hidden-harm frame, the jobs-cost argument becomes defensive rather than offensive, and the ordinance passes in amended form with the healthcare carve-out as the price of the final vote.",
+    "The economic impact study lands harder than expected among small-business-owning constituents, the Tenants Union named-resident press conference is covered as a sidebar rather than a lead, and undecided councilmembers coalesce around indefinite deferral rather than an up-or-down vote — letting the mayor avoid a pre-election position entirely.",
+    "The amendment carve-outs in round 6 splinter the pro-ordinance coalition: digital rights advocates call it a gutted shell, the Tenants Union withdraws public support, and the draft fails not because the anti-business frame won but because the yes coalition collapsed internally.",
+    "The mayor, reading the whistleblower story as electoral opportunity, breaks silence in round 5 or 6 with a statement endorsing a narrowed version of the ordinance, reframing the carve-outs as her idea and pulling at least one undecided member to yes — making the vote a 5-4 passage rather than a defeat or deferral.",
+    "Counter-intuitive branch: St. Mary's, facing reputational damage from the scheduling leak, preemptively announces a voluntary internal audit and publicly supports a amended ordinance that exempts healthcare from pre-deployment review but endorses the quarterly impact report requirement — neutralizing the business-cost frame and leaving the Chamber isolated as the primary opposition voice."
+  ]
+}
