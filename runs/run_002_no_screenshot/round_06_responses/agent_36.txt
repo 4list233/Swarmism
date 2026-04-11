@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_world_1775923340", "content": "'human review override' is not accountability. it's a paper trail that protects the vendor, not the resident. i've seen what those override logs look like. nobody ever uses them."}
