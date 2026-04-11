@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "Let's talk about what this amendment actually does. A 40-job-cut warning from St. Mary's isn't a compliance cost problem—it's an admission they've been running biased systems without accountability. The real question: why does bias auditing in housing, credit, employment, and health scheduling sound radical to anyone? Because we've let algorithmic harm become normal. Harbor Bay Tenants Union members can tell you exactly how 'normal' feels when you're denied housing by a black box.",
+  "hashtags": ["#HarborBay", "#AIOrdinance", "#BiasAudits"]
+}
+```

@@ -1,0 +1,26 @@
+{
+  "source_run_id": "run_002",
+  "target_run_id": "run_002_no_screenshot_c",
+  "created_at": "2026-04-11T20:26:14",
+  "variant": {
+    "variant_type": "delete_scheduled_event",
+    "target_round": 2,
+    "removed_scheduled_events": [
+      {
+        "round": 2,
+        "headline": "Anonymous 'former St. Mary's scheduler' thread goes viral, corroborated by a second account",
+        "injection": "A second anonymous account, claiming to be a current St. Mary's night-shift charge nurse, posts a screenshot appearing to show an internal scheduling system log with the label 'AUTO-REASSIGN: no supervisor review required.' The original whistleblower thread is now at 4,200 shares locally. St. Mary's communications office says it is 'looking into the claims' but declines further comment.",
+        "intended_effect": "Shifts credibility weight toward the hidden-harm frame and forces St. Mary's — and by extension the business-cost coalition — onto the defensive, pressuring undecided councilmembers who have healthcare worker constituents."
+      }
+    ],
+    "note": "replication of run_002_no_screenshot to test whether the Branch C result is reproducible across sampling noise"
+  },
+  "earliest_affected_round": 2,
+  "truncation": {
+    "manifests": 7,
+    "response_dirs": 7,
+    "prompt_dirs": 0,
+    "feed_rows_removed": 283,
+    "llm_call_rows_removed": 280
+  }
+}

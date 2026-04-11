@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "This is the moment. A council vote on algorithmic accountability in housing, credit, employment—this is where our faith calls us to show up. Not in the abstract, but in the actual room, on the actual day. We're mobilizing our 35 congregations to be present. Justice is not optional. It's a choice we make together. Who's ready to stand with us?",
+  "hashtags": ["HarborBay", "AIOrdinance", "HousingJustice", "CommunityPower", "FaithInAction"]
+}
+```

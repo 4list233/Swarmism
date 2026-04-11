@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "As a community-focused credit union, we support fair lending and transparency. However, we're concerned about the proposed ordinance's compliance burden on smaller institutions like ours. Bias audits are complex and costly—resources that could otherwise go directly to serving our members. We're committed to working with Harbor Bay leadership on practical solutions that protect consumers without compromising our ability to offer accessible credit to the community we've served since 1974. #HarborBay #CommunityBanking #FairLending",
+  "hashtags": ["HarborBay", "CommunityBanking", "FairLending", "FinancialRegulation"]
+}
+```

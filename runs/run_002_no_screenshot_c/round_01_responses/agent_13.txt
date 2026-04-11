@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "St. Mary's threatening 40 job cuts over BIAS AUDITS? That's the tell right there. They'd rather cut jobs than audit the algorithm that's been EVICTING our neighbors. I've got Maria Rodriguez—single mom, evicted in 2024 after a 'risk score' flagged her for late rent she PAID. No human review. No appeal. Just code. This ordinance is MINIMUM. We're not negotiating with algorithms. #HarborBay #AlgorithmicEviction #TenantPower",
+  "hashtags": ["HarborBay", "AlgorithmicEviction", "TenantPower", "AIOrdinance", "HousingJustice"]
+}
+```

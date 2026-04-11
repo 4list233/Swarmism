@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "okay this is WILD. a draft ordinance requiring bias audits for algorithms in housing, credit, employment, health scheduling? with actual license suspension penalties? this is the kind of teeth municipalities almost never put in these things. the st. mary's memo about 40 job cuts is clearly going to dominate the narrative but i'm genuinely curious about the technical implementation here. how do you even audit for bias at scale? this could be really important for my dissertation work on regulatory framing around AI governance. #HarborBay #AIOrdinance #MunicipalGovernance",
+  "hashtags": ["HarborBay", "AIOrdinance", "MunicipalGovernance", "AIPolicy", "LocalPolitics"]
+}
+```

@@ -1,0 +1,6 @@
+```json
+{
+  "action": "DO_NOTHING",
+  "reason": "Early in the ordinance cycle and haven't yet determined optimal lobbying strategy. Monitoring community response before the coalition coordinates messaging. Premature public comment could reveal lobbying involvement or raise transparency concerns that undermine the 'pro-transparency in principle' positioning."
+}
+```

@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "40 job cuts at St. Mary's? This is what happens when Sacramento bureaucrats dream up 'bias audits' for every algorithm. I use screening software on my 3 units - costs $40/month. How long before that gets caught in this web? Small landlords aren't the problem here. Overregulation is. #HarborBay #SmallBusiness",
+  "hashtags": ["HarborBay", "SmallBusiness", "PropertyRights", "Regulation"]
+}
+```
