@@ -69,6 +69,9 @@ def _build_event(round_num: int, seq: int, timestamp: str, action: dict[str, Any
     e["hashtags"] = action.get("hashtags", []) or []
     e["comment"] = action.get("comment", "") or ""
     e["reason"] = action.get("reason", "") or ""
+    # Preserve the parser's fallback marker. Real agent actions have
+    # fallback=False; parser-substituted DO_NOTHINGs have fallback=True.
+    e["fallback"] = bool(action.get("fallback", False))
     return e
 
 

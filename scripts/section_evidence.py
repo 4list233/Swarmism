@@ -48,7 +48,15 @@ def _match_event(
     round_filter: tuple[int, int] | None,
     kv_filters: list[tuple[str, str]],
     action_filter: set[str] | None,
+    include_fallbacks: bool,
 ) -> bool:
+    # Fallback rows are parser-substituted DO_NOTHINGs, not real agent
+    # choices. Exclude them from evidence bundles by default so the
+    # report writer sees only real discourse. Run_002's late rounds had
+    # up to 67% fallback rate; including those would let the writer
+    # "cite" silent refusals as if they were decisions.
+    if not include_fallbacks and e.get("fallback", False):
+        return False
     if round_filter:
         lo, hi = round_filter
         r = int(e.get("round", 0))
@@ -94,6 +102,13 @@ def main(argv: list[str]) -> int:
     parser.add_argument("run_id")
     parser.add_argument("--section", required=True, help="JSON-encoded section object from the outline.")
     parser.add_argument("--max-events", type=int, default=30)
+    parser.add_argument(
+        "--include-fallbacks",
+        action="store_true",
+        help="Include parser-substituted fallback DO_NOTHINGs in the bundle. "
+             "Default excludes them. Only use this for debugging the refusal "
+             "pattern itself — never for real report sections.",
+    )
     args = parser.parse_args(argv)
 
     try:
@@ -146,8 +161,22 @@ def main(argv: list[str]) -> int:
     filtered = [
         e
         for e in events
-        if _match_event(e, agents_by_id, round_filter, kv_filters, action_filter or None)
+        if _match_event(
+            e,
+            agents_by_id,
+            round_filter,
+            kv_filters,
+            action_filter or None,
+            include_fallbacks=args.include_fallbacks,
+        )
     ]
+    fallback_excluded = sum(1 for e in events if e.get("fallback", False))
+    if fallback_excluded and not args.include_fallbacks:
+        print(
+            f"section_evidence: excluded {fallback_excluded} fallback rows from the pool "
+            f"(pass --include-fallbacks to include)",
+            file=sys.stderr,
+        )
 
     # Sorting.
     if wants_top_reposts:

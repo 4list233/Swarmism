@@ -125,6 +125,14 @@ EVENT_FIELDS = {
     "replies",         # int, running count of replies
     "timestamp",       # str ISO, simulated time
     "reason",          # str, internal note (e.g. DO_NOTHING reason)
+    "fallback",        # bool, True when this row was SUBSTITUTED by the
+                       # parser because the subagent's response failed to
+                       # parse or validate (refused roleplay, emitted bad
+                       # JSON, etc). Fallback rows are NOT real agent
+                       # choices and must be filtered out of report
+                       # evidence bundles and engagement analyses. Added
+                       # after run_002 surfaced a 28.6% refusal rate that
+                       # silently contaminated late-round action counts.
 }
 
 
@@ -145,4 +153,5 @@ def blank_event() -> dict[str, Any]:
         "replies": 0,
         "timestamp": "",
         "reason": "",
+        "fallback": False,
     }
