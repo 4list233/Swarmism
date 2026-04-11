@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r0_world_1775867646",
+  "content": "literally this is what I'm talking about. got rejected from two places last year and nobody would tell me why, friend said it might be some kind of computer thing screening me out. if they're using that stuff to decide who gets housing we NEED to know what's happening, we need to be able to fight back. finally someone on council is paying attention to this"
+}
+```

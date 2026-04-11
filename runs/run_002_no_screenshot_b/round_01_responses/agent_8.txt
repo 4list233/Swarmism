@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r0_world_1775867646",
+  "content": "Hold on. A leaked memo? From where, by who? We're supposed to upend business regulation based on an anonymous document? I've seen plenty of job loss predictions over the years that never materialized. Where's the actual analysis on compliance costs here? Before we talk penalties and license suspension, let's see the real numbers. Who's paying for all these audits? The city? The businesses? Taxpayers like me need answers, not panic."
+}
+```

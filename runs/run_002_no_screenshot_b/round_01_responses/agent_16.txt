@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "We're carefully reviewing the proposed Harbor Bay ordinance with our compliance team. At Coastal First, we've always prioritized responsible lending—our member-owners depend on it. We want to understand how these new requirements might affect credit access for our small business members and first-time homebuyers. Community banking means balancing innovation with accountability. We look forward to constructive dialogue with the council. #HarborBay #CommunityBanking",
+  "hashtags": ["HarborBay", "CommunityBanking", "FinancialInclusion", "Lending"]
+}
+```

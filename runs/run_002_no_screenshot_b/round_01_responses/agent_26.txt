@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "The ordinance definitions matter more than anyone's talking about. 'Algorithm' is doing a lot of work in that draft. City's been running vendor software on housing wait lists for three years. Nobody filed it as algorithmic. That's the game.",
+  "hashtags": ["HarborBay", "AIOrdinance", "procurement", "govtech"]
+}
+```

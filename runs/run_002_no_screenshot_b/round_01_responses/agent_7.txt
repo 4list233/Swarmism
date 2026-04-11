@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "This ordinance is exactly what we need. I saw firsthand how these systems work in closed rooms—no transparency, no accountability. The algorithm I analyzed was literally coded to flag entire zip codes as higher risk. Not individual applicants. ZIP CODES. That's not lending—that's systemic exclusion. Harbor Bay is moving in the right direction. But audits only work if they're real. Independent. With teeth.",
+  "hashtags": ["#HarborBay", "#AIOrdinance", "#CreditDiscrimination", "#Bias", "#WhistleblowerProtection"]
+}
+```

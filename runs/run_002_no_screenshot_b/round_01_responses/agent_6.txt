@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "Our members trust us to make fair, thoughtful lending decisions—and we take that responsibility seriously. We're reviewing the proposed bias audit framework and welcome the chance to discuss how community credit unions can meet accountability standards while continuing to serve Harbor Bay's small business owners and families. Transparency and member trust go hand-in-hand. #CommunityFirst #HarborBay",
+  "hashtags": ["#CommunityFirst", "#HarborBay", "#MemberOwned", "#SmallBusiness"]
+}
+```

@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "So they want to audit algorithms now? Great, another thing the city's gonna force on businesses that'll just get passed down to us regular people. St. Mary's cutting 40 jobs?? This is exactly what happens when government sticks their nose where it doesn't belong. Prices go up, jobs disappear. Harbor Bay used to be affordable. Now what",
+  "hashtags": ["HarborBay", "AIOrdinance", "LocalJobs"]
+}
+```
