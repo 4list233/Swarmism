@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r6_world_1776886652","content":"At least the language is precise now. 'Documented human override protocol' beats the vague audit framework we had. Though I'll note the distinction between procedural clarity and actual oversight—documentation doesn't constrain much if the overrides are routine. The carve-out's reasonable from a compliance standpoint. Could be worse."}
+```

@@ -1,0 +1,3 @@
+```json
+{"action":"DO_NOTHING","reason":"Amendment lacks specific financial services carve-out protections; monitoring impact on credit union sector before engagement"}
+```

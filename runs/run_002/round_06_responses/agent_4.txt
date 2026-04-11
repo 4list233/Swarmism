@@ -1,0 +1,3 @@
+```json
+{"action":"CREATE_POST","content":"ok so this amendment thing - small biz carve out AND letting hospitals have actual ppl making final calls on scheduling? thats not nothing. beats pure robot mode. still got concerns but this is closer to something that could actually work. small shops cant handle the same compliance burden as the big guys anyway. real talk.","hashtags":["RealTalk","Amendment","SmallBusiness","HospitalStaff"]}
+```

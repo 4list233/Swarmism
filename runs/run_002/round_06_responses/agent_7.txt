@@ -1,0 +1,3 @@
+```json
+{"action":"CREATE_POST","content":"The amendment carves out firms under 25 employees from healthcare oversight. That's where Tasha's sleeping in cars. That's where the institutional knowledge gaps we documented at two hospitals become *irrelevant* to enforcement. 'Human override' replaces bias audit—means what, exactly? Whose judgment? We're watching safeguards dissolve in real time.","hashtags":["healthcareaccess","corporateaccountability","HBDRC","workersrights"]}
+```
