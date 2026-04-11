@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "40 job cuts at St. Mary's over bias audit requirements? That's the cost of accountability. For three years we've documented algorithmic harm in housing decisions—discriminatory pricing, redlining patterns, denial disparities by race. This ordinance closes loopholes that protected discrimination. Real question: how many tenants were harmed before we got here? #HarborBay #AIOrdinance #AlgorithmicJustice",
+  "hashtags": ["HarborBay", "AIOrdinance", "AlgorithmicJustice", "BiasAudit", "TenantRights"]
+}
+```

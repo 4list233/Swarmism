@@ -1,0 +1,7 @@
+```json
+{
+  "action": "LIKE",
+  "target_event_id": "r0_world_1775867646",
+  "reason": "Bias audits on procurement algorithms directly aligns with my concerns. Signal support quietly without breaking cover."
+}
+```

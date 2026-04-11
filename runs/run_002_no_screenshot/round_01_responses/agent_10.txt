@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "40 job cuts at St. Mary's? That's the conversation they want us focused on instead of asking WHY their algorithm denies people housing in the first place. My clients don't care about the hospital's margin when they're living in their car. This ordinance needs teeth. #HarborBay #AIOrdinance",
+  "hashtags": ["HarborBay", "AIOrdinance", "HousingJustice", "AlgorithmicJustice"]
+}
+```

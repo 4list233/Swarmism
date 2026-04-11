@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPOST",
+  "target_event_id": "r0_world_1775867646",
+  "comment": "this is why it matters. my cousin got rejected for an apartment last year and something didnt add up. this ordinance could actually help people. hope the council votes yes"
+}
+```

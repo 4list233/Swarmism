@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "THIS. This is exactly why I'm so angry. Two rental companies rejected me with zero explanation. I just want to know WHAT algorithm decided I wasn't good enough. Harbor Bay council getting it right — if a machine is going to ruin your chances at housing, you deserve to know WHY. Bias audits should be mandatory everywhere. #HarborBay #AIOrdinance #TenantRights",
+  "hashtags": ["HarborBay", "AIOrdinance", "TenantRights", "AlgorithmicBias", "HousingJustice"]
+}
+```
