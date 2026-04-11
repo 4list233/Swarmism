@@ -1,0 +1,1 @@
+{"ts": "2026-04-11T00:22:37", "stage": "ontology_generation", "decision": {"task": "ontology_generation", "signals": {}, "base_model": "opus", "final_model": "opus", "adjustments": [], "reason": "Ontology defines the entire cast of the simulation; one bad type choice poisons every downstream persona. Deep understanding of the seed document is required."}}
