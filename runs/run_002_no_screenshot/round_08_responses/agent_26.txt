@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "Last round. For the record: St. Mary's scheduling system logged 11,847 algorithmic decisions in FY2024. Human overrides: 3. Reversals: 0. That's the accountability the amendment is selling you. Vote accordingly.", "hashtags": ["HarborBay", "AIOrdinance", "NoCarveOuts"]}

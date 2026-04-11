@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "This is the last day before the January 14th vote. Thirty-five congregations are asking one question: will this council stand with the people who were harmed, or sign off on paperwork that protects the algorithm that hurt them? Show up tonight. Council chambers, 6pm. We will be there.", "hashtags": ["HarborBay", "AIOrdinance", "ShowUp"]}
