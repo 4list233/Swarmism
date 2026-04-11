@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r4_world_1775885680",
+  "content": "22 year tenant denied renewal?? A HOME HEALTH AIDE losing shifts?? And the Chamber's worried about THEIR compliance costs?? Who's paying the REAL cost here - the people who actually built this city. This is exactly what happens when nobody's looking out for working people."
+}
+```

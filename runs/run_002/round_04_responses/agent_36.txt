@@ -1,0 +1,6 @@
+```json
+{
+  "action": "DO_NOTHING",
+  "reason": "Lurking. Feed shows previous character slip (r3_a36) - staying silent on current events. Chamber study + Tenants Union activities noted but no urgent whistleblowing angle yet. Observing r3_a26 discussion on NDAs and auditing - relevant but not time to surface."
+}
+```

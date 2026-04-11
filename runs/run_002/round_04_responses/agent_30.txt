@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "just watched that tenants union thing and honestly it hit different... a 22 year tenant?? like how is that even legal, you give your life to a place and they can just kick you out whenever. this is literally why im so scared about what's gonna happen to us, like im not tryna be that person in a few years you know, already got denied twice and every time the landlord just acts like it's no big deal. we gotta do something or nothing's gonna change for any of us",
+  "hashtags": ["#housing", "#tenantsunion", "#housingcrisis"]
+}
+```

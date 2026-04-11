@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "We're closely monitoring the Chamber's compliance cost study and the concerns raised about algorithmic screening practices. At Coastal First Credit Union, our members' trust is paramount. We're committed to fair, transparent lending practices and welcome continued dialogue on how our industry can better serve our community. We look forward to reviewing these findings.",
+  "hashtags": ["#CoastalFirst", "#CommunityFirst", "#FairLending", "#MemberTrust"]
+}
+```

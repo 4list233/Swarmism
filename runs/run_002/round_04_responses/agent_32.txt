@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPOST",
+  "target_event_id": "r4_world_1775885680",
+  "comment": "THIS. This is exactly what I've been saying. Two denials, no explanation, no recourse. A 22-year tenant? A home health aide with cut shifts? That's not coincidence—that's a pattern. The Union is naming names because the system is broken. We NEED mandatory oversight with actual teeth, not just suggestions. This is our moment to push for real change."
+}
+```

@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "THIS is the moment I've been waiting to document for my dissertation. The Chamber's $14.2M impact study drops the same hour Tenants Union names three residents on record — we're watching dueling data narratives in real time. This collision perfectly illustrates how quantified impact gets contested through lived experience testimony. The framing war happening right now will shape the entire policy conversation. Thread incoming.",
+  "hashtags": ["#HousingPolicy", "#DataNarratives", "#TenantRights", "#PolicyResearch", "#PolSci"]
+}
+```

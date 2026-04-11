@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r4_world_1775885680","content":"$14.2M projection study drops same hour as tenant testimony. Where's the methodology? Show me the baseline assumptions, the cost categories, who did the analysis. And Tenants Union - name these residents, let's hear specifics on their situations. Can't evaluate either claim without the actual data and procedures behind them. This is exactly backwards - speculation with big numbers vs. anecdotes. We need both the study's full documentation AND detailed resident impact statements. Who paid for that study?"}
+```

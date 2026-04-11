@@ -1,0 +1,7 @@
+```json
+{
+  "action": "REPLY",
+  "target_event_id": "r4_world_1775885680",
+  "content": "ok so chamber says ordinance hurts business but im seeing real people losing homes. my cousin STILL cant find a place. these three folks on record - that's not a talking point, that's actual families. both things can matter but when one side gets numbers and the other side gets denied housing... this is why it matters"
+}
+```

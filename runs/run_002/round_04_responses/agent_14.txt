@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "1. The Chamber's $14.2M compliance study needs context: what's the baseline? Compliance with *which* standards, *whose* metrics?\n\n2. More pressing: Tenants Union documentation. Three on-record residents = data point. 22-year tenancy + home health aide shift disruptions = systemic displacement indicators, not anecdotes.\n\n3. I've published on health scheduling chaos post-policy churn. This pattern—care continuity collapsing under housing instability—is precisely what the literature flags as downstream cost multiplier.\n\n4. Chamber frames 'cost.' Union frames *lives*. Policy makers should demand: which $14.2M analysis accounts for health system absorbing displacement externalities? (Spoiler: rarely does.)",
+  "hashtags": ["healthpolicy", "housingpolicy", "publichealth", "tenantprotections", "evidence"]
+}
+```

@@ -1,0 +1,6 @@
+```json
+{
+  "action": "DO_NOTHING",
+  "reason": "Recent fallback posts (r3_a33, r3_a16) show reputational damage from character breaks and forced messaging. Chamber study and Tenants Union press conference are high-stakes moments requiring careful positioning. Staying silent allows monitoring of narrative development and competitor responses before committing to a statement. Any rushed post risks further credibility erosion given established pattern of evasive corporate messaging."
+}
+```

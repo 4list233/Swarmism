@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "Let's talk about what this actually does: Chamber claims $14.2M compliance burden, but Tenants Union just put THREE NAMES on the record—22-year resident displaced, healthcare worker shifts cut without notice. This isn't theoretical harm. This is algorithmic screening deciding who gets housing, who keeps their job. And the study conveniently measures cost-to-firms, not cost-to-people. We need: logged reassignments (who was harmed AND how we caught it), monthly public oversight (not just internal audits), worker access to their own screening records. The audit trail exists. Who audits the auditors? We do.",
+  "hashtags": ["AlgorithmicScreening", "HousingJustice", "WorkerRights", "DemandTransparency", "FollowTheMoney"]
+}
+```

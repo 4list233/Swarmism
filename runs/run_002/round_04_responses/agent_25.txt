@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "The Chamber's $14.2M impact study raises immediate methodological questions—notably absent from the release summary. Without transparent documentation of sampling protocols, statistical controls, and conflict-of-interest declarations, we cannot evaluate evidentiary weight.¹ Simultaneously, the Tenants Union's naming of three residents on record provides verifiable data points. Both narratives warrant scrutiny, but transparency in methodology is prerequisite to credibility. (¹See my prior work on housing impact assessment standards, 2024)",
+  "hashtags": ["#methodology", "#housingpolicy", "#dataintegrity", "#academicskepticism"]
+}
+```

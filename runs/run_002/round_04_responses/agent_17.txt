@@ -1,0 +1,7 @@
+```json
+{
+  "action": "LIKE",
+  "target_event_id": "r4_world_1775885680",
+  "reason": "Tenants Union press conference with named residents signals institutional pressure. Study methodology might reveal the scoring assumptions. Quiet support only."
+}
+```

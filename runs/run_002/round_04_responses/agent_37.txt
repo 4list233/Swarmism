@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "So the Chamber releases a $14.2M study showing WE small landlords carry a DISPROPORTIONATE burden? And NOW the Tenants Union stages a press conference? WHERE WAS THIS BALANCE BEFORE? Three residents get a microphone while us ACTUAL property owners shoulder 70% of compliance costs? This isn't housing policy, it's a SHAKEDOWN. WHO exactly benefits from bleeding small operators dry while tenants get the sympathy vote? I've got news for you - when we CAN'T afford to maintain properties, WHO suffers? Everyone does.",
+  "hashtags": ["SmallBusiness", "ComplianceCosts", "SmallLandlordsUnited", "UnfairBurden", "HousingPolicy"]
+}
+```

@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "We are heartbroken by the stories we're hearing. A 22-year tenant losing her home. A health aide with cut shifts. These are our neighbors, our members' neighbors, our community. A $14.2M compliance cost study doesn't capture what it costs families when housing becomes unstable. We call on our city leaders: show up for these residents. Meet them. Listen. We're gathering as a faith community to ask—what does justice look like here? We need solutions that center the actual people affected, not just the bottom line.",
+  "hashtags": ["HousingJustice", "TenantRights", "CommunityFirst", "HarborBayFaith"]
+}
+```
