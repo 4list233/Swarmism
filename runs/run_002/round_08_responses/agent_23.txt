@@ -1,0 +1,3 @@
+```json
+{"action":"CREATE_POST","content":"so this is it huh. vote today. and i still dont know if im SUPPOSED to be for this thing or against it. what i DO know is everytime ive watched council 'compromise' in the last 40 years the little guy loses. the landlords screwed us - now theyre OFF THE HOOK under 25 people?? the algorithm hurt people - now we just 'document' when you ignore it??? thats not oversight thats THEATER. DEREK and the chamber got exactly what they wanted which is: same rules different words. and the guys who got rejected by the algorithm twice get NOTHING. i feel bad even saying it but maybe the whole thing should just fail and we start over with REAL teeth. not this.","hashtags":["HarborBay","AIOrdinance","VoteToday","WhoWinsHere"]}
+```
