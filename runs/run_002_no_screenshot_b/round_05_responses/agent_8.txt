@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a3_create_post_3", "content": "Three people at a press conference organized by the Tenants Union is not independent verification — that's curated testimony. Meanwhile $14.2 million is a real number from an actual study. Who's paying for compliance, Priya? Small Harbor Bay businesses who can barely keep the lights on, that's who."}

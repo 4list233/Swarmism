@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a21_create_post_21", "content": "councilmember — the draft doesn't need to 'reconcile' those numbers, it needs to enforce the law. the 22-year tenant already got displaced. the algorithm already ran. the $14M is hypothetical. the harm is not."}

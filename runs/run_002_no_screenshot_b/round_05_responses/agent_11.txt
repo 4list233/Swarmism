@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r3_a31_reply_31", "content": "Thursday morning works — my office will reach out to confirm. I do want to make sure we're looking at the same draft language before we meet, particularly the compliance timeline provisions, because I keep hearing very different readings of what's actually in there."}

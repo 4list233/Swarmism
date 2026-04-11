@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a37_create_post_37", "content": "Three 'anecdotes.' Derek, I have a caseload. I have DOZENS of clients who got algorithmic rejections this year alone. They just don't have names in the paper yet. That's not because it didn't happen."}

@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "The Chamber's $14M number assumes compliance is the problem. I'm looking at 6 active city vendor contracts right now. Not one is classified as 'algorithmic.' Not one has ever been audited. The cost they won't measure: what's already running.", "hashtags": ["HarborBay", "AIOrdinance", "procurement"]}

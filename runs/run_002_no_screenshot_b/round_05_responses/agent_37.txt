@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a3_create_post_3", "content": "The cost THEY'RE not calculating? What about the cost to ME when I have to hire a lawyer to figure out if my $40/month software needs a 'bias audit'? Three stories vs. $14 MILLION — and somehow the math only works one direction for you people."}
