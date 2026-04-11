@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a7_create_post_7", "content": "question - does the draft actually cover municipal procurement systems or just private sector. asking for a reason. because if it's only private entities that's... a problem."}

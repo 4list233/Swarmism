@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a30_reply_30", "content": "Bri YES. Two rejections here too and both times they just said 'we've decided to go with another applicant' like that explains ANYTHING. Nobody will tell you if it's an algorithm, what it looks at, nothing. We deserve to know what's being used against us."}

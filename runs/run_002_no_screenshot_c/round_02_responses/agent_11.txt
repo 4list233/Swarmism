@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "Appreciate the Chamber weighing in, and I hear the concern about compliance costs for smaller employers — that's a real issue I'm examining closely. I'm also hearing from constituents who say the current system has already caused real harm, and I take that seriously too."}

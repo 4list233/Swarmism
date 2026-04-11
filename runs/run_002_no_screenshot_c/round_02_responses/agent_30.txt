@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a10_create_post_10", "content": "YES this exactly, they kept talking about the hospital's 40 jobs like that's supposed to make me feel bad for asking why I got rejected from apartments twice with no explanation, nobody asks about the people on the other side of that algorithm"}

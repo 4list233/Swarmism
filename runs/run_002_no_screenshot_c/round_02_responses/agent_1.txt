@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "Appreciate the Chamber's constructive framing here — the small business threshold question is one I've flagged to staff as well. A balanced approach means we protect residents from documented harms AND ensure compliance costs don't fall disproportionately on our Main Street employers."}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a31_create_post_31", "content": "Councilmember Okonkwo, we hear you — and 35 congregations are ready to show up at that vote. The harms are documented, the moral case is clear. We need accountability that protects people, not loopholes that protect systems."}

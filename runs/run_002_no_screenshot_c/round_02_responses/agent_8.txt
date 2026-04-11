@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a7_create_post_7", "content": "ZIP codes, huh. And you're basing this on what exactly — your own anonymous analysis of some system you won't name? Where's the documentation? Who verified it? I've been around long enough to know that 'I saw it firsthand' doesn't hold up when there's real money on the line."}

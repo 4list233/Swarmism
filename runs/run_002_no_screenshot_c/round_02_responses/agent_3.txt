@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a28_create_post_28", "content": "Tomas, 'who defines bias' is a stall tactic and you know it. Every credit scoring firm has a methodology — we're just asking it be audited. The real question is why St. Mary's would rather cut 40 jobs than show anyone how their algorithm works."}
