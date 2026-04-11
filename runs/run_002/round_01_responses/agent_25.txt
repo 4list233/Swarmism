@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "Thread 🧵 on the Harbor Bay draft ordinance: The bias audit requirement is well-intentioned, but 'any algorithm affecting housing, credit, employment, or health scheduling' is dangerously broad. What counts as an algorithm? Does manual triage with spreadsheet logic trigger it? 1/\n\nAlso—and I say this as someone who's *written* audit methodology papers—40-day turnaround for algorithmic audits is optimistic. Proper statistical audits require sufficient outcome data, intersectional subgroup analysis, and documented decision trees. 2/\n\nNot arguing against audits. Arguing that good policy needs operational specificity: Which protected classes? What error thresholds trigger remediation? Who's qualified to audit? License suspension is severe—needs clearer safe harbor provisions. 3/3",
+  "hashtags": ["HarborBay", "AIOrdinance", "AlgorithmicFairness", "AuditMethodology", "TechPolicy"]
+}
+```

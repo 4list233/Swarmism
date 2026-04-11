@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "so the city is finally waking up to what these tech companies are doing huh? been watching council meetings since '87 and I gotta say this bias audit thing makes sense but WHERE IS THE TEETH IN IT. license suspension sounds good til some corporate lawyer ties it up for 5 years. and saint marys cutting 40 jobs?? nobody talks about how this stuff affects actual people who work there. this ordinance better not be another feel good measure that does nothing. we need to know what algorithms are making decisions about housing for our neighbors. period.",
+  "hashtags": ["HarborBay", "AIOrdinance", "LocalGov", "CityCouncil"]
+}
+```

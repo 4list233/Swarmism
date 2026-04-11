@@ -1,0 +1,7 @@
+```json
+{
+  "action": "CREATE_POST",
+  "content": "The Harbor Bay draft raises important questions, but I'm concerned about the audit framework specifics. Bias in clinical algorithms is real—I've documented it—but poorly designed audits can push hospitals back to opaque legacy systems. We need rigor here: what's the validation methodology? Who conducts audits? What's the appeals process? The ordinance scope matters enormously. Clinical scheduling ≠ housing credit decisions. This deserves precision, not speed.",
+  "hashtags": ["#HarborBay", "#AIOrdinance", "#ClinicalAlgorithms", "#HealthEquity", "#AuditMethodology"]
+}
+```
