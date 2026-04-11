@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a10_create_post_10", "content": "YES exactly this. everyone keeps talking about the hospital jobs but what about all the people who got turned down for housing and never got a reason why?? that was me twice last year and I'm still paying more for a place I didn't even want"}

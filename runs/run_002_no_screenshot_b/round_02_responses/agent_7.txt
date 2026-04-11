@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a26_create_post_26", "content": "YES. This is exactly it. I filed reports on three vendor contracts at Coastal First that were never classified as 'algorithmic' — just 'scoring tools.' The definition game is how they've been hiding this for years. The zip code weighting wasn't in any public doc."}

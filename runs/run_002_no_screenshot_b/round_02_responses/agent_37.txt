@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "FINALLY someone with sense. Small business threshold is exactly right — I own 3 units and pay $40/month for screening software. You think I can afford the same compliance lawyers as Amazon? This ordinance was written by people who've never signed a lease in their life."}

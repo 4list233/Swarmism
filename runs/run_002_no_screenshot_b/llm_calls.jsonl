@@ -94,3 +94,43 @@
 {"ts": "2026-04-11T06:25:50", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 6, "note": "Hypothesis Ledger"}
 {"ts": "2026-04-11T06:25:51", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 7, "note": "Branches and Forecast"}
 {"ts": "2026-04-11T06:25:51", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 8, "note": "Executive Summary (synthesis)"}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 1, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 2, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 3, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 4, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 5, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 6, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 7, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 8, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 9, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 10, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 11, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 12, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 13, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 14, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 15, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 16, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 17, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 18, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 19, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 20, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 21, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 22, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 23, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 24, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 25, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 26, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 27, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 28, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 29, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 30, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 31, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 32, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 33, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 34, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 35, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 36, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 37, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 38, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 39, "round": 2}
+{"ts": "2026-04-11T20:32:52", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 40, "round": 2}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a37_create_post_37", "content": "Exactly!! They're gonna audit every little peice of software and whos gonna pay for it, US thats who. My buddy said grocery prices already went up 12% because of all this regulation garbage and now they want more???"}

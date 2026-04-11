@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a32_create_post_32", "content": "same thing happened to my cousin, got turned down for an apartment and nobody would tell him why. this stuff affects real people and thats why we need these audits, even at the port they use automated systems now and workers got no idea how decisions get made"}

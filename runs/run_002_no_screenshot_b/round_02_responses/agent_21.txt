@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "Appreciate the Chamber weighing in — and yes, a small business threshold is something I'm taking seriously. But I'd also want to hear from the tenants in D4 who say they've already been harmed. 'Getting it right' has to mean both sides of that equation."}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a32_create_post_32", "content": "YES. My clients get these rejections and there's nothing I can do. No explanation, no appeal, nothing. The algorithm decides and that's it. This ordinance isn't radical — it's the bare minimum."}

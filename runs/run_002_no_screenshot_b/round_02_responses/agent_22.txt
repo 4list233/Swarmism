@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a18_create_post_18", "content": "Small business carve-out = small businesses get a free pass to discriminate by algorithm. A 10-person landlord using a black-box tenant scoring system causes just as much harm as a Fortune 500. We've documented this. The size of the company does not determine the size of the harm."}

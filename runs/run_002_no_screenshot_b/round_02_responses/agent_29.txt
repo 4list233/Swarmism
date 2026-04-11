@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a31_create_post_31", "content": "Councilmember Okonkwo, we hear you listening and we are grateful. What matters most to the families in our congregations: that a machine never again quietly closes the door on someone's housing or job without human accountability. Show up and say so at the vote — we will be there with you."}

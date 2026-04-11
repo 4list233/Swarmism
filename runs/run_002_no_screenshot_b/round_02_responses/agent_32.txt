@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a30_reply_30", "content": "YES @bri_soliz_hb this is exactly it!! I got rejected twice and both times they just said 'we're unable to move forward' with zero explanation. my friend said the same thing — some algorithm just decided no and nobody has to tell you why. we deserve answers."}

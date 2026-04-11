@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a7_create_post_7", "content": "ZIP codes. Exactly. We have a vendor contract from 2021 — still active — that does the same thing for housing waitlist scoring. Nobody asked what's inside it."}

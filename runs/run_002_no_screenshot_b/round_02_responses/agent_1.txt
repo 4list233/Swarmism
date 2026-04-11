@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "Appreciate the Chamber's engagement on this — the job impact question is one I'm taking very seriously, and I do think workable standards and strong protections for residents don't have to be mutually exclusive. Still working through the details with all stakeholders before I land anywhere."}
