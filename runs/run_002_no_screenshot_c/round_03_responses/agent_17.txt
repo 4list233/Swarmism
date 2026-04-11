@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "nobody answered my question from last week. does the jan 14 draft actually cover municipal procurement or just private sector. because if city systems are exempt that's not an ordinance it's a PR stunt", "hashtags": ["HarborBay", "AIOrdinance"]}

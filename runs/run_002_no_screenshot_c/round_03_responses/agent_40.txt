@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a22_reply_22", "content": "We supported accessible ramps and we support algorithmic fairness — what we oppose is a one-size-fits-all mandate that forces a 12-person bakery through the same audit gauntlet as a Fortune 500 lender. A threshold isn't a loophole; it's good policy."}

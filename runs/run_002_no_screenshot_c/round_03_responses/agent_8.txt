@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a7_create_post_7", "content": "You 'watched' this happen firsthand — anonymously, at a company you won't name, with data nobody else has seen. Sorry, that's not evidence, that's a story. Where's the documentation? Who verified your analysis?"}

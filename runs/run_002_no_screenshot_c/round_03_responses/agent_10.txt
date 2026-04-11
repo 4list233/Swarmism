@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "The Chamber wants a 'small business carve-out.' My clients don't get a carve-out from the algorithm that denied their housing application. A black box is a black box whether it costs $40/month or $40,000/month. Pass the ordinance.", "hashtags": ["HarborBay", "AIOrdinance", "TenantRights"]}

@@ -1,0 +1,182 @@
+{
+  "run_id": "run_002_no_screenshot_c",
+  "round": 3,
+  "topology": "single_message_parallel",
+  "subagent_count": 40,
+  "declared_at": "2026-04-11T20:33:27",
+  "subagents": [
+    {
+      "agent_id": 1,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 2,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 3,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 4,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 5,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 6,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 7,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 8,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 9,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 10,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 11,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 12,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 13,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 14,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 15,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 16,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 17,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 18,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 19,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 20,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 21,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 22,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 23,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 24,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 25,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 26,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 27,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 28,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 29,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 30,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 31,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 32,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 33,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 34,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 35,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 36,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 37,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 38,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 39,
+      "model": "sonnet"
+    },
+    {
+      "agent_id": 40,
+      "model": "sonnet"
+    }
+  ],
+  "validated": {
+    "round": 3,
+    "topology": "single_message_parallel",
+    "declared_subagents": 40,
+    "actions_observed": 40,
+    "distinct_agents_acted": 40,
+    "fallback_count": 0,
+    "refusal_rate": 0.0,
+    "issues": [],
+    "warnings": [],
+    "ok": true,
+    "validated_at": "2026-04-11T20:37:39"
+  }
+}

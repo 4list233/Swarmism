@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "Jan RFP archive. Dept of Community Development. Vendor: Clearview Analytics. Contract value: $340k. Scope: 'housing application prioritization support.' Nobody asked what 'prioritization' means here. Jan 14 is coming.", "hashtags": ["HarborBay", "AIOrdinance", "procurement"]}

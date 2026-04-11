@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a2_create_post_2", "content": "Jan 14 first reading and STILL no public draft text? So they want to pass something that hits every landlord in Harbor Bay but won't even let us read it first. Classic. My $40 screening software is not Amazon and I shouldn't need a lawyer to find out if I'm compliant."}

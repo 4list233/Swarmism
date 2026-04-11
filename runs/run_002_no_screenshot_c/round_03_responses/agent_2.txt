@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "THREAD: Harbor Bay AI ordinance heads to first reading Jan. 14. Council vote count still murky — at least two members signaling amendment interest on scope and employer thresholds, per sources. St. Mary's has not responded to four Tribune requests for comment on the leaked 40-job memo.", "hashtags": ["HarborBay", "AIOrdinance", "CityHall"]}

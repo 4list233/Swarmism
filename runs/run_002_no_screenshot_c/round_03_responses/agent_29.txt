@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r2_a31_create_post_31", "content": "Councilmember Okonkwo, we stand with the tenants who came to you this week — their experiences are exactly the moral ground this ordinance must stand on. Thirty-five congregations will be at that Jan. 14 hearing, and we are asking for a clear vote, not more delay."}
