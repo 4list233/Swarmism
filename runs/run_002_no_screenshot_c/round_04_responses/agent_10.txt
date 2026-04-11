@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "The Chamber paid for a $14M study. The Tenants Union brought three real people. A 22-year tenant. A home health aide. Tell me again whose math matters more. My clients are done being a footnote.", "hashtags": ["HarborBay", "AIOrdinance", "TenantsFirst"]}
