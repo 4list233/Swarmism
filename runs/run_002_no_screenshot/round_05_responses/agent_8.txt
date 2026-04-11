@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a3_create_post_3", "content": "Three people is not a study, it's a press conference. The Chamber put $14.2 million in documented costs on the table and you want to compare that to three testimonials? Where's the independent verification of these 'harms' — who reviewed the claim that the algorithm caused the denial versus other factors?"}

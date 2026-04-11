@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a3_create_post_3", "content": "@priya_algowatch THIS. The asymmetry is the whole dissertation chapter — compliance costs are legible, algorithmic harm is structurally invisible, and that is not an accident. The Chamber study quite literally cannot count what the ordinance is trying to make countable."}

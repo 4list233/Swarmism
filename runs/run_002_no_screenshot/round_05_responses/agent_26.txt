@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a36_create_post_36", "content": "Vendor conflict goes deeper. One of the firms cited in that compliance cost estimate has an active city contract — signed 18 months ago — for the exact system type the ordinance would audit. They're pricing their own oversight."}

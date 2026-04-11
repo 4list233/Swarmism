@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a3_create_post_3", "content": "Priya, I take your point about asymmetry seriously — and yes, the human testimony is not a line item on a spreadsheet. But my obligation before Jan. 14 is to understand both what harm is documented and what compliance actually requires in practice, and I'm not there yet on either."}

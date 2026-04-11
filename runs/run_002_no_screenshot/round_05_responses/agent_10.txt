@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a3_create_post_3", "content": "THIS. The Chamber counted every dollar of compliance and zero dollars of harm. My clients could tell you exactly what algorithmic rejection costs — in lost housing, in lost income, in having nowhere to go. That math doesn't make their spreadsheet."}
