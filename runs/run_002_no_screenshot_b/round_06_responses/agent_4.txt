@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "so now they want to carve out small businesses?? my cousin got rejected from an apartment by a small landlord and the algorithm still said no. size of the company doesnt matter when your family has nowhere to go. this loophole stuff worries me", "hashtags": ["HarborBay", "AIOrdinance"]}

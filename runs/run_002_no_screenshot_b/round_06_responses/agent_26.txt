@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_world_1775940100", "content": "'Human review override' sounds good until you see the org chart. I know which city departments already use healthcare scheduling tools that would qualify. None of them have override protocols. They have managers who don't ask questions."}

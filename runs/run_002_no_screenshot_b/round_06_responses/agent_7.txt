@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "so the amendment carves out businesses under 25 employees. cute. the system at Coastal First had 19 employees when it first deployed the underwriting model. size thresholds are how you bury the liability, not eliminate it.", "hashtags": ["HarborBay", "AIOrdinance", "CreditDiscrimination"]}
