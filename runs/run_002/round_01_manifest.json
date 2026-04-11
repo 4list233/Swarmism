@@ -166,5 +166,14 @@
       "model": "opus"
     }
   ],
-  "validated": null
+  "validated": {
+    "round": 1,
+    "topology": "single_message_parallel",
+    "declared_subagents": 40,
+    "actions_observed": 40,
+    "distinct_agents_acted": 40,
+    "issues": [],
+    "ok": true,
+    "validated_at": "2026-04-10T21:25:29"
+  }
 }
