@@ -1,9 +1,9 @@
 {
   "run_id": "run_002",
   "round": 1,
-  "topology": "sub_orchestrator",
+  "topology": "single_message_parallel",
   "subagent_count": 40,
-  "declared_at": "2026-04-11T00:40:06",
+  "declared_at": "2026-04-11T00:43:46",
   "subagents": [
     {
       "agent_id": 1,
@@ -166,6 +166,5 @@
       "model": "opus"
     }
   ],
-  "validated": null,
-  "note": "Main orchestrator context budget: 40 prompts x ~4.2k chars x 8 rounds would saturate the 1M context. Per-round sub-orchestrator reads the prompt dump file and spawns 40 REAL parallel Agent grandchildren (not in-context emulation) and returns compact JSON responses."
+  "validated": null
 }
