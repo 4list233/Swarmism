@@ -49,16 +49,19 @@ swarmsim/
 │   ├── report_planner.md
 │   └── report_section.md
 ├── scripts/
-│   ├── state.py              ← shared helpers (import-only)
-│   ├── router.py             ← model router (CLI + library)
-│   ├── init_run.py           ← create new run directory
-│   ├── compute_follows.py    ← wire follow graph after personas exist
-│   ├── visible_feed.py       ← compute per-agent feeds for a round
-│   ├── apply_actions.py      ← stdin: batch of actions → feed.jsonl + agents.json
-│   ├── inject_world_event.py ← scheduled or user-injected world events
-│   ├── sim_summary.py        ← stats for report planner
-│   ├── section_evidence.py   ← filter feed → one section's evidence bundle
-│   └── render_report.py      ← assemble final report.md
+│   ├── state.py                  ← shared helpers (import-only)
+│   ├── router.py                 ← model router (CLI + library)
+│   ├── init_run.py               ← create new run directory
+│   ├── assemble_personas.py      ← merge persona batches into agents.json
+│   ├── compute_follows.py        ← wire follow graph after personas exist
+│   ├── visible_feed.py           ← compute per-agent feeds for a round
+│   ├── round_manifest.py         ← per-round spawn topology (write/validate/summary)
+│   ├── log_llm_call.py           ← append-only LLM call logger (cost truth)
+│   ├── apply_actions.py          ← stdin: batch of actions → feed.jsonl + agents.json
+│   ├── inject_world_event.py     ← scheduled or user-injected world events
+│   ├── sim_summary.py            ← stats for report planner
+│   ├── section_evidence.py       ← filter feed → one section's evidence bundle
+│   └── render_report.py          ← assemble final report.md
 ├── seeds/
 │   └── example.md            ← demo seed (Harbor Bay AI ordinance)
 └── runs/
@@ -67,14 +70,21 @@ swarmsim/
         ├── seed.md
         ├── ontology.json
         ├── agents.json
+        ├── persona_batch_*.json    ← raw stage-2 batches (recovery point)
         ├── sim_config.json
         ├── feed.jsonl              ← the world state; append-only
-        ├── router_log.jsonl        ← every model-routing decision
+        ├── router_log.jsonl        ← every model-routing decision (FREE; pure Python)
+        ├── llm_calls.jsonl         ← every actual Agent tool spawn (COST; truth source)
+        ├── round_NN_manifest.json  ← declared spawn topology + post-hoc validation
         └── report/
             ├── outline.json
             ├── section_01.md ... section_NN.md
             └── report.md
 ```
+
+### Important: router_log.jsonl is NOT a cost report
+
+The router is a pure Python function. Every consultation appends a row to `router_log.jsonl` but does not cost a token. **Use `llm_calls.jsonl` for cost accounting.** This separation was added after run_001 — that run reported "654 LLM calls" by counting router decisions, but the real LLM call count was ~334. The two files measure different things and both belong on the branch.
 
 ## Pipeline (in order)
 
@@ -163,9 +173,23 @@ python scripts/router.py agent_turn '{"influence":"<a.influence>","round":<N>,"t
 - Low/medium influence → haiku (fast, cheap)
 - High influence → sonnet (or opus on the first and last round)
 
-Group agents by chosen model and spawn them in **one message** with N Agent tool calls. Do NOT serialize. Use `subagent_type: general-purpose` for all of them and set `model` per the router.
+**Declare the spawn topology BEFORE spawning.** Write the round manifest first:
+```
+python scripts/round_manifest.py write <run_id> --round <N> \
+  --topology single_message_parallel \
+  --subagents '[{"agent_id":1,"model":"haiku"}, {"agent_id":2,"model":"sonnet"}, ...]'
+```
+The `--subagents` JSON list must contain one entry per planned spawn, with the model the router chose for each. Topology values: `single_message_parallel` (canonical), `sub_orchestrator` (acceptable for context budget), `in_context_emulated` (degenerate fallback — use only as a last resort and the audit will flag it), `serial` (never; recorded only if it accidentally happens).
+
+Group agents by chosen model and spawn them in **one orchestrator message** with N Agent tool calls. Do NOT serialize. Use `subagent_type: general-purpose` for all of them and set `model` per the router.
 
 Each sub-prompt should end with: *"Return exactly one JSON object matching the action schema. No other text."*
+
+**After every spawn, log the actual LLM call.** Append one row per spawn to `runs/<run_id>/llm_calls.jsonl`:
+```
+python scripts/log_llm_call.py <run_id> --stage agent_turn --model <chosen> --agent-id <id> --round <N>
+```
+This is the cost-truth file. `router_log.jsonl` is decisions (free); `llm_calls.jsonl` is spawns (expensive). Future cost reports must read from `llm_calls.jsonl`, not `router_log.jsonl`.
 
 #### 4d. Collect actions, validate, apply
 
@@ -186,6 +210,12 @@ Pipe it into:
 python scripts/apply_actions.py
 ```
 (i.e. shell the payload in via stdin). This appends new events, updates counters, wires new follows, and bumps `state.current_round`.
+
+**Validate the round manifest** after the apply step lands:
+```
+python scripts/round_manifest.py validate <run_id> --round <N>
+```
+This cross-checks the declared subagent count against the actual action count in `feed.jsonl`. Non-zero exit means the spawn shape did not match what was declared — surface this immediately.
 
 #### 4e. Interim summary to user
 

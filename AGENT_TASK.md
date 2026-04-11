@@ -26,7 +26,8 @@ If you find yourself wanting to modify anything under `SKILL.md`, `prompts/`, `s
 | Seed | `seeds/example.md` |
 | Agents | **40** |
 | Rounds | **8** |
-| Branch to create and work on | `sim/run-001` |
+| Commit message prefix | `sim/run-001:` |
+| Branch | whatever your harness assigns — see below |
 | Requirement | *see below* |
 
 **Requirement string** (copy verbatim when you call `init_run.py`):
@@ -35,9 +36,9 @@ If you find yourself wanting to modify anything under `SKILL.md`, `prompts/`, `s
 
 ## Branch setup (do this first, before any pipeline work)
 
-```bash
-git checkout -b sim/run-001
-```
+**Use whatever branch your harness assigned you.** If your harness pre-checked out a branch (e.g. `claude/execute-agent-task-XXXX`), stay on it. Do not try to rename or recreate it. If you are running with no harness constraint, create `sim/run-001` yourself.
+
+The point of the branch is isolation from `main` — the exact name does not matter for the audit, because every commit message starts with the prefix `sim/run-001:` regardless of branch name.
 
 You will make multiple commits on this branch as the pipeline progresses. Do not merge to `main`. Do not open a PR automatically. When you're done, just push the branch.
 
@@ -104,15 +105,32 @@ For each round 1..8:
    python scripts/router.py agent_turn '{"influence":"<level>","round":<N>,"total_rounds":8}'
    ```
    Append the full decision (`--explain`) to `runs/run_001/router_log.jsonl`.
-5. **Spawn all 40 agent turns IN PARALLEL in a single message.** Do not serialize. One message, 40 tool calls, each with `subagent_type: general-purpose` and the model the router chose. The prompt for each is the filled template plus the explicit instruction "Return exactly one JSON object matching the action schema. No other text."
-6. **Collect actions.** For each subagent response, extract the first `{...}` block. On JSON parse failure, substitute `{"agent_id": <id>, "action": "DO_NOTHING", "reason": "action malformed"}` and log it.
-7. **Apply.** Pipe the payload into `apply_actions.py`:
+5. **Declare the spawn topology BEFORE spawning** — write the round manifest:
+   ```bash
+   python scripts/round_manifest.py write run_001 --round <N> \
+     --topology single_message_parallel \
+     --subagents '[{"agent_id":1,"model":"<model>"}, {"agent_id":2,"model":"<model>"}, ...40 entries...]'
+   ```
+   Topology MUST be `single_message_parallel` for this run unless your harness physically prevents it. If you have to nest into a sub-orchestrator for context budget reasons, use topology `sub_orchestrator` and add a `--note` explaining why. **Never use `in_context_emulated` without an explicit reason in the note** — that's the failure mode we are specifically trying to detect.
+6. **Spawn all 40 agent turns IN PARALLEL in a single orchestrator message.** One message, 40 tool calls, each with `subagent_type: general-purpose` and the model the router chose. The prompt for each is the filled template plus the explicit instruction "Return exactly one JSON object matching the action schema. No other text."
+7. **Log every spawn to llm_calls.jsonl** (cost truth — separate from router_log):
+   ```bash
+   python scripts/log_llm_call.py run_001 --stage agent_turn --model <chosen> --agent-id <id> --round <N>
+   ```
+   You may batch this by piping a JSON list to `--stdin`. Either way, every actual Agent tool spawn must produce one row.
+8. **Collect actions.** For each subagent response, extract the first `{...}` block. On JSON parse failure, substitute `{"agent_id": <id>, "action": "DO_NOTHING", "reason": "action malformed"}` and log the failed call with `--failed`.
+9. **Apply.** Pipe the payload into `apply_actions.py`:
    ```bash
    echo '<payload JSON>' | python scripts/apply_actions.py
    ```
    The payload shape is `{"run_id":"run_001","round":<N>,"timestamp":"<sim_time>","actions":[...]}`.
-8. **Print a status line:** `round N/8 complete: <action counts>, top new post: <event_id> (<engagement>)`.
-9. **Commit:** `sim/run-001: round N/8 complete (<action counts>)`
+10. **Validate the round manifest** against the applied feed:
+    ```bash
+    python scripts/round_manifest.py validate run_001 --round <N>
+    ```
+    Must exit 0. Non-zero exit means the manifest claimed a different number of subagents than actually produced actions — investigate immediately.
+11. **Print a status line:** `round N/8 complete: <action counts>, top new post: <event_id> (<engagement>)`.
+12. **Commit:** `sim/run-001: round N/8 complete (<action counts>)`. Force-add the manifest file: `git add -f runs/run_001/round_<NN>_manifest.json runs/run_001/llm_calls.jsonl`
 
 Do not skip the per-round commits. If anything goes sideways, the commit history is the audit trail.
 
@@ -143,33 +161,42 @@ Do not modify `.gitignore` — force-add instead. This keeps `main` clean while 
 
 ## When you are done
 
-Push the branch and stop:
+Push your branch and stop:
 
 ```bash
-git push -u origin sim/run-001
+git push -u origin <your-branch-name>
 ```
 
+Run the manifest summary as a final integrity check:
+```bash
+python scripts/round_manifest.py summary run_001
+```
+This should show 8 manifests, all `topology=single_message_parallel` (or `sub_orchestrator` if you nested), all `validated=ok`. A non-zero exit code here is a hard failure — surface it in your final summary.
+
 Print a final summary to stdout:
-- Branch pushed: `sim/run-001`
+- Branch pushed: `<your-branch-name>`
 - Commit count: N
 - Final report path: `runs/run_001/report/report.md`
 - Opening paragraph of the final (synthesis) report section, verbatim
-- Total LLM calls (from `router_log.jsonl` line count)
-- Approximate model distribution: X haiku, Y sonnet, Z opus
+- **Actual LLM call count from `wc -l runs/run_001/llm_calls.jsonl`** (NOT from router_log.jsonl — that file counts router decisions, which are pure-Python and free)
+- Model distribution from `llm_calls.jsonl`: X haiku, Y sonnet, Z opus
+- Spawn topology summary: which rounds used which topology, any validation failures
+- Any rounds that had to fall back to `sub_orchestrator` or `in_context_emulated`, with the notes you wrote at manifest-write time
 
 Do **not** open a pull request. Do **not** merge to `main`. The human will review the branch manually and decide next steps.
 
 ## Cost and behavior expectations
 
-- Expect roughly 360-400 LLM calls. Breakdown:
+- Expect roughly 340 actual LLM calls (the cost-relevant count, from `llm_calls.jsonl`). Breakdown:
   - 1 ontology (opus)
   - 4 persona batches (sonnet each)
   - 1 sim config (sonnet)
-  - 320 agent turns across 8 rounds × 40 agents (mostly haiku, ~15% sonnet for influencers, ~2-5% opus for influencers on pivot rounds 1 and 8)
+  - 320 agent turns across 8 rounds × 40 agents (mostly haiku, ~15% sonnet for influencers, ~5% opus for influencers on pivot rounds 1 and 8)
   - 1 report planner (opus)
   - 5-8 report sections (mix, final one is opus)
+- The router will be consulted ~640+ times — that's expected and free (router_log.jsonl). Do not confuse router decisions with LLM calls.
 - Parallelism is non-negotiable. 40 simultaneous Agent tool calls per round is the expected shape. If your orchestrator tries to serialize these, the run will take hours instead of minutes.
-- Warn but do not abort if a single call fails. Substitute `DO_NOTHING` with reason `"action malformed"` or `"call failed"` and move on. The router log is the audit trail.
+- Warn but do not abort if a single call fails. Substitute `DO_NOTHING` with reason `"action malformed"` or `"call failed"`, log the failed call to `llm_calls.jsonl` with `--failed`, and move on.
 
 ## Out of scope for this run (do NOT do these)
 
