@@ -1,0 +1,90 @@
+{
+  "title": "Harbor Bay AI Zoning: Framing Battles, Fractured Coalitions, and the Path to a Council Vote",
+  "executive_summary_hints": "- Identify which frame (jobs-and-cost vs. hidden-harm) actually controlled the discourse across 8 rounds and 323 events, and whether dominance flipped after the round 4 dual-release and round 6 amendment drop.\n- State where the undecided councilmembers appear to land and whether amended-YES, deferral, or defeat is the most supported trajectory given ONLY this run's feed.\n- Call out the fracture risk inside the pro-ordinance coalition after the healthcare 'human override' carve-out and note whether the Tenants Union / digital rights wing broke away or held.\n- Flag the counterfactual stress test: whether the amended-YES trajectory holds up without a dramatic whistleblower artifact anchoring the harm frame, using variant.json for provenance.",
+  "sections": [
+    {
+      "section_id": 1,
+      "title": "Frame Collision: Jobs-and-Cost vs. Hidden-Harm Across 8 Rounds",
+      "goal": "Answer which frame dominated Harbor Bay discourse and whether dominance shifted after the round 4 Chamber study / Tenants Union named-resident collision.",
+      "evidence_needs": [
+        "Round-by-round counts of posts invoking the $14M compliance cost frame vs. named-harm/tenant frame",
+        "Top-reposted events in rounds 1-3 (including r1_a40_create_post_40 from @hb_chamber) to baseline opposition framing",
+        "Reply chains on round 4 Chamber study injection and on Tenants Union press conference posts",
+        "Stance-tagged post volume by round to see if one frame absorbed reply bandwidth"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 2,
+      "title": "Where the Undecided Councilmembers Landed",
+      "goal": "Directly answer the user's prediction question on undecided council positioning and identify which members moved, toward what, and in response to which stimulus.",
+      "evidence_needs": [
+        "All events authored by or tagging councilmember personas (official accounts in agents.json)",
+        "Posts in rounds 5-7 that mention specific councilmember names or the amendment sponsors from the round 6 injection",
+        "Mayor-related posts across all rounds to see if she broke silence and when",
+        "Direct replies between residents/advocacy groups and councilmember accounts"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 3,
+      "title": "The Amendment Fracture: Did the Pro-Ordinance Coalition Hold?",
+      "goal": "Determine whether the round 6 small-business carve-out and healthcare 'human override' amendment splintered the yes coalition or was absorbed as an acceptable compromise.",
+      "evidence_needs": [
+        "All round 6-8 posts from strong_pro and pro agents reacting to the amendment injection",
+        "Posts from @priya_algowatch, @priya_hb_tenant, Tenants Union, and digital-rights-coded accounts after round 6",
+        "Reply chains on r6_a32_create_post_32 and r7_a3_create_post_3 for coalition-internal dissent",
+        "Any signals of Tenants Union withdrawing or conditioning support"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 4,
+      "title": "Influence Flow: Who Moved the Discourse",
+      "goal": "Map which agents actually shifted the conversation, who followed whom, and whether high-influence accounts or grassroots low-influence voices drove reposts and replies.",
+      "evidence_needs": [
+        "Repost and reply graph for the top 5 most-reposted events",
+        "Comparison of high-influence vs. low-influence authorship among the top engagement events (noting @bri_soliz_hb and @priya_hb_tenant are low-influence but ranked)",
+        "Advocacy group cluster activity (@hb_chamber, @priya_algowatch) and whether they anchored distinct conversation subgraphs",
+        "Time-to-first-repost for agenda-setting posts in each round"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 5,
+      "title": "Outliers, Dissent, and What the Majority Missed",
+      "goal": "Surface minority voices, suppressed threads, and counter-intuitive moves (e.g., a healthcare provider going voluntary-audit) that majority framing drowned out.",
+      "evidence_needs": [
+        "Posts from conflicted and neutral starting-stance agents that received zero or one replies",
+        "Any St. Mary's or healthcare-affiliated persona activity around the human-override amendment",
+        "Dissenting posts within the strong_anti bloc that broke from Chamber messaging",
+        "Events with high reply counts but zero reposts, indicating controversy without amplification"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 6,
+      "title": "Narrative Hypotheses on Trial",
+      "goal": "Judge which of the five pre-registered narrative hypotheses the feed confirmed, challenged, or left unresolved, and name the one the simulation most clearly falsified.",
+      "evidence_needs": [
+        "Cross-reference each hypothesis against the round 4 and round 6 scheduled-event reactions",
+        "Evidence for or against mayoral break-silence (hypothesis 4)",
+        "Evidence for or against St. Mary's voluntary audit counter-move (hypothesis 5)",
+        "Evidence on coalition collapse vs. hidden-harm permanence (hypotheses 1 and 3)"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 7,
+      "title": "Headline Prediction: Does Amended-YES Survive on This Feed Alone?",
+      "goal": "Deliver the final synthesis answering whether, based strictly on this run's own feed, an amended YES vote is the most supported outcome, or whether the trajectory points to deferral or defeat. Explicitly address whether the amended-YES reading depends on any single dramatic artifact or can stand on the distributed evidence present here.",
+      "evidence_needs": [
+        "Synthesis of findings from sections 1-6",
+        "Final-round (round 8) stance distribution versus the starting distribution",
+        "Variant provenance from /home/user/Swarmism/runs/run_002_no_screenshot/variant.json so readers know which scheduled artifacts were and were not present in this run",
+        "Explicit branching: amended-YES passage, indefinite deferral, or coalition-collapse defeat, with the strongest branch named and the weakest branch named"
+      ],
+      "suggested_model_tier": "opus"
+    }
+  ]
+}
