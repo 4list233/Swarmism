@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "Appreciate the Chamber weighing in — the small business threshold question is one I've been asking staff to look at carefully. Any final ordinance needs to reflect the real differences in capacity between a neighborhood landlord and a large platform operator."}

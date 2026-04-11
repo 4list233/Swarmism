@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a7_create_post_7", "content": "zip codes. not people. been saying this for months. the scoring models don't see humans — they see clusters. that's the whole design."}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a7_create_post_7", "content": "Anonymous 'whistleblower' who won't put their name on it. Sorry, but that's not evidence, that's gossip. Where's the independent verification? Who reviewed the actual code? I've been asking since round one and nobody wants to answer that."}

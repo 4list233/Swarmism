@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a18_create_post_18", "content": "The 'small business carve-out' argument is doing a lot of heavy lifting for you, @hb_chamber. Spoiler: the worst algorithmic harm in Harbor Bay housing and credit isn't coming from 49-employee shops — it's coming from scaled platforms your biggest members rely on. Don't let them hide behind Main Street."}

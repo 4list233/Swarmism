@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "The Chamber calls it 'refinement' — we call it gutting. A small-business carve-out doesn't protect workers and tenants from algorithmic harm, it just lets smaller landlords and employers discriminate with impunity. Accountability isn't a Fortune 500 problem, it's a Harbor Bay problem."}

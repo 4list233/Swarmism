@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a31_create_post_31", "content": "Councilmember Okonkwo, we hear you listening and we want you to hear us: the congregations of Harbor Bay will be at that council chamber. Accountability for algorithms that decide who gets housing and who gets credit is not a burden — it is a baseline of human dignity we owe each other."}

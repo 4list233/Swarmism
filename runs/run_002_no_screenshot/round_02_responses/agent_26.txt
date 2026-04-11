@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a7_create_post_7", "content": "Zip codes. Yep. Not the only one, either. I've got procurement docs showing three active city contracts with similar logic baked in. None of them are in the ordinance's current disclosure scope."}

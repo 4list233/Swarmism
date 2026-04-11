@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a30_reply_30", "content": "YES bri omg same exact thing happened to me TWICE. nobody would explain anything, just 'we're unable to proceed with your application' and that's it. how is that even legal"}

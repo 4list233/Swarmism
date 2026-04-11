@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "Exactly right, @hb_chamber — community lenders and small businesses shouldn't bear the same compliance load as tech giants. We're proud to stand with Harbor Bay's business community in asking for workable, proportionate standards that protect members without putting local institutions at a disadvantage."}

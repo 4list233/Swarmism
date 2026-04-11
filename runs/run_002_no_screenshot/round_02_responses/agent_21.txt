@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "Appreciate the Chamber weighing in — the small business threshold question is real and I've been asking staff about it. But 'workable standards' has to mean something concrete before Jan. 14, not just a talking point. What specific threshold number are you proposing?"}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a10_create_post_10", "content": "YES exactly this. they want us talking about 40 jobs instead of asking why people like me got rejected with zero explanation. I applied twice last year, both times nothing, and when I asked why all I got was silence."}

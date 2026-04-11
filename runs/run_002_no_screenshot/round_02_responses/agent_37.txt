@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a40_create_post_40", "content": "THANK YOU. Small business threshold is exactly right. My $40/month screening software is not the same as Amazon's AI. Why is nobody in city hall saying this out loud?"}

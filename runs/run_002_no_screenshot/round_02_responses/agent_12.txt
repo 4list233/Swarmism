@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "UPDATE: First reading of the Harbor Bay AI ordinance now set for Jan. 14, per sources familiar with the draft. Council vote count remains unclear. St. Mary's has not responded to Tribune requests for comment on leaked memo projecting 40 job cuts tied to compliance costs.", "hashtags": ["HarborBay", "AIOrdinance", "CityHall"]}

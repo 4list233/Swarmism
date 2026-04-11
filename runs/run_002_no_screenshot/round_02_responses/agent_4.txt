@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r1_a32_create_post_32", "content": "same thing happened to my cousin, got rejected for an apartment and they wouldnt say why. this is exactly why we need this ordinance, these algorithms are making huge decisions about peoples lives with zero accountability"}
