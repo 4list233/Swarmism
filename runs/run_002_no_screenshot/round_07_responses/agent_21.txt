@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "We're one round from the Jan. 14 vote and I still don't have the full amendment text — that's not acceptable process. District 4 deserves to see the actual language before their councilmember takes a position, and so do I. Transparency isn't optional at this stage.", "hashtags": ["HarborBay", "AIOrdinance", "District4"]}

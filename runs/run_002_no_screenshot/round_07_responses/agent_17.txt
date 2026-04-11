@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a3_create_post_3", "content": "yes. and none of this touches city systems at all. we have our OWN scoring running on procurement, on housing referrals, and nobody is asking who built it or what it weights. 'human override protocol' for St. Mary's but zero audit for what I'm looking at on my work machine right now."}

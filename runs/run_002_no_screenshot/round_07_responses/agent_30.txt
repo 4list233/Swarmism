@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a37_create_post_37", "content": "ok but derek my landlord had like 2 units and I still got rejected by whatever screening tool he was using, so this carve out does literally nothing for people like me, the size of the landlord does not matter when the computer is making the call"}

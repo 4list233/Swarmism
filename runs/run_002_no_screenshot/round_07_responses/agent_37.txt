@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a3_create_post_3", "content": "Priya, I don't care what size the landlord is — I care that MY three units and MY $40/month app are NOT the same as some corporate algorithm. The carve-out is the only sane part of this whole thing and you know it."}

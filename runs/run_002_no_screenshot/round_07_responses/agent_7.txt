@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "round 7 and i still haven't heard from a single journalist who actually pulled the Coastal First loan-level data. i have the field names. i have the weighting schema. what more do you need. the amendment doesn't matter if the underlying system is still running.", "hashtags": ["CreditDiscrimination", "ZipCodeRedlining", "HarborBay"]}
