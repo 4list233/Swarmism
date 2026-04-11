@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "The Chamber drops $14M in 'compliance costs' — the Tenants Union drops THREE NAMES. Rosa. A 22-year tenant. A home health aide who lost shifts with NO notice. THAT is what the algorithm costs. No spreadsheet erases that. #HarborBay #AIOrdinance", "hashtags": ["HarborBay", "AIOrdinance", "AlgorithmicHarm"]}

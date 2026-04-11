@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r3_a3_reply_3", "content": "Well technically @priya_algowatch, 'disparate impact' being in fair housing law for 50 years doesn't mean anyone has actually figured out how to apply it to a black-box ML scoring system — that's literally the entire open research problem. Citing old statute doesn't conjure an audit methodology into existence."}

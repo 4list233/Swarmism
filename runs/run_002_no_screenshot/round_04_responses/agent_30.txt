@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "the Tenants Union just put real names and real stories out there and the Chamber responds with a dollar amount. $14 million. ok. what's the dollar amount on me and my kids almost being homeless twice because some computer said no and nobody could tell me why. I'm going to that Jan 14 meeting.", "hashtags": ["HarborBay", "AIOrdinance"]}

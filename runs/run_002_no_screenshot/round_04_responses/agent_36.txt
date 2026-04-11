@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "the chamber's $14M number is real. but ask who commissioned the compliance software they're quoting. same vendors. same ecosystem. conflict of interest doesn't begin to cover it.", "hashtags": ["AIOrdinance", "procurement", "HarborBay"]}
