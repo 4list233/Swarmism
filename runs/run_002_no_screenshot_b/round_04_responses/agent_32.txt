@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "the Tenants Union just named three real people hurt by these algorithms and the Chamber is out here crying about $14 million in 'compliance costs'?? I was rejected TWICE and never got a single reason. those three people at the press conference — that's me. that's so many of us.", "hashtags": ["HarborBay", "AIOrdinance", "TenantsUnion"]}

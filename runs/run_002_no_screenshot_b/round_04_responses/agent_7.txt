@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "the chamber's $14M number is a distraction. you want real costs? ask the 22-year tenant who just got displaced. ask the home health aide whose hours disappeared. i SAW how these models get built — cost of compliance never gets weighed against cost of harm. EVER.", "hashtags": ["HarborBay", "AIOrdinance", "zipcoderedlining"]}

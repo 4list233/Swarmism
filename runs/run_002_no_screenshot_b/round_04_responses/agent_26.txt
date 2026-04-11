@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "Chamber says $14M compliance cost. I can pull 6 active city vendor contracts right now that have never been audited, never been classified as 'algorithmic,' running on resident data today. The cost of NOT auditing isn't in their study.", "hashtags": ["HarborBay", "AIOrdinance", "Procurement"]}
