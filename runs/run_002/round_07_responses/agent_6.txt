@@ -1,0 +1,3 @@
+```json
+{"action":"CREATE_POST","content":"We've been listening carefully to all voices in this conversation. The amended framework reflects genuine effort to balance innovation accountability with operational realities that small and mid-sized community lenders face. Our members deserve protections from harmful systems AND access to fairly priced credit. We're committed to working within whatever framework the council adopts to ensure both happen. That's what community banking means to us.","hashtags":["CommunityBanking","ResponsibleInnovation","HarborBay"]}
+```

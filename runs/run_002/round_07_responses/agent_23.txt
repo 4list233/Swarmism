@@ -1,0 +1,3 @@
+```json
+{"action":"REPLY","target_event_id":"r6_a37_create_post_37","content":"DEREK you keep saying common sense but ive been watching council for twenty five years and every time they 'compromise' like this the ONLY side that wins is whoever has the lawyers. small business carve out sounds good til you ask: who decides??? if you got three rental units and the computer says no to someone, are WE checking that decision or just taking it?? 'documented human override protocol' is corporate speak for looking busy. they got exactly what they wanted which is LESS oversight not more. thats not compromise thats just the game we been losing since the 80s"}
+```

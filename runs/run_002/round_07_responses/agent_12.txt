@@ -1,0 +1,3 @@
+```json
+{"action":"CREATE_POST","content":"UPDATE: Councilmember Daria Okonkwo has publicly confirmed she is a co-sponsor of the proposed amendment to the AI Accountability Ordinance — making her the first of the three circulating sponsors to go on record. Okonkwo, previously tracked as an undecided vote, describes the <25 employee carve-out and healthcare human override provision as 'the floor, not the ceiling.' The Tribune has identified a second co-sponsor but has not yet confirmed the third. We are seeking the full amendment text via public records request. The vote timeline remains unclear. More as this develops. @hb_tribune_politics","hashtags":["HarborBay","AIOrdinance","DariaOkonkwo","CityCouncil","HBPolitics"]}
+```
