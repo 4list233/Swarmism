@@ -1,0 +1,100 @@
+{
+  "title": "Harbor Bay AI Ordinance: Branches to the Council Vote",
+  "executive_summary_hints": "- Frame collision in round 4 (Chamber $14.2M study vs. Tenants Union named-resident presser) is the pivot point — whichever frame dominates the feed afterward drives everything downstream.\n- Round 6 carve-out amendment is the real fork: it either buys the swing votes (5-4 passage) or splinters the pro coalition (collapse from within). Watch advocacy-group reactions, not councilmember statements.\n- Undecided councilmembers and the mayor are the variables; their silence through round 5 is itself a signal worth decoding.\n- Don't issue a single forecast — surface 3-4 live branches with the trigger conditions that would select each one.",
+  "sections": [
+    {
+      "section_id": 1,
+      "title": "The Frame War: Hidden Harm vs. Jobs and Compliance",
+      "goal": "Answer which frame was winning the discourse at each round, and identify the exact moments the balance shifted. Establishes the framing baseline the rest of the report builds on.",
+      "evidence_needs": [
+        "All posts from @hb_chamber and @priya_algowatch across all 8 rounds",
+        "Reply chains on the round 1 Chamber post (r1_a40_create_post_40) and the round 2 resident reply (r2_a32_reply_32)",
+        "Journalist and media-actor posts in rounds 3-5 to see which frame got amplified in coverage",
+        "Count of frame-specific keywords ('jobs', 'compliance', '$14M' vs. 'bias', 'harm', 'denied', 'no explanation') per round"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 2,
+      "title": "The Round 4 Collision and the Round 6 Fracture Test",
+      "goal": "Answer how the two scheduled injections actually landed — did the Tenants Union presser get lead or sidebar treatment, and did the carve-out amendment hold the pro coalition together or break it? These are the two highest-leverage moments in the run.",
+      "evidence_needs": [
+        "All round 4 events referencing the Chamber study or Tenants Union press conference, ordered by influence tier",
+        "Round 5-6 reactions from ordinance co-sponsors and advocacy groups to the amendment language",
+        "Posts from @priya_algowatch (r6_a3_create_post_3) and any Tenants Union response post-amendment",
+        "Any shift in stance or language by St. Mary's or healthcare-sector agents after round 6"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 3,
+      "title": "Where the Undecideds Actually Are",
+      "goal": "Answer the user's core sub-question: where did the undecided councilmembers land by round 8, and what would move each of them? Name names, not aggregates.",
+      "evidence_needs": [
+        "All posts, replies, and stance transitions for councilmember-role agents across all rounds",
+        "Any direct or indirect signals from the mayor's office (silence counts as evidence)",
+        "Donor-linked Chamber posts that mention specific councilmembers",
+        "Constituent-pressure posts tagging or naming councilmembers"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 4,
+      "title": "Influence Flow: Who Moved the Discourse",
+      "goal": "Answer which agents were actually load-bearing in the network — whose posts got reposted into new clusters, whose replies changed the conversation, and where low-influence actors punched above their weight.",
+      "evidence_needs": [
+        "Top 20 events by reposts and by replies across all rounds",
+        "Repost/reply chains traced from high-influence agents (@sylvie_marchetti_uhb, @priya_algowatch, @hb_chamber)",
+        "Instances where low-influence agents like @priya_hb_tenant were amplified upward into medium/high-influence feeds",
+        "Agent-to-agent reply graphs for rounds 2, 4, and 6 specifically"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 5,
+      "title": "Outliers, Dissent, and What the Majority Suppressed",
+      "goal": "Answer what credible voices or inconvenient facts got drowned out — the academic caveats, the small-business owners who didn't parrot the Chamber line, the pro-ordinance voices who broke from the advocacy consensus.",
+      "evidence_needs": [
+        "Posts from AcademicExpert agents (@sylvie_marchetti_uhb and peers) that raised technical objections both sides ignored",
+        "Any small-business or healthcare-worker posts that diverged from their expected coalition",
+        "Low-engagement posts from medium/high-influence agents (signal of suppression, not irrelevance)",
+        "Neutral/regulatory agent posts (e.g., r2_a9 OAA notice) and whether anyone engaged substantively"
+      ],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 6,
+      "title": "Hypothesis Scorecard: Which Narrative Branches Held Up",
+      "goal": "Answer explicitly, for each of the five pre-registered narrative hypotheses, whether the simulation confirmed, challenged, partially supported, or falsified it — with the specific events that did the work.",
+      "evidence_needs": [
+        "Round-by-round trace of events matching or contradicting each of the five hypotheses",
+        "Specific focus on: mayor's silence/break (hypothesis 4), St. Mary's posture (hypothesis 5), pro-coalition fracture signals (hypothesis 3), deferral vs. vote language (hypothesis 2)",
+        "Counterfactual flags: where a hypothesis almost fired but didn't"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 7,
+      "title": "Politically Inevitable Amendments and the Live Branches to the Vote",
+      "goal": "Directly answer the user's prediction question: which amendments are now politically unavoidable, and what are the 3-4 live branches to the vote (pass-amended, pass-clean, deferral, collapse) with the trigger conditions that would select each? No single forecast — surface the fork.",
+      "evidence_needs": [
+        "Amendment language trajectory from round 6 onward — what stuck, what got dropped",
+        "Any round 7-8 events showing coalition math (who's in, who's out, who's conditional)",
+        "Statements from the mayor's office or proxies late in the run",
+        "Healthcare carve-out specifically — is it inevitable, or did St. Mary's move it to optional?"
+      ],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 8,
+      "title": "Executive Summary and Headline Prediction",
+      "goal": "Deliver the top-of-report synthesis: the dominant frame at round 8, the state of the undecideds, the live branches with rough likelihoods, and the single most important thing a reader should take away about where Harbor Bay's discourse is heading into the vote.",
+      "evidence_needs": [
+        "Outputs from sections 1-7 (no new evidence gathering)",
+        "Final-round stance distribution compared to starting distribution",
+        "The two or three events that most changed the trajectory"
+      ],
+      "suggested_model_tier": "opus"
+    }
+  ]
+}
