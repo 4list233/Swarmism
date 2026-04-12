@@ -1,0 +1,16 @@
+## Where the Undecideds Landed
+
+Of the three councilmembers publicly flagged as undecided entering the two-week window, the evidence shows **one visible softening, one hardening toward the carve-out, and one still silent** — and the r6 amendment is the single clearest proxy for where the movement happened.
+
+**Daria Okonkwo (District 4): from conflicted to listening-but-leaning-pro.** Okonkwo is the only undecided who posted on-record in the captured feed. In r2 she explicitly refused to commit — @daria_okonkwo_hb4 (LocalGovernmentOfficial): *"no vote is predetermined... What I need from District 4 right now is your specific experiences, not just headlines"* (r2_a31_create_post_31). Her framing — soliciting constituent harm stories rather than compliance-cost testimony — is a tell: she asked for exactly the kind of evidence the Tenants Union delivered two rounds later in r4 (r4_world_1775939875). She does not appear as a sponsor of the r6 carve-out amendment, and the r4 dual-release is the most plausible trigger for her drift toward the pro side.
+
+**At least one undecided became a carve-out sponsor.** The r6 world event is explicit: *"Three councilmembers — including at least one previously identified as undecided — have circulated a proposed amendment"* (r6_world_1775959711). That is the hardest signal in the feed: an undecided didn't just tilt anti, they co-authored the compromise vehicle. The amendment's two specific provisions — a sub-25-employee exemption and a "human review override" substitute for healthcare audits — track almost exactly to the Chamber's r1 "small business threshold" ask (r1_a40_create_post_40), suggesting the movement was toward Chamber framing, not away from the ordinance entirely. @hb_systemswatch (Whistleblower): *"Coastal First Credit Union has 22 employees on paper. I know because I worked there. This isn't a loophole they'll find accidentally"* (r6_a7_create_post_7) — the sponsor took a Chamber-shaped deal.
+
+**The third undecided is a gap in the evidence.** No captured post, reply, or like from a third undecided councilmember appears in this slice. Whether that silence means "still genuinely uncommitted" or "quietly whipped toward the amendment" cannot be resolved from what's here.
+
+**Triggers, ranked by observable impact:**
+- **r4 dual-release (Chamber $14.2M vs. three named tenants)** — the inflection point. @lena_o_hbpol (Person): *"this is exactly the kind of dual-frame moment that can shift council undecideds — watch who responds to what"* (r4_a39_create_post_39). Okonkwo's r2 posture primed her to weight the named residents; the carve-out sponsor evidently weighted the $14.2M.
+- **r6 amendment itself as forcing function** — it converted ambient hedging into a concrete bill-text position, which is why one undecided is now legible and one may still be hiding.
+- **Mayor silence.** The mayor agent does not appear in any captured round 1–7 event. If she broke silence in r5–r6 the feed does not show it; the undecideds moved without top cover, which is consistent with the amendment being a council-internal hedge rather than an administration-brokered deal.
+
+Uncertainty: undecided identities beyond Okonkwo are not named in the evidence, so the sponsor attribution rests on the r6 world event's own language.
