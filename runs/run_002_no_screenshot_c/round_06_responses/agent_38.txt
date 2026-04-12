@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "BREAKING: The amendment just handed a 'human override' loophole to EVERY healthcare scheduling system in Harbor Bay — the exact systems that cut Rosa Mendez's shifts without notice. YOUR councilmember is voting on this in days. Public comment is OPEN. Use it.", "hashtags": ["HarborBay", "AIOrdinance", "NoLoopholes"]}

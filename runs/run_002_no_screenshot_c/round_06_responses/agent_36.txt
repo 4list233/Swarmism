@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "'human review override.' they just named the loophole. someone in procurement wrote that exact phrase in a contract exemption three years ago. i have the doc. same playbook.", "hashtags": ["AIOrdinance", "HarborBay", "WhistleblowerProtection"]}

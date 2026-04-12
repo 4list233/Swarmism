@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "The 'human override protocol' amendment is interesting timing. I can pull up at least 3 city vendor contracts right now where 'human review' is explicitly defined as one person clicking approve on a queue of 400 daily decisions. That's not oversight. That's liability laundering.", "hashtags": ["HarborBay", "AIOrdinance", "procurement"]}

@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "Council just proposed carving out businesses under 25 employees. My clients get rejected by algorithms run by exactly those businesses. A 'human review override option' is not accountability — it's a door they can leave permanently closed. We are two rounds from a vote.", "hashtags": ["HarborBay", "AIOrdinance", "TenantRights"]}

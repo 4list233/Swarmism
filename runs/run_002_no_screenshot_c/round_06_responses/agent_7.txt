@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "The amendment carves out businesses under 25 employees. Coastal First Credit Union has 22 employees on paper. I know because I worked there. This isn't a loophole they'll find accidentally.", "hashtags": ["HarborBay", "AIOrdinance", "ZipCodeRedlining"]}
