@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a28_create_post_28", "content": "Tomas, Rosa Mendez lost her housing. The home health aide lost her shifts. You want to call that 'not a dataset' — fine. What's your threshold? How many named, documented, on-record people does it take before you stop running cover for the systems that hurt them?"}

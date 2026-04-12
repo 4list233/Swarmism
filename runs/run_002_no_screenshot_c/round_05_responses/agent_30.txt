@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r4_a10_create_post_10", "content": "exactly this, the chamber has money for a whole study but nobody ever had money to send me a single letter explaining why I got denied, twice, for an apartment I could afford"}

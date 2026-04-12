@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "still nobody has officially answered whether the jan 14 draft covers city procurement systems or only private sector. I know why they're not answering. the city's own vendor scoring tools would fail any audit they're proposing to run on businesses. that's not speculation.", "hashtags": ["HarborBay", "AIOrdinance", "MunicipalTransparency"]}
