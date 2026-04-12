@@ -379,3 +379,4 @@
 {"ts": "2026-04-12T02:25:16", "stage": "report_section", "model": "opus", "success": true, "section_id": 2, "note": "section 2 undecideds"}
 {"ts": "2026-04-12T02:26:08", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 3, "note": "section 3 amendments"}
 {"ts": "2026-04-12T02:27:05", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 4, "note": "section 4 influence flow"}
+{"ts": "2026-04-12T02:28:08", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 5, "note": "section 5 outliers"}
