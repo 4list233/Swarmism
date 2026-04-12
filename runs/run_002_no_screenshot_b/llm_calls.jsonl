@@ -374,3 +374,12 @@
 {"ts": "2026-04-12T02:10:15", "stage": "agent_turn", "model": "opus", "success": true, "agent_id": 38, "round": 8}
 {"ts": "2026-04-12T02:10:15", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 39, "round": 8}
 {"ts": "2026-04-12T02:10:15", "stage": "agent_turn", "model": "opus", "success": true, "agent_id": 40, "round": 8}
+{"ts": "2026-04-12T02:22:30", "stage": "report_planning", "model": "opus", "success": true, "note": "section outline"}
+{"ts": "2026-04-12T02:22:30", "stage": "report_section_routine", "model": "sonnet", "success": true, "section_id": 1, "note": "frame war"}
+{"ts": "2026-04-12T02:22:30", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 2, "note": "r4/r6 collision"}
+{"ts": "2026-04-12T02:22:31", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 3, "note": "undecideds"}
+{"ts": "2026-04-12T02:22:31", "stage": "report_section_routine", "model": "sonnet", "success": true, "section_id": 4, "note": "influence flow"}
+{"ts": "2026-04-12T02:22:31", "stage": "report_section_routine", "model": "sonnet", "success": true, "section_id": 5, "note": "outliers"}
+{"ts": "2026-04-12T02:22:31", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 6, "note": "hypothesis scorecard"}
+{"ts": "2026-04-12T02:22:31", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 7, "note": "branches"}
+{"ts": "2026-04-12T02:22:31", "stage": "report_section_synthesis", "model": "opus", "success": true, "section_id": 8, "note": "exec summary"}
