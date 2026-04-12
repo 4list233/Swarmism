@@ -377,3 +377,4 @@
 {"ts": "2026-04-12T02:22:45", "stage": "report_planning", "model": "opus", "success": true, "note": "outline"}
 {"ts": "2026-04-12T02:24:02", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 1, "note": "section 1 frame war scoreboard"}
 {"ts": "2026-04-12T02:25:16", "stage": "report_section", "model": "opus", "success": true, "section_id": 2, "note": "section 2 undecideds"}
+{"ts": "2026-04-12T02:26:08", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 3, "note": "section 3 amendments"}
