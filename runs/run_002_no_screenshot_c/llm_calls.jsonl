@@ -380,3 +380,4 @@
 {"ts": "2026-04-12T02:26:08", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 3, "note": "section 3 amendments"}
 {"ts": "2026-04-12T02:27:05", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 4, "note": "section 4 influence flow"}
 {"ts": "2026-04-12T02:28:08", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 5, "note": "section 5 outliers"}
+{"ts": "2026-04-12T02:29:29", "stage": "report_section", "model": "opus", "success": true, "section_id": 6, "note": "section 6 hypotheses audit"}
