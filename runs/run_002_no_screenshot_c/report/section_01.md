@@ -1,0 +1,19 @@
+## Frame War Scoreboard: Hidden Harm vs. Jobs-and-Costs Without the Screenshot
+
+**Hidden Harm is ascendant at the eve of the vote, but it won on moral terms, not evidentiary ones** — and that asymmetry is the central vulnerability heading into the council chamber.
+
+**Rounds 1–2: Chamber sets the economic floor; Hidden Harm responds with fragments**
+
+The Chamber opened with jobs-and-costs framing in round 1, anchoring the debate to the St. Mary's 40-job-cut memo and a small-business threshold ask (r1_a40_create_post_40). The Hidden Harm side fielded @hb_systemswatch's zip-code targeting allegation and resident testimonials (r1_a7_create_post_7, r1_a30_reply_30), but without documentary backup. The evidentiary gap left by the absent screenshot was already visible: @hb_systemswatch acknowledged in round 3 that the `geo_risk_tier` field evidence existed but could not be shared (r3_a7_create_post_7). Academic validators — Marchetti, Anand, Achterberg — lined up behind the ordinance's intent while systematically undercutting the Chamber's cost projection, but they also flagged fatal vagueness in the draft itself (r1_a35_create_post_35, r2_a14_reply_14, r2_a25_reply_25). Neither frame landed a clean blow in rounds 1–2.
+
+**Round 4: The dual-frame collision**
+
+The Chamber's $14.2M study and the Tenants Union's three named residents dropped simultaneously (r4_world_1775939875). This was the hinge moment. Anti-ordinance voices correctly noted that three residents is not a dataset (r4_a28_create_post_28). Pro-ordinance voices, including @priya_algowatch and Dr. Marchetti, reframed the comparison: the Chamber's figure is a projection against an undefined compliance target, while the resident testimony is evidence of current system failure (r4_a3_create_post_3, r4_a35_create_post_35). Engagement was thin on both sides — the Chamber post drew no reposts on this event record; the Tenants Union named-resident approach drew reposts from residents (r4_a32_create_post_32) but no council amplification. Undecided Councilmember Okonkwo's round 2 post soliciting constituent experiences (r2_a31_create_post_31) suggests the personal-harm frame was reaching the persuadable target, but no council quote-tweet of either r4 story appears in the evidence.
+
+**Rounds 6–7: Jobs-and-Costs wins the amendment, Hidden Harm wins the counter-narrative**
+
+The round 6 amendment — small-business carveout under 25 employees, "human review override" substituted for healthcare audits — is a structural victory for jobs-and-costs framing (r6_world_1775959711). But the Hidden Harm frame immediately colonized the amendment's specific language. @hb_systemswatch identified Coastal First Credit Union's 22-employee headcount as a designed fit for the carveout (r6_a7_create_post_7). A second whistleblower account surfaced the phrase "human review override" as verbatim contract boilerplate from a prior procurement exemption (r6_a36_create_post_36), confirmed by @hb_systemswatch in round 7 (r7_a7_reply_7). Resident voices connected the override language directly to their own denial experiences (r6_a30_create_post_30, r6_a32_create_post_32).
+
+**Frame position at the eve of the vote**
+
+Jobs-and-costs controls the amendment text. Hidden Harm controls the interpretive frame around the amendment. The Chamber's $14.2M figure has not been independently validated and its methodological foundation was publicly challenged by three academics without rebuttal. The whistleblower zip-code evidence remains unverified but has accumulated through consistent specificity — named field (`geo_risk_tier`), named institution (Coastal First), named employee count (22) — that functions rhetorically even without the deleted screenshot. The jobs-and-costs frame is structurally dominant in legislation; the hidden-harm frame is ascendant in public discourse. That gap is the live fault line going into the vote.

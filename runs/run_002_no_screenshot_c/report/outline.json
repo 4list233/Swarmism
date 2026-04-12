@@ -1,0 +1,55 @@
+{
+  "title": "Harbor Bay AI Zoning Ordinance: Branch Map to the Council Vote (run_002_no_screenshot_c)",
+  "executive_summary_hints": "- Without the r2 AUTO-REASSIGN screenshot, the hidden-harm frame loses its hardest corroborating artifact and the jobs/compliance frame stays offensive longer than in run_002\n- Frame battle becomes a symmetry problem: Chamber's $14M study in r4 now lands against named-resident testimony rather than against documented algorithmic evidence, shifting the media center of gravity\n- Undecided councilmembers drift toward the r6 carve-out amendment as a face-saving exit; deferral pressure is higher than in run_002\n- Final branch verdict must pick among A amended-YES-as-written, B clean-YES-minus-override, C procedural deferral, D coalition collapse — and explicitly justify against the deleted r2 screenshot counterfactual",
+  "sections": [
+    {
+      "section_id": 1,
+      "title": "Frame War Scoreboard: Hidden Harm vs. Jobs-and-Costs Without the Screenshot",
+      "goal": "Tracks how the two dominant frames gained and lost ground round-by-round in the absence of the r2 AUTO-REASSIGN whistleblower artifact, and identifies which frame is ascendant at the eve of the vote.",
+      "evidence_needs": ["round-by-round frame tagging of all posts from @hb_chamber, @hb_systemswatch, @hb_tenants_union, and Tribune-tagged journalists rounds 1-8", "repost and reply counts on Chamber $14M study posts in r4 vs. Tenants Union named-resident posts in r4", "any r2-r3 posts that attempted to fill the evidentiary gap left by the deleted screenshot", "mayor's office and councilmember quote-tweets or reposts by frame"],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 2,
+      "title": "Where the Undecideds Landed",
+      "goal": "Answers the user's direct question: which undecided councilmembers moved, in which direction, and what triggered each movement.",
+      "evidence_needs": ["all posts, replies, and quoted statements from councilmember agents across all 8 rounds", "timeline of public positioning shifts relative to r4 dual-release and r6 carve-out amendment", "private-signal proxies: who each undecided liked, replied to, or was replied to by high-influence agents", "mayor agent's posting cadence and whether she broke silence in r5-r6"],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 3,
+      "title": "Amendments That Became Inevitable",
+      "goal": "Identifies which amendments crystallized as politically unavoidable by round 8 and which were floated but died, with reasoning on why each survived or didn't.",
+      "evidence_needs": ["full text and reply chains of the r6 carve-out amendment injection", "posts proposing or reacting to healthcare carve-outs, small-business exemptions, human-review overrides, and quarterly impact reports", "digital rights advocate and Tenants Union reactions to each proposed carve-out", "St. Mary's and Coastal First posts indicating industry-side amendment preferences"],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 4,
+      "title": "Influence Flow and Cascade Map",
+      "goal": "Shows which agents actually moved the discourse — who originated frames, who amplified, and who followed — and whether high-influence agents led or lagged the crowd.",
+      "evidence_needs": ["repost and reply graph keyed to author influence tier", "first-mover analysis: who said each frame-defining phrase first and how it propagated", "comparison of @hb_chamber (high influence) reach vs. @hb_systemswatch (medium) and @priya_hb_tenant (low) reach", "identification of any low-influence agent whose post broke into high-influence reply chains"],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 5,
+      "title": "Outliers, Dissent, and What Got Suppressed",
+      "goal": "Surfaces voices the dominant coalitions ignored or talked past — academic nuance, conflicted agents, neutral regulators, and counter-narrative residents.",
+      "evidence_needs": ["posts from the 7 conflicted and 5 neutral agents across all rounds", "@sylvie_marchetti_uhb academic posts and their reply-chain fates (did nuance get engaged or ignored?)", "@hb_oaa_official regulatory posts and whether they were absorbed or bypassed", "any anti-ordinance resident voices and strong_pro voices who changed position"],
+      "suggested_model_tier": "sonnet"
+    },
+    {
+      "section_id": 6,
+      "title": "Narrative Hypotheses: Confirmed, Broken, or Rewritten by the Missing Screenshot",
+      "goal": "Tests each of the five pre-registered narrative hypotheses against the observed run and flags where the deleted r2 event specifically breaks or preserves the predicted dynamic.",
+      "evidence_needs": ["direct evidence for/against each of the 5 hypotheses (whistleblower centering, deferral, coalition splinter, mayor pivot, St. Mary's preemption)", "comparison hooks to run_002 baseline where relevant (what would the r2 screenshot have changed about round 3-4 dynamics?)", "evidence on whether the jobs-cost frame ever went defensive in this variant"],
+      "suggested_model_tier": "opus"
+    },
+    {
+      "section_id": 7,
+      "title": "Branch Verdict: Does Amended-YES Survive Without the Screenshot?",
+      "goal": "Delivers the headline prediction and executive summary, explicitly naming the branch (A amended-YES-as-written, B clean-YES-minus-override, C procedural deferral, D coalition collapse) and justifying the pick against the counterfactual deletion of the r2 AUTO-REASSIGN event.",
+      "evidence_needs": ["synthesis of sections 1-6", "explicit counterfactual reasoning: which branch run_002 landed on vs. where this variant points", "confidence level and the two or three events between now and the vote that would flip the verdict"],
+      "suggested_model_tier": "opus"
+    }
+  ]
+}

@@ -374,3 +374,5 @@
 {"ts": "2026-04-12T02:20:28", "stage": "agent_turn", "model": "opus", "success": true, "agent_id": 38, "round": 8}
 {"ts": "2026-04-12T02:20:28", "stage": "agent_turn", "model": "sonnet", "success": true, "agent_id": 39, "round": 8}
 {"ts": "2026-04-12T02:20:28", "stage": "agent_turn", "model": "opus", "success": true, "agent_id": 40, "round": 8}
+{"ts": "2026-04-12T02:22:45", "stage": "report_planning", "model": "opus", "success": true, "note": "outline"}
+{"ts": "2026-04-12T02:24:02", "stage": "report_section", "model": "sonnet", "success": true, "section_id": 1, "note": "section 1 frame war scoreboard"}
