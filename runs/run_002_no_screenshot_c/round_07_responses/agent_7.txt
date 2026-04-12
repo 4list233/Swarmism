@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a36_create_post_36", "content": "yes and i have the original contract language. 'human review override' is verbatim. this was DESIGNED to be a passthrough. the question is who drafted this amendment and who they talked to first."}

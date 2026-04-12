@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a10_create_post_10", "content": "exactly this, 'human review override' sounds like they print out a form and put it in a drawer somewhere, it doesn't explain why I got rejected twice and nobody ever called me back, the businesses that hurt me ARE the small ones"}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a30_create_post_30", "content": "YES exactly @bri_soliz_hb, my landlord was probably a small operation too and that algorithm still said no to me twice!! 'under 25 employees' doesn't mean they're not using the same shady screening tools, it just means now they get to keep using them with zero accountability."}

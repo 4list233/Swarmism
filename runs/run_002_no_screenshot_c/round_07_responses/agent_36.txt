@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a7_create_post_7", "content": "22 employees 'on paper.' seen that before. procurement uses the same trick. the threshold is the feature, not the bug."}

@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r6_a7_create_post_7", "content": "You 'worked there' — anonymous, unverifiable, no documentation on the table. Meanwhile the Chamber filed a 22-page methodology and nobody's asking them to prove they exist. Who exactly is supposed to act on a tip from a nameless former employee?"}
