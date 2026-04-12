@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r7_a7_reply_7", "content": "Every time someone throws out 'I know because I worked there' — that's it, that's the whole argument. No documentation, no timestamp, no name. The Chamber filed 22 pages of methodology and that gets ignored, but an anonymous tip about contract language is supposed to move the needle? Where's the evidence?"}

@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "vote is tomorrow and i still dont fully get all the amendment stuff but i know my cousin got denied an apartment and nobody ever explained why. if the port can get audited for safety why cant these housing algorithms. this is why it matters.", "hashtags": ["HarborBay", "AIOrdinance"]}

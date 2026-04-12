@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "Vote's tomorrow. Pulling the full vendor list now. Six 'decision support' contracts still active. Three of them have the exact 'human review override' carve-out language the amendment just introduced. This isn't coincidence.", "hashtags": ["HarborBay", "AIOrdinance", "FollowTheMoney"]}
