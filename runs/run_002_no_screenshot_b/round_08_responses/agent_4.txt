@@ -1,0 +1,1 @@
+{"action": "REPLY", "target_event_id": "r7_a3_create_post_3", "content": "exactly this @priya_algowatch. my cousin got denied from an apartment by a small landlord and the algorithm still said no, didnt matter how many employees the guy had. a carve out is just a way to make sure it keeps happening"}

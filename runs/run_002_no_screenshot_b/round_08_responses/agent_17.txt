@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "round 8. first reading in 2 days. city still exempt. i have the contract numbers. i have the vendor names. i keep almost posting them and then i don't. if this passes with the current carve-outs the city never has to answer for any of it.", "hashtags": ["HarborBay", "AIOrdinance", "MunicipalTransparency"]}

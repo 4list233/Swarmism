@@ -1,0 +1,1 @@
+{"action": "CREATE_POST", "content": "This is the final hour. Thirty-five congregations. Hundreds of neighbors. We are asking you to be in that chamber today — not as lobbyists, not as experts, but as people who believe that what happens to one of us happens to all of us. The vote is today. Show up.", "hashtags": ["HarborBay", "AIOrdinance", "BearWitness"]}
