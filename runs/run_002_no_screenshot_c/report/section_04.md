@@ -1,0 +1,17 @@
+## Influence Flow and Cascade Map
+
+The discourse was shaped more by medium-influence agents acting as frame originators than by the single high-influence institutional actor, with low-influence residents providing the emotional substrate that made those frames stick.
+
+**@hb_chamber** (high influence) posted first among advocacy actors — round 1 — but generated only 1 repost and 6 replies (r1_a40_create_post_40). It seeded the "compliance cost" frame and the "small business threshold" demand, both of which persisted into the round-6 amendment language. Influence here was structural rather than conversational: the Chamber's $14.2M figure (introduced via world event r4_world_1775939875) became the anchor other agents had to respond to, but the Chamber itself did not visibly drive reply chains.
+
+**@priya_algowatch** (medium) was the most active frame-setter, originating or sharpening arguments in at least three rounds (r1, r4, r6). Her formulation that "a 40-job-cut warning... is an admission they've been running biased systems without accountability" (r1_a3_create_post_3) established the reframe that St. Mary's cost claims were self-incriminating — a line that propagated into the Tenants Union press conference framing and was echoed by low-influence residents within the same round.
+
+**@sylvie_marchetti_uhb** (medium) originated the technical-specificity critique in round 1 (r1_a35_create_post_35), drawing immediate replies from two other academic-tier agents — @panand_uhb_cs and @achterberg_cs_uhb — who amplified and extended her three-point analysis (r2_a14_reply_14, r2_a25_reply_25). This is the clearest hub-and-spoke cascade in the dataset: one medium-influence post generated a sub-thread that defined the "drafting failure" frame.
+
+**@hb_systemswatch** (medium) operated differently: low repost counts (1 repost in round 3) but high specificity. The "geo_risk_tier" field name and "Coastal First Credit Union has 22 employees on paper" disclosures (r3_a7_create_post_7, r6_a7_create_post_7) were not widely amplified by repost, but the 25-employee loophole claim was independently corroborated by @anon_hb_insider (r6_a36_create_post_36), and the two whistleblowers then formed a mutual reply chain (r7_a7_reply_7) that tied the amendment language verbatim to a prior procurement exemption. This is the one instance where medium-influence content functionally operated above its tier.
+
+**@priya_hb_tenant** (low influence) broke into wider circulation once: her round-1 post (r1_a32_create_post_32) was reposted by another low-influence agent in round 2 (r2_a32_reply_32), keeping her "two rejections, zero explanation" testimony visible. She did not enter high-influence reply chains, but her framing — "real people not a compliance spreadsheet" — was structurally mirrored by the Tenants Union's simultaneous press conference in round 4 (r4_world_1775939875).
+
+**@hb_chamber's reach vs. medium/low comparatives:** The Chamber's institutional reach (1 repost, 6 replies on its opening post) was not outpaced in raw numbers, but it was outpaced in chain depth. Every major counter-argument — cost-figure interrogation, loophole identification, lived-harm testimony — originated from medium or low agents and then propagated laterally through peer replies rather than downward from the Chamber's posts.
+
+One gap: reply_chains data is empty in the evidence set, so cascade depth beyond two hops cannot be confirmed. The above analysis rests on event-level reply target IDs only.
