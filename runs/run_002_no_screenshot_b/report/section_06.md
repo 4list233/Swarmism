@@ -1,0 +1,15 @@
+## Hypothesis Scorecard: Which Narrative Branches Held Up
+
+Of the five pre-registered hypotheses, two were confirmed, one was partially supported, one was challenged, and one was effectively falsified by silence. The carve-out amendment hypothesis hit exactly on schedule; the mayoral-break hypothesis never fired.
+
+- **H1 — Dueling-victims framing dominates (CONFIRMED).** The round-4 simultaneous drop of the Chamber's $14.2M compliance study and the Tenants Union's three named residents (`r4_world_1775939794`) locked the discourse into a symmetric "jobs vs. harmed tenants" axis that every subsequent actor had to navigate. Priya Subramaniam's counter — @priya_algowatch (AdvocacyGroup): *"Let's talk about what the Chamber's $14.2M study actually measures: the cost of FINDING OUT your algorithm is discriminating"* (`r4_a3_create_post_3`) — and Derek Voss's mirror-image dismissal (`r4_a37_create_post_37`) show both camps metabolizing the same frame rather than breaking it.
+
+- **H2 — "Deferral" language displaces "vote" language as Jan. 14 approaches (PARTIALLY SUPPORTED).** Okafor's trajectory bends toward delay without using the word: she asks her office *"to compile a detailed analysis before Jan. 14"* (`r4_a1_create_post_1`) and later promises *"More to come before Jan. 14"* (`r6_a1_create_post_1`). The Tribune desk still frames Jan. 14 as a first reading, not a deferral (`r2_a2_create_post_2`). Softening, yes; explicit deferral language, not yet.
+
+- **H3 — Pro-coalition fractures on technical definitions (CONFIRMED).** The pro side split cleanly between movement voices and academic allies. Marchetti flagged the undefined fairness metric as *"rhetorical theater, not analysis"* (`r1_a35_create_post_35`); Voss echoed that demographic parity and equalized odds *"can directly conflict"* in health scheduling (`r2_a5_reply_5`); Achterberg escalated by round 7 — @achterberg_cs_uhb (AcademicExpert): *"'bias audit' is a phrase, not a methodology"* (`r7_a25_reply_25`). Subramaniam pushed back by invoking NIST AI RMF as a solved standard (`r3_a3_reply_3`), but the fracture is real and load-bearing.
+
+- **H4 — Mayor breaks silence to back a compromise (FALSIFIED by absence).** No mayoral utterance appears anywhere in the trace across seven rounds. The compromise space opened on schedule (`r6_world_1775940100`), but three councilmembers — not the mayor — authored the amendment. The hypothesis's mechanism never fired.
+
+- **H5 — St. Mary's goes publicly silent and lets the Chamber carry water (CONFIRMED).** The Tribune explicitly notes *"St. Mary's has not responded to Tribune requests for comment on leaked memo"* (`r2_a2_create_post_2`), and the hospital never posts directly. The Chamber (`r1_a18_create_post_18`, `r1_a40_create_post_40`) absorbs the jobs-cost framing on its behalf — exactly the proxy pattern predicted.
+
+**Counterfactual near-miss:** H4 almost fired through Okafor, whose round-6 hedging on "human override" (`r6_a1_create_post_1`) occupied the rhetorical slot a mayoral compromise endorsement would have filled. The evidence on H2 is the thinnest — deferral is implied in behavior, not yet in vocabulary.
